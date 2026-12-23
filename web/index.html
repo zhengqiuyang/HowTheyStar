@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b142c">
+<title>HowTheyStar · 开源增长观察</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><nav class="wrap">
+<a href="index.html" class="brand"><svg viewBox="0 0 40 40" width="37" aria-hidden="true"><path fill="#ffbd59" d="M21 2Q23 18 37 18Q23 20 21 36Q19 20 5 18Q19 17 21 2"/><ellipse cx="20" cy="21" rx="20" ry="6" fill="none" stroke="white" stroke-width="1.4" transform="rotate(-34 20 21)"/></svg>HowTheyStar</a>
+<a class="navlink" href="#board">项目榜单</a><button class="navlink" id="guide">数据说明</button>
+<label class="date"><svg width="17" viewBox="0 0 20 20" stroke="currentColor" fill="none" stroke-width="1.5"><rect x="2" y="4" width="16" height="14" rx="3"/><path d="M2 9h16M6 2v5m8-5v5"/></svg><select aria-label="查看往期日报" id="dates"></select>⌄</label>
+<a class="gh" href="https://github.com/zhengqiuyang/HowTheyStar">GitHub ↗</a>
+</nav></header>
+<main>
+<div class="night"><div id="hero" class="wrap"></div></div>
+<section class="wrap" id="board">
+<div class="toolbar"><h2>今日项目榜 <small id="count"></small></h2>
+<label class="search"><svg viewBox="0 0 24 24" width="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="query" type="search" placeholder="搜索项目、语言或用途" aria-label="搜索项目"></label>
+<select id="sort" aria-label="排序方式"><option value="score">综合评分 ↓</option><option value="events">当日获星 ↓</option><option value="stars">总 Star ↓</option></select></div>
+<div id="filters"></div>
+<div id="list"></div>
+<footer id="foot"></footer>
+</section>
+</main>
+<dialog id="modal"><button id="close" aria-label="关闭">×</button><div id="content"></div></dialog>
+<script type="application/json" id="data">REPORT_JSON</script>
+<script src="app.js"></script>
+</body></html>
