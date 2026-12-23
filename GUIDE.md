@@ -18,9 +18,19 @@ python howtheystar.py --date 2026-12-22 --limit 10 --deep 3
 
 将含 .github/workflows/daily.yml 的仓库推送到 GitHub 默认分支后，在 Actions → HowTheyStar → Run workflow 可以立即试跑。定时为 UTC 02:17，北京时间 10:17。需允许 Actions 运行并向默认分支写入，保护规则禁止直接推送时发布步骤会失败。使用内置 GITHUB_TOKEN，无需配置个人令牌。按账号及仓库类型检查 Actions 额度，定时运行可能延迟。
 
-默认关闭模型调用，保留项目原文。若账号已允许使用 GitHub Models 并接受相应配额，在仓库 Settings → Secrets and variables → Actions → Variables 设置 ENABLE_AI=true。可设 MODEL 指定可用模型，默认 openai/gpt-4o-mini。该选项向 GitHub Models 发送公开简介及 README 前 5000 字符。失败回退到摘要模板。无自动付费切换。手动精选的中文样例仅用于初始日报，重跑后以实际输出为准。
+## V0.4 中文推理与传播追踪
 
-本地可设置 GH_TOKEN 提高 API 可用性，使用 --ai 启用相同功能。不要将凭证写入仓库。模型只撰写介绍，增长分析采用明确规则。
+GitHub Models 已退役。定时和手动任务默认在 GitHub 托管的 Ubuntu runner 下载固定版本 llama.cpp 与 Qwen3-1.7B Q8，校验 SHA-256 后只监听 127.0.0.1:8091。无需在线推理密钥。模型约 1.8 GB，缓存命中可以跳过下载。模型下载或推理失败时自动退回项目原文与规则分析。运行时间和缓存占用 Actions 配额。仓库变量 ENABLE_AI=false 可关闭。使用本地 --ai 时需自行在该端口启动兼容的模型服务。
+
+项目简介、README 节选与增长特征用于推理。模型解释产品可能吸引用户的原因，存在误判风险。时间和宣传链接由程序产生。历史日报不追溯改写。前端按数据是否包含模型结果显示标识。
+
+深度研究默认包含 HN、GitHub Release、Bluesky 公开搜索和项目 README、议题里的 X/Twitter 与 Reddit 引用。后两者默认只发现候选 URL，不判断其为首发，不参与增量计算。Bluesky 最多检索 50 条。公开搜索可能限流或不可用。API 命中必须指向同一仓库，按时间升序保留有限样本，最早记录不保证是作者首发。
+
+可选接入均使用仓库 Secrets，不要写入源码或日志。
+
+- 经 Reddit 批准后可设置 REDDIT_ACCESS_TOKEN 调用 OAuth 搜索，最多取 100 条近期帖子。短期令牌需续期，否则显示请求失败。
+- X 近期搜索最多 50 条，可能收费。仅在同时设置 X_BEARER_TOKEN 和变量 ALLOW_X_API=true 时运行。默认不调用。
+- 本地检查 python -m unittest，构建 python build.py。推送 main 只构建并发布已有数据。手动或定时调度还会采集和推理。
 
 ## 数据口径
 
@@ -28,6 +38,6 @@ python howtheystar.py --date 2026-12-22 --limit 10 --deep 3
 - 候选为观察次数前 25 名与 [GitHub Search](https://docs.github.com/en/rest/search/search) 最近 8 个 UTC 日期新建、至少 10 星的前 100 个项目并集。过滤 Fork、归档仓库。公开仓库可能没有明确开源许可，NOASSERTION 表示未能识别，使用前核对原始许可。
 - 分数最高 100。当天观察量按 log(1+n)/log(501) 计最多 55 分，新仓搜索命中项按总星 log(1+n)/log(1001) 计最多 25 分。过去 7 天至少有 3 次完整候选观察时，按当日相对中位数的加速程度计最多 20 分。冷启动与缺失样本不得分。
 - [ClickHouse](https://play.clickhouse.com/) 以当前路径取最早可见的 1000 条 WatchEvent，排除仓库创建前记录。改名会漏记，历史上相同路径也可能误配。缺失时尝试 [GitHub Stargazers](https://docs.github.com/en/rest/activity/starring)，匿名最多 200 条，有令牌最多 1000 条。选较长的一组并注明来源，不相加。时间线并非首次净星达标证明。
-- [HN 搜索](https://hn.algolia.com/api) 按最多 3 个已知路径各取最近 100 个候选，核对目标仓库路径，保留其中最早 5 条。GitHub Releases 取最近 100 条中的最早 3 条。无法确认作者身份，尚未接入 X、Reddit、全网搜索。按发帖时刻计算 6/24/72 小时增量，超过最后记录的窗口留空。即使完整窗口也可能漏记。
+- [HN 搜索](https://hn.algolia.com/api) 按最多 3 个已知路径各取最近 100 个候选，核对目标仓库路径，保留其中最早 5 条。GitHub Releases 取最近 100 条中的最早 3 条。无法确认作者身份，未覆盖全网搜索。按发帖时刻计算 6/24/72 小时增量，超过最后记录的窗口留空。即使完整窗口也可能漏记。
 - 首个单日记录 ≥30 且达到过去 7 日中位数 5 倍的日期作为异常线索。此前 72 小时和当日的帖文仅供核查。未观测日按零计算会影响判断。项目简介关键词用于提出可能的用户动机。增量不等于渠道转化。
 - 每小时失败后立即重试一次。--repair 补查前 2 至 7 天已有报告的缺失小时，保留原榜单与分数。整天工作流没有执行时需手动补跑指定日期。查看 data 中的 missing、unavailable、basis、snapshot 和 posts 字段排查缺口。原始帖子与代码版权归原作者。

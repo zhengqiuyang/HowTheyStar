@@ -181,6 +181,10 @@ def generate(task, material):
         msg = re.sub(r"<think>.*?</think>","",msg,flags=re.S).strip()
         if (len(re.findall("[一-鿿]",msg)) >= 10 and len(msg)<=260
                 and not re.search(r"https?://|[<>@]|[一-鿿]{1,3}：请",msg)):
+            platforms = ["windows","linux","macos","android","ios","跨平台","实时编辑"]
+            evidence = str(material).lower()
+            if any(word in msg.lower() and word not in evidence for word in platforms):
+                return ""
             return msg
     except Exception as e:
         warn("Qwen", e)
@@ -192,18 +196,18 @@ def summary(row, previous, ai):
     text = ""
     try:
         obj = github("/repos/" + row["name"] + "/readme")
-        text = base64.b64decode(obj["content"]).decode(errors="replace")[:1400]
+        text = base64.b64decode(obj["content"]).decode(errors="replace")[:60000]
     except Exception as e:
         warn("README", e)
     row["_readme"] = text
-    digest = hashlib.sha256((text + row["description"]).encode()).hexdigest()
+    digest = hashlib.sha256(("v04.2" + text + row["description"]).encode()).hexdigest()
     row["digest"] = digest
     if previous.get("digest") == digest and previous.get("ai"):
         row.update(ai=True, summary=previous["summary"])
         return
-    if ai:
-        msg = generate("用80字说明此项目服务谁、解决什么问题。不得编造功能。",
-                       [row["name"],row["description"],text])
+    if ai and "license" not in row["description"].lower():
+        msg = generate("忠实翻译提供的简介，保留名称和限制，只说原文明确写出的用途。禁止推断平台、添加优势或评价。",
+                       [row["name"],row["description"] or text[:900]])
         if msg:
             row.update(ai=True,summary=msg)
             return
@@ -327,6 +331,9 @@ def research(row):
         except Exception as e:
             errors.append("stargazers")
             warn("stargazers", e)
+    if "_readme" in row:
+        from social import trace
+        posts.extend(trace(row, github, fetch))
     for post in posts:
         post["metrics"] = measure(times, post["time"])
     row.update(timeline=timeline(times), posts=sorted(posts,key=lambda p:p["time"]),
@@ -390,6 +397,9 @@ def render(doc):
             lines += [f"> 历史覆盖不足，仅查到 {t['records']} 条。",""]
         if r["unavailable"]:
             lines += ["来源请求失败：" + ", ".join(r["unavailable"]),""]
+        lines += [" · ".join(f"{k} {v}" for k,v in r.get("channels",{}).items()), ""]
+        for lead in r.get("leads",[]):
+            lines.append(f"- [{lead['source']} 引用待核实]({lead['url']})")
         if not any(p["source"]=="HN" for p in r["posts"]):
             lines += ["本轮未取得可匹配的 HN 原帖。",""]
         for p in r["posts"]:
@@ -464,8 +474,8 @@ def main():
         if i < args.deep:
             research(r)
             r["analysis"] = analysis(r)
-            if args.ai:
-                guess = generate("提出一个具体的产品卖点和它可能吸引用户的理由。只能提出假设，禁止编造性能、渠道、数字和因果。", [r["summary"],r["description"],r["events"],r["timeline"]["spikes"]])
+            if args.ai and r["ai"]:
+                guess = generate("基于简介明确写出的一个特性，解释哪些用户可能因此关注项目。使用「可能」，禁止补充功能、性能、平台、渠道、数字或因果判断。", [r["summary"],r["description"],r["events"],r["timeline"]["spikes"]])
                 if guess:
                     r["ai_reason"] = guess
                     r["analysis"] += " 模型推测：" + clean(guess)

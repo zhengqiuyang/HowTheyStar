@@ -45,6 +45,9 @@ jobs:
           GH_TOKEN: ${{ github.token }}
 
           DAY: ${{ inputs.day }}
+          REDDIT_ACCESS_TOKEN: ${{ secrets.REDDIT_ACCESS_TOKEN }}
+          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+          ALLOW_X_API: ${{ vars.ALLOW_X_API }}
           AI: ${{ vars.ENABLE_AI }}
         run: |
           args=(--repair)

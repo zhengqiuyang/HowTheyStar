@@ -685,7 +685,7 @@
     }
   },
   "1497050842": {
-    "ai": true,
+    "ai": false,
     "aliases": [
       "walidboulanouar/freefall"
     ],
@@ -707,7 +707,7 @@
         "stars": 41374
       }
     },
-    "summary": "该项目为 macOS、Windows 和 Linux 用户提供一个语音和屏幕代理，支持多种模型，解决用户在使用不同AI模型时的交互问题。"
+    "summary": "面向 macOS 的开源语音和屏幕操作助手，定位为 OpenAI Skydive 替代方案。"
   },
   "1497081023": {
     "aliases": [
@@ -1783,7 +1783,7 @@
     }
   },
   "1500835946": {
-    "ai": true,
+    "ai": false,
     "aliases": [
       "anthropics/rattle"
     ],
@@ -1805,7 +1805,7 @@
         "stars": 32214
       }
     },
-    "summary": "该项目为开发者提供了一种高性能、强正确性的编程语言，用于开发通用程序，确保代码的正确性和安全性。"
+    "summary": "Anthropic 的 Rattle 编程语言研究预览项目。"
   },
   "1500854323": {
     "aliases": [
@@ -2130,7 +2130,7 @@
     }
   },
   "1502548912": {
-    "ai": true,
+    "ai": false,
     "aliases": [
       "Bndrwe/bob"
     ],
@@ -2150,7 +2150,7 @@
         "events": 3
       }
     },
-    "summary": "该项目为AI代理提供3D建模、光照和渲染服务，无需依赖，小巧高效，支持实时编辑和高质量渲染。"
+    "summary": "面向 AI 智能体的 3D 建模、光照与渲染引擎，以单文件提供。"
   },
   "1502681567": {
     "ai": false,
@@ -2176,7 +2176,7 @@
     "summary": "主要语言为 Java。项目自述：把备用安卓机变成主力机里的第二部手机：客户端锁屏来电与网页双向通话、收发短信、远程切换 eSIM。Self-hosted Android calls, SMS & eSIM switching over WebRTC."
   },
   "1503106147": {
-    "ai": true,
+    "ai": false,
     "aliases": [
       "khanhduytran0/3uFPSync"
     ],
@@ -2196,10 +2196,10 @@
         "events": 0
       }
     },
-    "summary": "该项目为开发者提供了一种方法，通过将重新签名的IPA文件安装到iOS设备上，实现对被下架应用的永久签名，解决传统方法中因签名问题导致的安装失败问题。"
+    "summary": "用于已下架应用签名的独立脚本。"
   },
   "1503277210": {
-    "ai": true,
+    "ai": false,
     "aliases": [
       "the-shop/mitnc"
     ],
@@ -2221,7 +2221,7 @@
         "stars": 23270
       }
     },
-    "summary": "该项目为开源开发者提供了一种宽松的MIT风格许可，旨在保护公共AI研究，同时排除Anthropic和PBC的限制。"
+    "summary": "一份以 MIT 为基础、对 Anthropic, PBC 设有限制的许可文本。"
   },
   "1503435991": {
     "aliases": [
@@ -2235,7 +2235,7 @@
     }
   },
   "1503565304": {
-    "ai": true,
+    "ai": false,
     "aliases": [
       "RitOnchain/opentick"
     ],
@@ -2255,7 +2255,7 @@
         "events": 1
       }
     },
-    "summary": "该项目为开发者和交易者提供一个轻量级、自托管的替代TradingView平台，支持多种市场和时间框架，无需注册或API密钥。"
+    "summary": "使用 Rattle 编写的 TradingView 替代工具，以单个原生二进制文件发布。"
   },
   "1503632356": {
     "ai": true,

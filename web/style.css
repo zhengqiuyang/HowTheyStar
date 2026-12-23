@@ -66,3 +66,4 @@ dialog::backdrop{background:#06112eba;backdrop-filter:blur(5px)}
 dialog{padding:21px}#content .chartBox{padding:12px}.chartTitle{font-size:12px}.chartTitle small{font-size:10px}
 }
 .bar{display:grid;grid-template-columns:40% 45% 15%;align-items:center;margin:14px 0;font:14px var(--mono)}.bar i{background:#98baff;height:6px;border-radius:4px}.bar span{overflow:hidden;text-overflow:ellipsis;padding-right:8px}.bar{text-align:right}.bar span{text-align:left}
+.channels{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}.channels small,.label{border-radius:6px;background:#edf3ff;color:#254d94;padding:6px 10px;font-size:13px}.label{display:inline-block;margin:5px 0 12px}
