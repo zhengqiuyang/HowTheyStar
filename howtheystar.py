@@ -468,9 +468,12 @@ def main():
         raise SystemExit("No projects available")
     if existing and len(rows) < len(existing["projects"]) and len(missing) >= len(existing["missing"]):
         raise SystemExit("refusing to replace a larger report with fewer projects")
+    curated = load(DATA/"editorial.json",{})
     for i,r in enumerate(rows):
         print(r["name"],flush=True)
         summary(r,state.get(r["id"],{}),args.ai)
+        if not r["ai"] and r["name"] in curated:
+            r.update(editorial=True,summary=curated[r["name"]])
         if i < args.deep:
             research(r)
             r["analysis"] = analysis(r)

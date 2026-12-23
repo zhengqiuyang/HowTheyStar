@@ -76,7 +76,7 @@ function openProject(r){
  if(r.channels){
  body+='<h3>渠道覆盖</h3><div class="channels">'+Object.entries(r.channels).map(([k,v])=>'<small>'+esc(k)+' · '+esc(v)+'</small>').join('')+'</div><small>公开引用仅扫描 README 与 GitHub 议题，未搜索该平台全站。</small>'
  for(const c of r.leads||[]){
- if(/^https:\/\/(x\.com|www\.reddit\.com)\//.test(c.url))body+='<a class="post" target="_blank" rel="noopener" href="'+esc(c.url)+'">'+esc(c.source)+' · 待核实引用 ↗<small>'+esc(c.via)+'</small></a>'
+ if(/^https:\/\/(x\.com|www\.reddit\.com)\//.test(c.url))body+='<a class="post" target="_blank" rel="noopener" href="'+esc(c.url)+'">'+esc(c.source)+' · 待核实引用 ↗<small>'+(c.estimated_time?'按帖子 ID 推算 '+new Date(c.estimated_time*1000).toISOString().slice(0,16).replace('T',' ')+' UTC · ':'')+esc(c.via)+'</small></a>'
  }
  }
  body+='<h3>公开记录 · UTC</h3>'+(!r.posts.length?'本轮未检索到匹配记录。':'')

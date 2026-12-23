@@ -53,6 +53,15 @@ def twitter(row):
                        title="X · 仓库直链",author="",url="https://x.com/i/status/"+item["id"])
 
 
+def dated_leads(leads):
+    for item in leads:
+        if item["source"]=="X":
+            t=((int(item["url"].split("/")[-1]) >> 22)+1288834974657)//1000
+            if 1288834974 <= t <= datetime.now().timestamp():
+                item["estimated_time"]=t
+    return sorted(leads,key=lambda x:x.get("estimated_time",float("inf")))[:12]
+
+
 def trace(row, github, fetch):
     name=row["name"]
     leads,posts,status={},{},{}
@@ -99,6 +108,6 @@ def trace(row, github, fetch):
                 status[channel]="请求失败"
     start=int(datetime.fromisoformat(row["created"]).timestamp())
     row["channels"]=status
-    row["leads"]=[v for k,v in leads.items() if k not in posts][:12]
+    row["leads"]=dated_leads([v for k,v in leads.items() if k not in posts])
     return sorted([p for p in posts.values() if start<=p["time"]<=datetime.now().timestamp()],
                   key=lambda p:p["time"])[:15]
