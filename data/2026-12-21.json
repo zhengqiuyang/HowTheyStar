@@ -1,0 +1,399 @@
+{
+  "date": "2026-12-21",
+  "missing": [],
+  "projects": [
+    {
+      "ai": false,
+      "aliases": [
+        "the-shop/mitnc"
+      ],
+      "analysis": "样本中未检出单日显著突增，暂不能判断传播原因。",
+      "basis": "ClickHouse 公开获星事件",
+      "created": "2026-12-19T13:24:49Z",
+      "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "digest": "57e5d752546b9aeed9d42ced03e8efa23e8ee5b4710df17bc67da30e89a27383",
+      "events": 80,
+      "forks": 648,
+      "id": "1503277210",
+      "language": null,
+      "license": "NOASSERTION",
+      "name": "the-shop/mitnc",
+      "new_search": true,
+      "posts": [
+        {
+          "author": "grej",
+          "metrics": {},
+          "source": "HN",
+          "time": 1797696891,
+          "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+          "url": "https://news.ycombinator.com/item?id=50966598"
+        }
+      ],
+      "score": 63.88,
+      "snapshot": "2026-12-23T17:35:49+00:00",
+      "stars": 23279,
+      "summary": "主要语言为 未知。项目自述：MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "timeline": {
+        "daily": {},
+        "milestones": {},
+        "records": 0,
+        "spikes": []
+      },
+      "topics": [],
+      "unavailable": [
+        "stargazers"
+      ]
+    },
+    {
+      "ai": false,
+      "aliases": [
+        "anthropics/rattle"
+      ],
+      "analysis": "样本中未检出单日显著突增，暂不能判断传播原因。",
+      "basis": "ClickHouse 公开获星事件",
+      "created": "2026-12-17T15:10:54Z",
+      "description": "",
+      "digest": "b325a76d673bf484e70174b8956aeeeb63ab0e3bfd2a7bcb8d9cfbefc7b8eaa8",
+      "events": 38,
+      "forks": 2682,
+      "id": "1500835946",
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "name": "anthropics/rattle",
+      "new_search": true,
+      "posts": [
+        {
+          "author": "linguisticsjunk",
+          "metrics": {},
+          "source": "HN",
+          "time": 1797606416,
+          "title": "Rattle: Anthropic's Formally Verified Rust",
+          "url": "https://news.ycombinator.com/item?id=50952448"
+        },
+        {
+          "author": "guybedo",
+          "metrics": {},
+          "source": "HN",
+          "time": 1797610501,
+          "title": "Anthropic's Rattle Language",
+          "url": "https://news.ycombinator.com/item?id=50953345"
+        },
+        {
+          "author": "ent101",
+          "metrics": {},
+          "source": "HN",
+          "time": 1797707520,
+          "title": "No Thanks",
+          "url": "https://news.ycombinator.com/item?id=50968830"
+        },
+        {
+          "author": "giis",
+          "metrics": {},
+          "source": "HN",
+          "time": 1797761198,
+          "title": "No Thanks",
+          "url": "https://news.ycombinator.com/item?id=50975211"
+        },
+        {
+          "author": "ajbt200128",
+          "metrics": {},
+          "source": "HN",
+          "time": 1797789352,
+          "title": "Please consider making Rattle private",
+          "url": "https://news.ycombinator.com/item?id=50979555"
+        }
+      ],
+      "score": 57.41,
+      "snapshot": "2026-12-23T17:35:49+00:00",
+      "stars": 32218,
+      "summary": "主要语言为 Rust。项目自述：Research preview. Not maintained and not accepting contributions.",
+      "timeline": {
+        "daily": {},
+        "milestones": {},
+        "records": 0,
+        "spikes": []
+      },
+      "topics": [],
+      "unavailable": [
+        "stargazers"
+      ]
+    },
+    {
+      "ai": false,
+      "aliases": [
+        "walidboulanouar/freefall"
+      ],
+      "analysis": "2026-12-15 记录到 48 次获星，达到异常阈值。 此前 72 小时至当日结束有相关记录，可能促成曝光：[HN](https://news.ycombinator.com/item?id=50901733)、[Release](https://github.com/walidboulanouar/freefall/releases/tag/v0.2.0) 根据仓库简介推测：与已有产品直接对比，用户容易理解迁移价值。",
+      "basis": "ClickHouse 公开获星事件",
+      "created": "2026-12-15T00:03:35Z",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "digest": "9bbd316afd2d22ee6eccb1fa942b9c62eeffc288d09a8be011b7bc77bafce9a6",
+      "events": 30,
+      "forks": 6906,
+      "id": "1497050842",
+      "language": "Python",
+      "license": "MIT",
+      "name": "walidboulanouar/freefall",
+      "new_search": true,
+      "posts": [
+        {
+          "author": "punnerud",
+          "metrics": {
+            "24": 94,
+            "6": 15,
+            "before": 1
+          },
+          "source": "HN",
+          "time": 1797317482,
+          "title": "Freefall – Open-source alternative to OpenAI Skydive",
+          "url": "https://news.ycombinator.com/item?id=50901733"
+        },
+        {
+          "author": "github-actions[bot]",
+          "metrics": {
+            "6": 33,
+            "before": 44
+          },
+          "source": "Release",
+          "time": 1797373301,
+          "title": "Freefall v0.2.0",
+          "url": "https://github.com/walidboulanouar/freefall/releases/tag/v0.2.0"
+        },
+        {
+          "author": "github-actions[bot]",
+          "metrics": {},
+          "source": "Release",
+          "time": 1797489811,
+          "title": "Freefall v0.3.0",
+          "url": "https://github.com/walidboulanouar/freefall/releases/tag/v0.3.0"
+        }
+      ],
+      "score": 55.38,
+      "snapshot": "2026-12-23T17:35:49+00:00",
+      "stars": 41383,
+      "summary": "主要语言为 Python。项目自述：The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "timeline": {
+        "daily": {
+          "2026-12-15": 48,
+          "2026-12-16": 89
+        },
+        "milestones": {
+          "1": "2026-12-15 06:13:11",
+          "10": "2026-12-15 11:28:54",
+          "100": "2026-12-16 07:11:40",
+          "50": "2026-12-16 00:19:31"
+        },
+        "records": 137,
+        "spikes": [
+          "2026-12-15",
+          "2026-12-16"
+        ]
+      },
+      "topics": [
+        "ai-agent",
+        "claude",
+        "computer-use",
+        "desktop-agent",
+        "gemini",
+        "linux",
+        "llm",
+        "macos"
+      ],
+      "unavailable": [
+        "stargazers"
+      ]
+    },
+    {
+      "ai": false,
+      "aliases": [
+        "GuangYiDing/OPPO-Pad-Mini-macOS-Release"
+      ],
+      "created": "2026-12-16T14:12:21Z",
+      "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
+      "digest": "edd8718efc26fce64c0322375ab7ee8f50b5e4e21a80c1c81fbb25547e0dd830",
+      "events": 24,
+      "forks": 528,
+      "id": "1499332805",
+      "language": "C++",
+      "license": "NOASSERTION",
+      "name": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "new_search": true,
+      "score": 53.48,
+      "snapshot": "2026-12-23T17:35:49+00:00",
+      "stars": 3510,
+      "summary": "主要语言为 C++。项目自述：Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
+      "topics": []
+    },
+    {
+      "ai": false,
+      "aliases": [
+        "julianpatrick73/Anime-AI-Image-Video-Generator"
+      ],
+      "created": "2026-12-17T18:51:24Z",
+      "description": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
+      "digest": "960acd164b9902ef1b158f1b9eb4c5ac8c2f92330a0ea3632267d8f0e8cc1a2b",
+      "events": 18,
+      "forks": 5,
+      "id": "1501091344",
+      "language": "Python",
+      "license": "MIT",
+      "name": "julianpatrick73/Anime-AI-Image-Video-Generator",
+      "new_search": true,
+      "score": 51.05,
+      "snapshot": "2026-12-23T17:35:49+00:00",
+      "stars": 2239,
+      "summary": "主要语言为 Python。项目自述：Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
+      "topics": [
+        "ai-futa-generator",
+        "ai-futanari-generator",
+        "ai-girl",
+        "ai-waifu",
+        "aigirl",
+        "anime-downloader",
+        "anime-streaming",
+        "anime-tv"
+      ]
+    },
+    {
+      "ai": false,
+      "aliases": [
+        "kesnsandi/Uncensored-AI-Image-Video-Generator"
+      ],
+      "created": "2026-12-15T16:38:48Z",
+      "description": "Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short videos of them right in the chat. No GPU, no setup. Start free: https://dchai.in/g/github.com/sn",
+      "digest": "d646398d0968f277faf2920423b32e554e61b32c1a716d4b1b92bf59c0ebc0cd",
+      "events": 16,
+      "forks": 2,
+      "id": "1498066893",
+      "language": null,
+      "license": "未确认",
+      "name": "kesnsandi/Uncensored-AI-Image-Video-Generator",
+      "new_search": true,
+      "score": 50.07,
+      "snapshot": "2026-12-23T17:35:49+00:00",
+      "stars": 1724,
+      "summary": "主要语言为 未知。项目自述：Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short videos of them right in the chat. No GPU, no setup. Start free: https://dchai.in/g/github.com/sn",
+      "topics": [
+        "ai-animation-generator",
+        "ai-chatbot",
+        "ai-futa-generator",
+        "ai-futanari-generator",
+        "ai-generated-futa",
+        "ai-image-generator-free",
+        "anime-api",
+        "anime-downloader"
+      ]
+    },
+    {
+      "ai": false,
+      "aliases": [
+        "jonathanmuller/NoModem"
+      ],
+      "created": "2026-12-17T08:51:46Z",
+      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+      "digest": "08705bc0a1c02bddef171a329a1c557bf24e181fe5c5d6a87b923f05833bfdff",
+      "events": 15,
+      "forks": 1444,
+      "id": "1500399727",
+      "language": "C",
+      "license": "AGPL-3.0",
+      "name": "jonathanmuller/NoModem",
+      "new_search": true,
+      "score": 49.53,
+      "snapshot": "2026-12-23T17:35:49+00:00",
+      "stars": 10932,
+      "summary": "主要语言为 C。项目自述：LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+      "topics": []
+    },
+    {
+      "ai": false,
+      "aliases": [
+        "jasersandi/AI-Girlfriend-Photo-Video-Generator"
+      ],
+      "created": "2026-12-15T16:19:47Z",
+      "description": "AI girlfriend photo & video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and short videos. Realistic or anime, uncensored for 18+. Start free: https://dchai.in/g/github.com/sn",
+      "digest": "5cdd11af7b0b718cd0234216b023ecdff5c74f8ec2e2d73651f69798a874ae3c",
+      "events": 13,
+      "forks": 1,
+      "id": "1498042957",
+      "language": null,
+      "license": "未确认",
+      "name": "jasersandi/AI-Girlfriend-Photo-Video-Generator",
+      "new_search": true,
+      "score": 48.35,
+      "snapshot": "2026-12-23T17:35:49+00:00",
+      "stars": 1672,
+      "summary": "主要语言为 未知。项目自述：AI girlfriend photo & video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and short videos. Realistic or anime, uncensored for 18+. Start free: https://dchai.in/g/github.com/sn",
+      "topics": [
+        "9anime",
+        "ai-futa-generator",
+        "ai-girfriend-call",
+        "ai-waifu",
+        "aigirl",
+        "anime-app",
+        "anime-streaming",
+        "anime-tv"
+      ]
+    },
+    {
+      "ai": false,
+      "aliases": [
+        "arkanapatrick/AI-Waifu-Generator"
+      ],
+      "created": "2026-12-17T18:14:39Z",
+      "description": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss",
+      "digest": "f6ec55ce51780934e9a201e936e7c7c5a49cfd511ba85e83236b891d807c2f77",
+      "events": 9,
+      "forks": 1,
+      "id": "1501052455",
+      "language": "Python",
+      "license": "MIT",
+      "name": "arkanapatrick/AI-Waifu-Generator",
+      "new_search": true,
+      "score": 45.37,
+      "snapshot": "2026-12-23T17:35:49+00:00",
+      "stars": 1298,
+      "summary": "主要语言为 Python。项目自述：AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss",
+      "topics": [
+        "adult-api",
+        "ai-animation-generator",
+        "ai-companion",
+        "ai-image-generator-free",
+        "anime-api",
+        "anime-downloader",
+        "anime-streaming",
+        "anime-website"
+      ]
+    },
+    {
+      "ai": false,
+      "aliases": [
+        "erlansandi76/AI-Futa-Manhwa-Generator"
+      ],
+      "created": "2026-12-17T18:20:29Z",
+      "description": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn",
+      "digest": "da7cf3efd3098d1aac0243a91d88eebb3acdbfeb42b437611741563ab6b502ef",
+      "events": 8,
+      "forks": 1,
+      "id": "1501058831",
+      "language": "Python",
+      "license": "MIT",
+      "name": "erlansandi76/AI-Futa-Manhwa-Generator",
+      "new_search": true,
+      "score": 44.44,
+      "snapshot": "2026-12-23T17:35:49+00:00",
+      "stars": 1303,
+      "summary": "主要语言为 Python。项目自述：Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn",
+      "topics": [
+        "9anime",
+        "ai-futa-generator",
+        "ai-futanari-generator",
+        "ai-generated-futa",
+        "ai-generator-tools",
+        "ai-girlfriend",
+        "animepahe-anime",
+        "chub"
+      ]
+    }
+  ]
+}

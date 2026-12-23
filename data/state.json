@@ -48,6 +48,10 @@
       "stablyai/orca"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 33
+      },
       "2026-12-22": {
         "complete": true,
         "events": 33
@@ -59,6 +63,10 @@
       "google/GNM"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 23
+      },
       "2026-12-22": {
         "complete": true,
         "events": 8
@@ -76,11 +84,26 @@
       }
     }
   },
+  "1206390571": {
+    "aliases": [
+      "debpalash/VoiceStudio"
+    ],
+    "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 13
+      }
+    }
+  },
   "1209966933": {
     "aliases": [
       "morluto/rea"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 11
+      },
       "2026-12-22": {
         "complete": true,
         "events": 10
@@ -98,11 +121,37 @@
       }
     }
   },
+  "1265145372": {
+    "aliases": [
+      "waychefprize/lossless-scaling"
+    ],
+    "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 31
+      }
+    }
+  },
+  "1265152470": {
+    "aliases": [
+      "AwarenessCobraQuilt/massgrave-activator"
+    ],
+    "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 17
+      }
+    }
+  },
   "1308157901": {
     "aliases": [
       "NVIDIA/NOCA"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 24
+      },
       "2026-12-22": {
         "complete": true,
         "events": 18
@@ -114,6 +163,10 @@
       "Leonxlnx/cinetic"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 22
+      },
       "2026-12-22": {
         "complete": true,
         "events": 19
@@ -136,6 +189,10 @@
       "BaaRai/ARTEX"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 14
+      },
       "2026-12-22": {
         "complete": true,
         "events": 10
@@ -147,6 +204,10 @@
       "twobirdsfly/Hentai-Park"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 39
+      },
       "2026-12-22": {
         "complete": true,
         "events": 8
@@ -158,9 +219,35 @@
       "Ray-lea/Argus"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 18
+      },
       "2026-12-22": {
         "complete": true,
         "events": 8
+      }
+    }
+  },
+  "1432967563": {
+    "aliases": [
+      "ccch1mneyyy/dsh-Go"
+    ],
+    "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 14
+      }
+    }
+  },
+  "1449695486": {
+    "aliases": [
+      "gelenmedya/rustyfiles"
+    ],
+    "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 10
       }
     }
   },
@@ -202,9 +289,24 @@
       "wrong-nebula/sculta"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 12
+      },
       "2026-12-22": {
         "complete": true,
         "events": 9
+      }
+    }
+  },
+  "1486230957": {
+    "aliases": [
+      "skuza-oss/vodka"
+    ],
+    "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 13
       }
     }
   },
@@ -219,6 +321,138 @@
       }
     }
   },
+  "1495844566": {
+    "aliases": [
+      "ds-kimi/keytremor"
+    ],
+    "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 1
+      }
+    }
+  },
+  "1495992640": {
+    "aliases": [
+      "Mikasa-san/Samae"
+    ],
+    "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
+  "1495995018": {
+    "aliases": [
+      "IA-pour-adultes/ai-best-video-tool"
+    ],
+    "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
+  "1496050093": {
+    "aliases": [
+      "ZSeven-W/craft-flow"
+    ],
+    "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 2
+      }
+    }
+  },
+  "1496188667": {
+    "aliases": [
+      "RitOnchain/awesome-free-fable"
+    ],
+    "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
+  "1496311588": {
+    "aliases": [
+      "vanwayplus/open_solved_jepa"
+    ],
+    "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 1
+      }
+    }
+  },
+  "1496357476": {
+    "aliases": [
+      "rustyardorg/rustyard"
+    ],
+    "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 1
+      }
+    }
+  },
+  "1496533865": {
+    "aliases": [
+      "A7s-AI/a7s-builder"
+    ],
+    "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
+  "1496612577": {
+    "aliases": [
+      "nexu-io/opentv"
+    ],
+    "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 2
+      }
+    }
+  },
+  "1496778359": {
+    "aliases": [
+      "vibegameengine/mesh-2-hair"
+    ],
+    "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
+  "1496974666": {
+    "aliases": [
+      "saadkamal/opensky"
+    ],
+    "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 6
+      }
+    }
+  },
+  "1497007252": {
+    "aliases": [
+      "joranemla/hotd0g-files"
+    ],
+    "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
   "1497050842": {
     "ai": false,
     "aliases": [
@@ -226,6 +460,11 @@
     ],
     "digest": "9bbd316afd2d22ee6eccb1fa942b9c62eeffc288d09a8be011b7bc77bafce9a6",
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 30,
+        "stars": 41383
+      },
       "2026-12-22": {
         "complete": true,
         "events": 17,
@@ -239,6 +478,10 @@
       "IdentityCop/car-negotiation-skill"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-22": {
         "complete": true,
         "events": 0
@@ -250,6 +493,10 @@
       "EschatiaLabs/localdive"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 1
+      },
       "2026-12-22": {
         "complete": true,
         "events": 0
@@ -261,6 +508,10 @@
       "teee000/Roll-JEPA"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-22": {
         "complete": true,
         "events": 0
@@ -272,6 +523,10 @@
       "Valen-Team/open-skydive"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-22": {
         "complete": true,
         "events": 0
@@ -283,6 +538,10 @@
       "bharinosha/stock-research"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-22": {
         "complete": true,
         "events": 0
@@ -294,6 +553,10 @@
       "stuible/disbar"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 1
+      },
       "2026-12-22": {
         "complete": true,
         "events": 0
@@ -305,6 +568,10 @@
       "icodehq/icode-dive"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-22": {
         "complete": true,
         "events": 0
@@ -316,6 +583,10 @@
       "lymvista/DeskDive"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 5
+      },
       "2026-12-22": {
         "complete": true,
         "events": 2
@@ -338,6 +609,10 @@
       "geohot0199/JEPA"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-22": {
         "complete": true,
         "events": 0
@@ -349,6 +624,10 @@
       "os6/nocamera"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 1
+      },
       "2026-12-22": {
         "complete": true,
         "events": 1
@@ -360,6 +639,10 @@
       "MURAD135/AgeBloom"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-22": {
         "complete": true,
         "events": 0
@@ -371,6 +654,10 @@
       "KhairallahA/awesome-free-ai"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 2
+      },
       "2026-12-22": {
         "complete": true,
         "events": 0
@@ -384,6 +671,10 @@
     ],
     "digest": "6eaa4548fe25f75ca62c1df62812345b70c909defb0e2029c9eba713f4b618f4",
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 7
+      },
       "2026-12-22": {
         "complete": true,
         "events": 6,
@@ -393,21 +684,33 @@
     "summary": "主要语言为 JavaScript。项目自述：Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation."
   },
   "1498042957": {
+    "ai": false,
     "aliases": [
       "jasersandi/AI-Girlfriend-Photo-Video-Generator"
     ],
+    "digest": "5cdd11af7b0b718cd0234216b023ecdff5c74f8ec2e2d73651f69798a874ae3c",
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 13,
+        "stars": 1672
+      },
       "2026-12-22": {
         "complete": true,
         "events": 0
       }
-    }
+    },
+    "summary": "主要语言为 未知。项目自述：AI girlfriend photo & video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and short videos. Realistic or anime, uncensored for 18+. Start free: https://dchai.in/g/github.com/sn"
   },
   "1498053402": {
     "aliases": [
       "facebookresearch/DeFormer"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-22": {
         "complete": true,
         "events": 0
@@ -415,21 +718,33 @@
     }
   },
   "1498066893": {
+    "ai": false,
     "aliases": [
       "kesnsandi/Uncensored-AI-Image-Video-Generator"
     ],
+    "digest": "d646398d0968f277faf2920423b32e554e61b32c1a716d4b1b92bf59c0ebc0cd",
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 16,
+        "stars": 1724
+      },
       "2026-12-22": {
         "complete": true,
         "events": 0
       }
-    }
+    },
+    "summary": "主要语言为 未知。项目自述：Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short videos of them right in the chat. No GPU, no setup. Start free: https://dchai.in/g/github.com/sn"
   },
   "1498117572": {
     "aliases": [
       "apple-aiml-research/ml-flito"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 1
+      },
       "2026-12-22": {
         "complete": true,
         "events": 0
@@ -443,6 +758,10 @@
     ],
     "digest": "4ad9204cec2e2b981b68dfc7ce69cad85cb7cc4f8f7ad61ef840e2f7559374c4",
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-22": {
         "complete": true,
         "events": 5,
@@ -478,6 +797,10 @@
       "Web-lake/clo-enterprise-2026"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-22": {
         "complete": true,
         "events": 0
@@ -555,6 +878,10 @@
       "fundotinc/joyride"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 1
+      },
       "2026-12-22": {
         "complete": true,
         "events": 0
@@ -566,6 +893,10 @@
       "naklecha/caramel-2"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-22": {
         "complete": true,
         "events": 0
@@ -577,6 +908,10 @@
       "starixs/StarDive"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-22": {
         "complete": true,
         "events": 1
@@ -588,6 +923,10 @@
       "Piwqust/BoltTorrent"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 3
+      },
       "2026-12-22": {
         "complete": true,
         "events": 0
@@ -599,6 +938,10 @@
       "kdrcoding/bmw-headunit-carplay"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-22": {
         "complete": true,
         "events": 1
@@ -610,6 +953,10 @@
       "Prithvi-Web/cinematic-city-blender"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 1
+      },
       "2026-12-22": {
         "complete": true,
         "events": 0
@@ -621,6 +968,10 @@
       "MiG-NJU/MiniSkydive"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-22": {
         "complete": true,
         "events": 3
@@ -632,6 +983,10 @@
       "voyager-so/physika"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-22": {
         "complete": true,
         "events": 0
@@ -643,6 +998,10 @@
       "yushu-ing/MacOverseas"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 2
+      },
       "2026-12-22": {
         "complete": true,
         "events": 1
@@ -654,6 +1013,10 @@
       "huizhi-ai/AI-IAM"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 1
+      },
       "2026-12-22": {
         "complete": true,
         "events": 1
@@ -665,6 +1028,10 @@
       "DanielOu1208/stardive"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-22": {
         "complete": true,
         "events": 2
@@ -676,6 +1043,10 @@
       "tu95/Skypro"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-22": {
         "complete": true,
         "events": 1
@@ -687,6 +1058,10 @@
       "Send-from-my-Claude/AI-book"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 1
+      },
       "2026-12-22": {
         "complete": true,
         "events": 0
@@ -698,6 +1073,10 @@
       "TiElixir/blender-anything"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 2
+      },
       "2026-12-22": {
         "complete": true,
         "events": 1
@@ -709,6 +1088,10 @@
       "SirilLM/siri-llm"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-22": {
         "complete": true,
         "events": 1
@@ -722,6 +1105,11 @@
     ],
     "digest": "edd8718efc26fce64c0322375ab7ee8f50b5e4e21a80c1c81fbb25547e0dd830",
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 24,
+        "stars": 3510
+      },
       "2026-12-22": {
         "complete": true,
         "events": 5,
@@ -735,6 +1123,10 @@
       "xuliang2024/lowb"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-22": {
         "complete": true,
         "events": 0
@@ -746,6 +1138,10 @@
       "alesha-pro/weird-silicon"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-22": {
         "complete": true,
         "events": 0
@@ -757,6 +1153,10 @@
       "wesbos/freshbos"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 1
+      },
       "2026-12-22": {
         "complete": true,
         "events": 0
@@ -768,6 +1168,10 @@
       "facebookincubator/origami-oss"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 1
+      },
       "2026-12-22": {
         "complete": true,
         "events": 0
@@ -779,6 +1183,10 @@
       "emberian/swarmholler"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 3
+      },
       "2026-12-22": {
         "complete": true,
         "events": 0
@@ -790,6 +1198,10 @@
       "xzx34/PaperDraw"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-22": {
         "complete": true,
         "events": 0
@@ -801,6 +1213,10 @@
       "openai/jillclimb"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 3
+      },
       "2026-12-22": {
         "complete": true,
         "events": 1
@@ -812,6 +1228,10 @@
       "kevintngo/handcraft"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 1
+      },
       "2026-12-22": {
         "complete": true,
         "events": 0
@@ -823,6 +1243,10 @@
       "izulin/thinmatmul"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 1
+      },
       "2026-12-22": {
         "complete": true,
         "events": 1
@@ -834,6 +1258,10 @@
       "web-casa/divemakeup"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 2
+      },
       "2026-12-22": {
         "complete": true,
         "events": 0
@@ -845,6 +1273,10 @@
       "AlibabaResearch/SparkDiffusion"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-22": {
         "complete": true,
         "events": 2
@@ -856,6 +1288,10 @@
       "challmy/Sharkode"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-22": {
         "complete": true,
         "events": 0
@@ -867,6 +1303,10 @@
       "jd-opensource/AnyDive"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-22": {
         "complete": true,
         "events": 1
@@ -880,6 +1320,11 @@
     ],
     "digest": "08705bc0a1c02bddef171a329a1c557bf24e181fe5c5d6a87b923f05833bfdff",
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 15,
+        "stars": 10932
+      },
       "2026-12-22": {
         "complete": true,
         "events": 4,
@@ -906,6 +1351,11 @@
     ],
     "digest": "b325a76d673bf484e70174b8956aeeeb63ab0e3bfd2a7bcb8d9cfbefc7b8eaa8",
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 38,
+        "stars": 32218
+      },
       "2026-12-22": {
         "complete": true,
         "events": 13,
@@ -919,6 +1369,10 @@
       "AryaBandhu/jiwa"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 1
+      },
       "2026-12-22": {
         "complete": true,
         "events": 0
@@ -930,6 +1384,10 @@
       "51bodila/101-percent-of-astra-6.3"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-22": {
         "complete": true,
         "events": 1
@@ -937,43 +1395,71 @@
     }
   },
   "1501052455": {
+    "ai": false,
     "aliases": [
       "arkanapatrick/AI-Waifu-Generator"
     ],
+    "digest": "f6ec55ce51780934e9a201e936e7c7c5a49cfd511ba85e83236b891d807c2f77",
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 9,
+        "stars": 1298
+      },
       "2026-12-22": {
         "complete": true,
         "events": 0
       }
-    }
+    },
+    "summary": "主要语言为 Python。项目自述：AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss"
   },
   "1501058831": {
+    "ai": false,
     "aliases": [
       "erlansandi76/AI-Futa-Manhwa-Generator"
     ],
+    "digest": "da7cf3efd3098d1aac0243a91d88eebb3acdbfeb42b437611741563ab6b502ef",
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 8,
+        "stars": 1303
+      },
       "2026-12-22": {
         "complete": true,
         "events": 0
       }
-    }
+    },
+    "summary": "主要语言为 Python。项目自述：Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn"
   },
   "1501091344": {
+    "ai": false,
     "aliases": [
       "julianpatrick73/Anime-AI-Image-Video-Generator"
     ],
+    "digest": "960acd164b9902ef1b158f1b9eb4c5ac8c2f92330a0ea3632267d8f0e8cc1a2b",
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 18,
+        "stars": 2239
+      },
       "2026-12-22": {
         "complete": true,
         "events": 0
       }
-    }
+    },
+    "summary": "主要语言为 Python。项目自述：Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss"
   },
   "1501245021": {
     "aliases": [
       "gmidave/ai-motion-studio"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 3
+      },
       "2026-12-22": {
         "complete": true,
         "events": 0
@@ -985,6 +1471,10 @@
       "JoasASantos/artex-arsenal-kit"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 1
+      },
       "2026-12-22": {
         "complete": true,
         "events": 0
@@ -996,6 +1486,10 @@
       "TestingSpecialist999/Global-AI-API-Gateway-Rankings"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-22": {
         "complete": true,
         "events": 1
@@ -1007,6 +1501,10 @@
       "nyomisellers/WinRAR-Archive-Fix-Helper-v2.0.1"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 2
+      },
       "2026-12-22": {
         "complete": true,
         "events": 1
@@ -1018,6 +1516,10 @@
       "Taichu-AI/ZDTaichu5.1-4B"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 1
+      },
       "2026-12-22": {
         "complete": true,
         "events": 0
@@ -1029,6 +1531,10 @@
       "khang99kl/orca"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-22": {
         "complete": true,
         "events": 0
@@ -1040,6 +1546,10 @@
       "yyexee/dsh-go"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-22": {
         "complete": true,
         "events": 0
@@ -1051,6 +1561,10 @@
       "zeeekh35k/skills"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-22": {
         "complete": true,
         "events": 0
@@ -1062,6 +1576,10 @@
       "bharinosha/t3code"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-22": {
         "complete": true,
         "events": 0
@@ -1073,6 +1591,10 @@
       "binkljinokef/rea"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-22": {
         "complete": true,
         "events": 2
@@ -1084,6 +1606,10 @@
       "vunokfertoas/artex"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-22": {
         "complete": true,
         "events": 0
@@ -1095,6 +1621,10 @@
       "Bndrwe/bob"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 4
+      },
       "2026-12-22": {
         "complete": true,
         "events": 3
@@ -1108,6 +1638,10 @@
     ],
     "digest": "e6161f00b3ba4b665d2964a96befd0cb033736c3db2861e99766513e74f80ee3",
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 5
+      },
       "2026-12-22": {
         "complete": true,
         "events": 4,
@@ -1121,6 +1655,10 @@
       "khanhduytran0/3uFPSync"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 3
+      },
       "2026-12-22": {
         "complete": true,
         "events": 0
@@ -1134,6 +1672,11 @@
     ],
     "digest": "57e5d752546b9aeed9d42ced03e8efa23e8ee5b4710df17bc67da30e89a27383",
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 80,
+        "stars": 23279
+      },
       "2026-12-22": {
         "complete": true,
         "events": 17,
@@ -1142,11 +1685,26 @@
     },
     "summary": "主要语言为 未知。项目自述：MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC"
   },
+  "1503435991": {
+    "aliases": [
+      "tiestorekeeperclient/Lossless-Scaling-Desktop"
+    ],
+    "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 18
+      }
+    }
+  },
   "1503565304": {
     "aliases": [
       "RitOnchain/opentick"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 3
+      },
       "2026-12-22": {
         "complete": true,
         "events": 1
@@ -1158,6 +1716,10 @@
       "soci-art/3uFPSync-iOS"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 2
+      },
       "2026-12-22": {
         "complete": true,
         "events": 0
@@ -1169,6 +1731,10 @@
       "Sudhendra/pretrain-index"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 7
+      },
       "2026-12-22": {
         "complete": true,
         "events": 1
@@ -1180,6 +1746,10 @@
       "BreadJS/elnino"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-22": {
         "complete": true,
         "events": 2
@@ -1191,6 +1761,10 @@
       "PycKamil/skyfall"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-22": {
         "complete": true,
         "events": 1
@@ -1213,6 +1787,10 @@
       "LEXUGE/robotic"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-22": {
         "complete": true,
         "events": 1
@@ -1224,6 +1802,10 @@
       "thom-heinrich/piratecontextprotocol"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-22": {
         "complete": true,
         "events": 0
@@ -1235,6 +1817,10 @@
       "math-fournity/jailbreaks"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 2
+      },
       "2026-12-22": {
         "complete": true,
         "events": 1
@@ -1246,9 +1832,24 @@
       "qybaihe/skyphone"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 3
+      },
       "2026-12-22": {
         "complete": true,
         "events": 3
+      }
+    }
+  },
+  "1504742978": {
+    "aliases": [
+      "ChipBeeRegister/Lossless-Scaling-2026"
+    ],
+    "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 27
       }
     }
   },
@@ -1257,6 +1858,10 @@
       "cicinauramaya/NemesIIS-Mitigation"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 3
+      },
       "2026-12-22": {
         "complete": true,
         "events": 1
@@ -1268,6 +1873,10 @@
       "taehnkim/webxtract"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-22": {
         "complete": true,
         "events": 2
@@ -1281,6 +1890,10 @@
     ],
     "digest": "779dd2b475b2c2db1632bf86d53148200b148e6e3b3882c2bc9754baae50367e",
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-22": {
         "complete": true,
         "events": 23,
@@ -1296,6 +1909,10 @@
     ],
     "digest": "6ed97da7241efa2099667dc4571f7819c6a3e3dabf5aaaa4f8be07e32326e2fa",
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 5
+      },
       "2026-12-22": {
         "complete": true,
         "events": 6,
@@ -1309,6 +1926,10 @@
       "madriztra/Madify"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 2
+      },
       "2026-12-22": {
         "complete": true,
         "events": 1
@@ -1320,6 +1941,10 @@
       "ktiays/UiUi"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 1
+      },
       "2026-12-22": {
         "complete": true,
         "events": 3
@@ -1331,6 +1956,10 @@
       "GiverDiscriminate/BG3ModManager-Chronicle"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-22": {
         "complete": true,
         "events": 0
@@ -1342,6 +1971,10 @@
       "forwardartisantell/Polling-Pulse"
     ],
     "history": {
+      "2026-12-21": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-22": {
         "complete": true,
         "events": 0
