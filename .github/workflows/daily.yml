@@ -12,7 +12,7 @@ on:
 
 permissions:
   contents: write
-  models: read
+
 
 concurrency:
   group: howtheystar-daily
@@ -30,17 +30,26 @@ jobs:
         with:
           python-version: "3.12"
       - run: python -m unittest -v
+      - uses: actions/cache@v4
+        if: github.event_name != 'push' && vars.ENABLE_AI != 'false'
+        with:
+          path: ${{ runner.temp }}/howtheystar/qwen.gguf
+          key: qwen3-1.7b-q8-061b54da
+      - name: Run local Chinese model
+        if: github.event_name != 'push' && vars.ENABLE_AI != 'false'
+        continue-on-error: true
+        run: bash inference.sh
       - name: Collect and research
         if: github.event_name != 'push'
         env:
           GH_TOKEN: ${{ github.token }}
-          MODEL: ${{ vars.MODEL }}
+
           DAY: ${{ inputs.day }}
           AI: ${{ vars.ENABLE_AI }}
         run: |
           args=(--repair)
           if [[ -n "$DAY" ]]; then args+=(--date "$DAY"); fi
-          if [[ "$AI" == "true" ]]; then args+=(--ai); fi
+          if [[ "$AI" != "false" && "${LOCAL_AI:-}" == 1 ]]; then args+=(--ai); fi
           python howtheystar.py "${args[@]}"
       - name: Publish on default branch
         if: github.event_name != 'push'
