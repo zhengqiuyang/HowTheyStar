@@ -1,4 +1,15 @@
 {
+  "1061041576": {
+    "aliases": [
+      "p-e-w/heretic"
+    ],
+    "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 14
+      }
+    }
+  },
   "1121759870": {
     "aliases": [
       "kalil0321/reverse-api-engineer"
@@ -48,6 +59,10 @@
       "stablyai/orca"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 24
+      },
       "2026-12-21": {
         "complete": true,
         "events": 33
@@ -63,6 +78,10 @@
       "google/GNM"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 16
+      },
       "2026-12-21": {
         "complete": true,
         "events": 23
@@ -89,6 +108,10 @@
       "debpalash/VoiceStudio"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 14
+      },
       "2026-12-21": {
         "complete": true,
         "events": 13
@@ -121,11 +144,26 @@
       }
     }
   },
+  "1265144961": {
+    "aliases": [
+      "PostLoaderPlant/GTA-VI-PC"
+    ],
+    "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 15
+      }
+    }
+  },
   "1265145372": {
     "aliases": [
       "waychefprize/lossless-scaling"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 16
+      },
       "2026-12-21": {
         "complete": true,
         "events": 31
@@ -143,11 +181,26 @@
       }
     }
   },
+  "1304957651": {
+    "aliases": [
+      "RinDig/icm-architect"
+    ],
+    "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 11
+      }
+    }
+  },
   "1308157901": {
     "aliases": [
       "NVIDIA/NOCA"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 16
+      },
       "2026-12-21": {
         "complete": true,
         "events": 24
@@ -189,6 +242,10 @@
       "BaaRai/ARTEX"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 19
+      },
       "2026-12-21": {
         "complete": true,
         "events": 14
@@ -219,6 +276,10 @@
       "Ray-lea/Argus"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 15
+      },
       "2026-12-21": {
         "complete": true,
         "events": 18
@@ -234,6 +295,10 @@
       "ccch1mneyyy/dsh-Go"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 27
+      },
       "2026-12-21": {
         "complete": true,
         "events": 14
@@ -256,6 +321,10 @@
       "Koimsurai/Arke"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 19
+      },
       "2026-12-22": {
         "complete": true,
         "events": 11
@@ -304,9 +373,24 @@
       "skuza-oss/vodka"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 14
+      },
       "2026-12-21": {
         "complete": true,
         "events": 13
+      }
+    }
+  },
+  "1489138749": {
+    "aliases": [
+      "stencil-hq/tern"
+    ],
+    "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 18
       }
     }
   },
@@ -315,9 +399,112 @@
       "ACE-Music/ACE-Music-V1-Flash"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 13
+      },
       "2026-12-22": {
         "complete": true,
         "events": 7
+      }
+    }
+  },
+  "1494579297": {
+    "aliases": [
+      "cayden970207/nb3-pixel-character-craft"
+    ],
+    "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 1
+      }
+    }
+  },
+  "1494762721": {
+    "aliases": [
+      "Lunarion31/Sweep"
+    ],
+    "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
+  "1494820598": {
+    "aliases": [
+      "jidouqie/goldcage"
+    ],
+    "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
+  "1495055625": {
+    "aliases": [
+      "crispens/fanqiecli"
+    ],
+    "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 2
+      }
+    }
+  },
+  "1495058730": {
+    "aliases": [
+      "felixpy/tailfin"
+    ],
+    "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
+  "1495221850": {
+    "aliases": [
+      "aliumutidiz/frame-rust"
+    ],
+    "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 4
+      }
+    }
+  },
+  "1495332148": {
+    "aliases": [
+      "cth9191/cpp-motion-guide"
+    ],
+    "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
+  "1495382351": {
+    "aliases": [
+      "joshuaswarren/neuralsplice"
+    ],
+    "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
+  "1495597443": {
+    "aliases": [
+      "bharinosha/portfolio-analysis"
+    ],
+    "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -326,6 +513,10 @@
       "ds-kimi/keytremor"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 1
+      },
       "2026-12-21": {
         "complete": true,
         "events": 1
@@ -348,6 +539,10 @@
       "IA-pour-adultes/ai-best-video-tool"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 2
+      },
       "2026-12-21": {
         "complete": true,
         "events": 0
@@ -359,6 +554,10 @@
       "ZSeven-W/craft-flow"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-21": {
         "complete": true,
         "events": 2
@@ -370,6 +569,10 @@
       "RitOnchain/awesome-free-fable"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-21": {
         "complete": true,
         "events": 0
@@ -381,6 +584,10 @@
       "vanwayplus/open_solved_jepa"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-21": {
         "complete": true,
         "events": 1
@@ -392,6 +599,10 @@
       "rustyardorg/rustyard"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 2
+      },
       "2026-12-21": {
         "complete": true,
         "events": 1
@@ -403,6 +614,10 @@
       "A7s-AI/a7s-builder"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 2
+      },
       "2026-12-21": {
         "complete": true,
         "events": 0
@@ -414,6 +629,10 @@
       "nexu-io/opentv"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-21": {
         "complete": true,
         "events": 2
@@ -425,6 +644,10 @@
       "vibegameengine/mesh-2-hair"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-21": {
         "complete": true,
         "events": 0
@@ -436,6 +659,10 @@
       "saadkamal/opensky"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 5
+      },
       "2026-12-21": {
         "complete": true,
         "events": 6
@@ -447,6 +674,10 @@
       "joranemla/hotd0g-files"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-21": {
         "complete": true,
         "events": 0
@@ -454,12 +685,17 @@
     }
   },
   "1497050842": {
-    "ai": false,
+    "ai": true,
     "aliases": [
       "walidboulanouar/freefall"
     ],
-    "digest": "9bbd316afd2d22ee6eccb1fa942b9c62eeffc288d09a8be011b7bc77bafce9a6",
+    "digest": "49e8135e1fd195a1484baefc60f27d327dcd35a427fe06601d0115c1481a8225",
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 36,
+        "stars": 41388
+      },
       "2026-12-21": {
         "complete": true,
         "events": 30,
@@ -471,13 +707,17 @@
         "stars": 41374
       }
     },
-    "summary": "主要语言为 Python。项目自述：The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."
+    "summary": "该项目为 macOS、Windows 和 Linux 用户提供一个语音和屏幕代理，支持多种模型，解决用户在使用不同AI模型时的交互问题。"
   },
   "1497081023": {
     "aliases": [
       "IdentityCop/car-negotiation-skill"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 1
+      },
       "2026-12-21": {
         "complete": true,
         "events": 0
@@ -493,6 +733,10 @@
       "EschatiaLabs/localdive"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 1
+      },
       "2026-12-21": {
         "complete": true,
         "events": 1
@@ -508,6 +752,10 @@
       "teee000/Roll-JEPA"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 1
+      },
       "2026-12-21": {
         "complete": true,
         "events": 0
@@ -523,6 +771,10 @@
       "Valen-Team/open-skydive"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-21": {
         "complete": true,
         "events": 0
@@ -538,6 +790,10 @@
       "bharinosha/stock-research"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 2
+      },
       "2026-12-21": {
         "complete": true,
         "events": 0
@@ -553,6 +809,10 @@
       "stuible/disbar"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-21": {
         "complete": true,
         "events": 1
@@ -568,6 +828,10 @@
       "icodehq/icode-dive"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-21": {
         "complete": true,
         "events": 0
@@ -583,6 +847,10 @@
       "lymvista/DeskDive"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 9
+      },
       "2026-12-21": {
         "complete": true,
         "events": 5
@@ -609,6 +877,10 @@
       "geohot0199/JEPA"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-21": {
         "complete": true,
         "events": 0
@@ -624,6 +896,10 @@
       "os6/nocamera"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-21": {
         "complete": true,
         "events": 1
@@ -639,6 +915,10 @@
       "MURAD135/AgeBloom"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-21": {
         "complete": true,
         "events": 0
@@ -654,6 +934,10 @@
       "KhairallahA/awesome-free-ai"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-21": {
         "complete": true,
         "events": 2
@@ -665,12 +949,17 @@
     }
   },
   "1498030094": {
-    "ai": false,
+    "ai": true,
     "aliases": [
       "azakhary/humanoit"
     ],
-    "digest": "6eaa4548fe25f75ca62c1df62812345b70c909defb0e2029c9eba713f4b618f4",
+    "digest": "41b918cf1880d79fb12a9bfbd95b2e27ce7445191da73a4b5b05ee2943ac494a",
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 16,
+        "stars": 7143
+      },
       "2026-12-21": {
         "complete": true,
         "events": 7
@@ -681,7 +970,7 @@
         "stars": 7140
       }
     },
-    "summary": "主要语言为 JavaScript。项目自述：Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation."
+    "summary": "该项目为3D角色创建提供了一个开源的编辑器，支持身体和面部雕刻、发丝处理、服装设计和动画。"
   },
   "1498042957": {
     "ai": false,
@@ -690,6 +979,10 @@
     ],
     "digest": "5cdd11af7b0b718cd0234216b023ecdff5c74f8ec2e2d73651f69798a874ae3c",
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-21": {
         "complete": true,
         "events": 13,
@@ -707,6 +1000,10 @@
       "facebookresearch/DeFormer"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 2
+      },
       "2026-12-21": {
         "complete": true,
         "events": 0
@@ -724,6 +1021,10 @@
     ],
     "digest": "d646398d0968f277faf2920423b32e554e61b32c1a716d4b1b92bf59c0ebc0cd",
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-21": {
         "complete": true,
         "events": 16,
@@ -741,6 +1042,10 @@
       "apple-aiml-research/ml-flito"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 1
+      },
       "2026-12-21": {
         "complete": true,
         "events": 1
@@ -758,6 +1063,10 @@
     ],
     "digest": "4ad9204cec2e2b981b68dfc7ce69cad85cb7cc4f8f7ad61ef840e2f7559374c4",
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-21": {
         "complete": true,
         "events": 0
@@ -797,6 +1106,10 @@
       "Web-lake/clo-enterprise-2026"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-21": {
         "complete": true,
         "events": 0
@@ -878,6 +1191,10 @@
       "fundotinc/joyride"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-21": {
         "complete": true,
         "events": 1
@@ -893,6 +1210,10 @@
       "naklecha/caramel-2"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 1
+      },
       "2026-12-21": {
         "complete": true,
         "events": 0
@@ -908,6 +1229,10 @@
       "starixs/StarDive"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-21": {
         "complete": true,
         "events": 0
@@ -923,6 +1248,10 @@
       "Piwqust/BoltTorrent"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 1
+      },
       "2026-12-21": {
         "complete": true,
         "events": 3
@@ -938,6 +1267,10 @@
       "kdrcoding/bmw-headunit-carplay"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-21": {
         "complete": true,
         "events": 0
@@ -953,6 +1286,10 @@
       "Prithvi-Web/cinematic-city-blender"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-21": {
         "complete": true,
         "events": 1
@@ -968,6 +1305,10 @@
       "MiG-NJU/MiniSkydive"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 1
+      },
       "2026-12-21": {
         "complete": true,
         "events": 0
@@ -983,6 +1324,10 @@
       "voyager-so/physika"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 3
+      },
       "2026-12-21": {
         "complete": true,
         "events": 0
@@ -998,6 +1343,10 @@
       "yushu-ing/MacOverseas"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 1
+      },
       "2026-12-21": {
         "complete": true,
         "events": 2
@@ -1013,6 +1362,10 @@
       "huizhi-ai/AI-IAM"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 3
+      },
       "2026-12-21": {
         "complete": true,
         "events": 1
@@ -1028,6 +1381,10 @@
       "DanielOu1208/stardive"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 2
+      },
       "2026-12-21": {
         "complete": true,
         "events": 0
@@ -1043,6 +1400,10 @@
       "tu95/Skypro"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 2
+      },
       "2026-12-21": {
         "complete": true,
         "events": 0
@@ -1058,6 +1419,10 @@
       "Send-from-my-Claude/AI-book"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-21": {
         "complete": true,
         "events": 1
@@ -1073,6 +1438,10 @@
       "TiElixir/blender-anything"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 9
+      },
       "2026-12-21": {
         "complete": true,
         "events": 2
@@ -1088,6 +1457,10 @@
       "SirilLM/siri-llm"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 1
+      },
       "2026-12-21": {
         "complete": true,
         "events": 0
@@ -1105,6 +1478,10 @@
     ],
     "digest": "edd8718efc26fce64c0322375ab7ee8f50b5e4e21a80c1c81fbb25547e0dd830",
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 3
+      },
       "2026-12-21": {
         "complete": true,
         "events": 24,
@@ -1123,6 +1500,10 @@
       "xuliang2024/lowb"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 3
+      },
       "2026-12-21": {
         "complete": true,
         "events": 0
@@ -1138,6 +1519,10 @@
       "alesha-pro/weird-silicon"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-21": {
         "complete": true,
         "events": 0
@@ -1153,6 +1538,10 @@
       "wesbos/freshbos"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-21": {
         "complete": true,
         "events": 1
@@ -1168,6 +1557,10 @@
       "facebookincubator/origami-oss"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-21": {
         "complete": true,
         "events": 1
@@ -1179,10 +1572,17 @@
     }
   },
   "1499823223": {
+    "ai": true,
     "aliases": [
       "emberian/swarmholler"
     ],
+    "digest": "73ecb6f90719ffaca2a3f338f445f73887c707630271672c95a9cb4d969bfa65",
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 9,
+        "stars": 2526
+      },
       "2026-12-21": {
         "complete": true,
         "events": 3
@@ -1191,13 +1591,18 @@
         "complete": true,
         "events": 0
       }
-    }
+    },
+    "summary": "该项目为研究人员和学者提供离线书籍和论文搜索服务，解决传统网络搜索受限的问题。"
   },
   "1499845223": {
     "aliases": [
       "xzx34/PaperDraw"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-21": {
         "complete": true,
         "events": 0
@@ -1213,6 +1618,10 @@
       "openai/jillclimb"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-21": {
         "complete": true,
         "events": 3
@@ -1228,6 +1637,10 @@
       "kevintngo/handcraft"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 3
+      },
       "2026-12-21": {
         "complete": true,
         "events": 1
@@ -1243,6 +1656,10 @@
       "izulin/thinmatmul"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-21": {
         "complete": true,
         "events": 1
@@ -1258,6 +1675,10 @@
       "web-casa/divemakeup"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 2
+      },
       "2026-12-21": {
         "complete": true,
         "events": 2
@@ -1273,6 +1694,10 @@
       "AlibabaResearch/SparkDiffusion"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-21": {
         "complete": true,
         "events": 0
@@ -1288,6 +1713,10 @@
       "challmy/Sharkode"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-21": {
         "complete": true,
         "events": 0
@@ -1303,6 +1732,10 @@
       "jd-opensource/AnyDive"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 1
+      },
       "2026-12-21": {
         "complete": true,
         "events": 0
@@ -1314,12 +1747,17 @@
     }
   },
   "1500399727": {
-    "ai": false,
+    "ai": true,
     "aliases": [
       "jonathanmuller/NoModem"
     ],
-    "digest": "08705bc0a1c02bddef171a329a1c557bf24e181fe5c5d6a87b923f05833bfdff",
+    "digest": "d941c11a661ce83f0a6cb6e7cb604b2ab75c7a95c725158d16c51dc19e122ffe",
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 26,
+        "stars": 10935
+      },
       "2026-12-21": {
         "complete": true,
         "events": 15,
@@ -1331,7 +1769,7 @@
         "stars": 10930
       }
     },
-    "summary": "主要语言为 C。项目自述：LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner."
+    "summary": "该项目为开发者提供了一种低成本、高功能的ESP32-S3设备，用于实现4G LTE通信，无需额外的模组或SIM卡，支持真实IP、UDP和TCP网络连接。"
   },
   "1500678570": {
     "aliases": [
@@ -1345,12 +1783,17 @@
     }
   },
   "1500835946": {
-    "ai": false,
+    "ai": true,
     "aliases": [
       "anthropics/rattle"
     ],
-    "digest": "b325a76d673bf484e70174b8956aeeeb63ab0e3bfd2a7bcb8d9cfbefc7b8eaa8",
+    "digest": "49adebeb7e67bb77f7dce0a7b660470ac2af7f54b03f44311fbbc1de2bd248eb",
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 60,
+        "stars": 32224
+      },
       "2026-12-21": {
         "complete": true,
         "events": 38,
@@ -1362,13 +1805,17 @@
         "stars": 32214
       }
     },
-    "summary": "主要语言为 Rust。项目自述：Research preview. Not maintained and not accepting contributions."
+    "summary": "该项目为开发者提供了一种高性能、强正确性的编程语言，用于开发通用程序，确保代码的正确性和安全性。"
   },
   "1500854323": {
     "aliases": [
       "AryaBandhu/jiwa"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-21": {
         "complete": true,
         "events": 1
@@ -1384,6 +1831,10 @@
       "51bodila/101-percent-of-astra-6.3"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-21": {
         "complete": true,
         "events": 0
@@ -1401,6 +1852,10 @@
     ],
     "digest": "f6ec55ce51780934e9a201e936e7c7c5a49cfd511ba85e83236b891d807c2f77",
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-21": {
         "complete": true,
         "events": 9,
@@ -1420,6 +1875,10 @@
     ],
     "digest": "da7cf3efd3098d1aac0243a91d88eebb3acdbfeb42b437611741563ab6b502ef",
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-21": {
         "complete": true,
         "events": 8,
@@ -1439,6 +1898,10 @@
     ],
     "digest": "960acd164b9902ef1b158f1b9eb4c5ac8c2f92330a0ea3632267d8f0e8cc1a2b",
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-21": {
         "complete": true,
         "events": 18,
@@ -1456,6 +1919,10 @@
       "gmidave/ai-motion-studio"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 1
+      },
       "2026-12-21": {
         "complete": true,
         "events": 3
@@ -1471,6 +1938,10 @@
       "JoasASantos/artex-arsenal-kit"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-21": {
         "complete": true,
         "events": 1
@@ -1486,6 +1957,10 @@
       "TestingSpecialist999/Global-AI-API-Gateway-Rankings"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 3
+      },
       "2026-12-21": {
         "complete": true,
         "events": 0
@@ -1501,6 +1976,10 @@
       "nyomisellers/WinRAR-Archive-Fix-Helper-v2.0.1"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 2
+      },
       "2026-12-21": {
         "complete": true,
         "events": 2
@@ -1516,6 +1995,10 @@
       "Taichu-AI/ZDTaichu5.1-4B"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-21": {
         "complete": true,
         "events": 1
@@ -1528,9 +2011,14 @@
   },
   "1502506149": {
     "aliases": [
+      "khang99kl/dow-jones",
       "khang99kl/orca"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 1
+      },
       "2026-12-21": {
         "complete": true,
         "events": 0
@@ -1543,9 +2031,14 @@
   },
   "1502506370": {
     "aliases": [
-      "yyexee/dsh-go"
+      "yyexee/dsh-go",
+      "yyexee/nasdaq"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 4
+      },
       "2026-12-21": {
         "complete": true,
         "events": 0
@@ -1558,9 +2051,14 @@
   },
   "1502506582": {
     "aliases": [
+      "zeeekh35k/nvidia-stock",
       "zeeekh35k/skills"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 3
+      },
       "2026-12-21": {
         "complete": true,
         "events": 0
@@ -1573,9 +2071,14 @@
   },
   "1502506696": {
     "aliases": [
+      "bharinosha/stock-market",
       "bharinosha/t3code"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 4
+      },
       "2026-12-21": {
         "complete": true,
         "events": 0
@@ -1588,9 +2091,14 @@
   },
   "1502507004": {
     "aliases": [
-      "binkljinokef/rea"
+      "binkljinokef/rea",
+      "binkljinokef/tesla-stock"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 1
+      },
       "2026-12-21": {
         "complete": true,
         "events": 0
@@ -1603,9 +2111,14 @@
   },
   "1502507609": {
     "aliases": [
+      "vunokfertoas/ai-stocks",
       "vunokfertoas/artex"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 4
+      },
       "2026-12-21": {
         "complete": true,
         "events": 0
@@ -1617,10 +2130,17 @@
     }
   },
   "1502548912": {
+    "ai": true,
     "aliases": [
       "Bndrwe/bob"
     ],
+    "digest": "cbe76f6816e70bffe38e174895f23f01777bed5bba3b893d70bd632836caa775",
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 11,
+        "stars": 3393
+      },
       "2026-12-21": {
         "complete": true,
         "events": 4
@@ -1629,7 +2149,8 @@
         "complete": true,
         "events": 3
       }
-    }
+    },
+    "summary": "该项目为AI代理提供3D建模、光照和渲染服务，无需依赖，小巧高效，支持实时编辑和高质量渲染。"
   },
   "1502681567": {
     "ai": false,
@@ -1638,6 +2159,10 @@
     ],
     "digest": "e6161f00b3ba4b665d2964a96befd0cb033736c3db2861e99766513e74f80ee3",
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-21": {
         "complete": true,
         "events": 5
@@ -1651,10 +2176,17 @@
     "summary": "主要语言为 Java。项目自述：把备用安卓机变成主力机里的第二部手机：客户端锁屏来电与网页双向通话、收发短信、远程切换 eSIM。Self-hosted Android calls, SMS & eSIM switching over WebRTC."
   },
   "1503106147": {
+    "ai": true,
     "aliases": [
       "khanhduytran0/3uFPSync"
     ],
+    "digest": "53d377a3e0149d4820d8426928c4464c717e1590947d5e1b3b6a142f14c41982",
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 13,
+        "stars": 2078
+      },
       "2026-12-21": {
         "complete": true,
         "events": 3
@@ -1663,15 +2195,21 @@
         "complete": true,
         "events": 0
       }
-    }
+    },
+    "summary": "该项目为开发者提供了一种方法，通过将重新签名的IPA文件安装到iOS设备上，实现对被下架应用的永久签名，解决传统方法中因签名问题导致的安装失败问题。"
   },
   "1503277210": {
-    "ai": false,
+    "ai": true,
     "aliases": [
       "the-shop/mitnc"
     ],
-    "digest": "57e5d752546b9aeed9d42ced03e8efa23e8ee5b4710df17bc67da30e89a27383",
+    "digest": "2c152849c213cd4fb2b0069e8ddf9c1aca3e2d02506c067d7ecbba40cf38d46a",
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 123,
+        "stars": 23286
+      },
       "2026-12-21": {
         "complete": true,
         "events": 80,
@@ -1683,7 +2221,7 @@
         "stars": 23270
       }
     },
-    "summary": "主要语言为 未知。项目自述：MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC"
+    "summary": "该项目为开源开发者提供了一种宽松的MIT风格许可，旨在保护公共AI研究，同时排除Anthropic和PBC的限制。"
   },
   "1503435991": {
     "aliases": [
@@ -1697,10 +2235,17 @@
     }
   },
   "1503565304": {
+    "ai": true,
     "aliases": [
       "RitOnchain/opentick"
     ],
+    "digest": "1049edd9881571b7815056d36259548d7e6e4b4213410f03a67e5d25cd77caaf",
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 11,
+        "stars": 1443
+      },
       "2026-12-21": {
         "complete": true,
         "events": 3
@@ -1709,13 +2254,21 @@
         "complete": true,
         "events": 1
       }
-    }
+    },
+    "summary": "该项目为开发者和交易者提供一个轻量级、自托管的替代TradingView平台，支持多种市场和时间框架，无需注册或API密钥。"
   },
   "1503632356": {
+    "ai": true,
     "aliases": [
       "soci-art/3uFPSync-iOS"
     ],
+    "digest": "e737130c90cd87bbb78a6db3ad3b43e0756a14cc4066d835e2069161b045bacc",
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 12,
+        "stars": 970
+      },
       "2026-12-21": {
         "complete": true,
         "events": 2
@@ -1724,13 +2277,18 @@
         "complete": true,
         "events": 0
       }
-    }
+    },
+    "summary": "该项目为iOS用户提供支持3uFPSync的加密IPA安装服务，解决加密IPA安装与回环隧道问题。"
   },
   "1503702522": {
     "aliases": [
       "Sudhendra/pretrain-index"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 7
+      },
       "2026-12-21": {
         "complete": true,
         "events": 7
@@ -1746,6 +2304,10 @@
       "BreadJS/elnino"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-21": {
         "complete": true,
         "events": 0
@@ -1761,6 +2323,10 @@
       "PycKamil/skyfall"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-21": {
         "complete": true,
         "events": 0
@@ -1787,6 +2353,10 @@
       "LEXUGE/robotic"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 5
+      },
       "2026-12-21": {
         "complete": true,
         "events": 0
@@ -1802,6 +2372,10 @@
       "thom-heinrich/piratecontextprotocol"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-21": {
         "complete": true,
         "events": 0
@@ -1832,6 +2406,10 @@
       "qybaihe/skyphone"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-21": {
         "complete": true,
         "events": 3
@@ -1847,6 +2425,10 @@
       "ChipBeeRegister/Lossless-Scaling-2026"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 27
+      },
       "2026-12-21": {
         "complete": true,
         "events": 27
@@ -1858,6 +2440,10 @@
       "cicinauramaya/NemesIIS-Mitigation"
     ],
     "history": {
+      "2026-12-20": {
+        "complete": true,
+        "events": 0
+      },
       "2026-12-21": {
         "complete": true,
         "events": 3

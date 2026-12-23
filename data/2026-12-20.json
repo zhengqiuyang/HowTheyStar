@@ -1,0 +1,371 @@
+{
+  "date": "2026-12-20",
+  "missing": [],
+  "projects": [
+    {
+      "ai": true,
+      "ai_reason": "该产品提供宽松的MIT风格许可，吸引开源开发者参与AI研究，避免与Anthropic和PBC的限制冲突。",
+      "aliases": [
+        "the-shop/mitnc"
+      ],
+      "analysis": "样本中未检出单日显著突增，暂不能判断传播原因。 模型推测：该产品提供宽松的MIT风格许可，吸引开源开发者参与AI研究，避免与Anthropic和PBC的限制冲突。",
+      "basis": "ClickHouse 公开获星事件",
+      "created": "2026-12-19T13:24:49Z",
+      "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "digest": "2c152849c213cd4fb2b0069e8ddf9c1aca3e2d02506c067d7ecbba40cf38d46a",
+      "events": 123,
+      "forks": 648,
+      "id": "1503277210",
+      "language": null,
+      "license": "NOASSERTION",
+      "name": "the-shop/mitnc",
+      "new_search": true,
+      "posts": [
+        {
+          "author": "grej",
+          "metrics": {},
+          "source": "HN",
+          "time": 1797696891,
+          "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+          "url": "https://news.ycombinator.com/item?id=50966598"
+        }
+      ],
+      "score": 67.65,
+      "snapshot": "2026-12-23T17:42:18+00:00",
+      "stars": 23286,
+      "summary": "该项目为开源开发者提供了一种宽松的MIT风格许可，旨在保护公共AI研究，同时排除Anthropic和PBC的限制。",
+      "timeline": {
+        "daily": {},
+        "milestones": {},
+        "records": 0,
+        "spikes": []
+      },
+      "topics": [],
+      "unavailable": [
+        "stargazers"
+      ]
+    },
+    {
+      "ai": true,
+      "ai_reason": "该语言支持高效的内存管理，可减少内存泄漏风险，提升程序运行稳定性。",
+      "aliases": [
+        "anthropics/rattle"
+      ],
+      "analysis": "样本中未检出单日显著突增，暂不能判断传播原因。 模型推测：该语言支持高效的内存管理，可减少内存泄漏风险，提升程序运行稳定性。",
+      "basis": "ClickHouse 公开获星事件",
+      "created": "2026-12-17T15:10:54Z",
+      "description": "",
+      "digest": "49adebeb7e67bb77f7dce0a7b660470ac2af7f54b03f44311fbbc1de2bd248eb",
+      "events": 60,
+      "forks": 2683,
+      "id": "1500835946",
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "name": "anthropics/rattle",
+      "new_search": true,
+      "posts": [
+        {
+          "author": "linguisticsjunk",
+          "metrics": {},
+          "source": "HN",
+          "time": 1797606416,
+          "title": "Rattle: Anthropic's Formally Verified Rust",
+          "url": "https://news.ycombinator.com/item?id=50952448"
+        },
+        {
+          "author": "guybedo",
+          "metrics": {},
+          "source": "HN",
+          "time": 1797610501,
+          "title": "Anthropic's Rattle Language",
+          "url": "https://news.ycombinator.com/item?id=50953345"
+        },
+        {
+          "author": "ent101",
+          "metrics": {},
+          "source": "HN",
+          "time": 1797707520,
+          "title": "No Thanks",
+          "url": "https://news.ycombinator.com/item?id=50968830"
+        },
+        {
+          "author": "giis",
+          "metrics": {},
+          "source": "HN",
+          "time": 1797761198,
+          "title": "No Thanks",
+          "url": "https://news.ycombinator.com/item?id=50975211"
+        },
+        {
+          "author": "ajbt200128",
+          "metrics": {},
+          "source": "HN",
+          "time": 1797789352,
+          "title": "Please consider making Rattle private",
+          "url": "https://news.ycombinator.com/item?id=50979555"
+        }
+      ],
+      "score": 61.37,
+      "snapshot": "2026-12-23T17:42:18+00:00",
+      "stars": 32224,
+      "summary": "该项目为开发者提供了一种高性能、强正确性的编程语言，用于开发通用程序，确保代码的正确性和安全性。",
+      "timeline": {
+        "daily": {},
+        "milestones": {},
+        "records": 0,
+        "spikes": []
+      },
+      "topics": [],
+      "unavailable": [
+        "stargazers"
+      ]
+    },
+    {
+      "ai": true,
+      "ai_reason": "该产品提供跨平台的语音和屏幕代理功能，支持多种AI模型，能够提升用户在不同AI模型间的交互体验。",
+      "aliases": [
+        "walidboulanouar/freefall"
+      ],
+      "analysis": "2026-12-15 记录到 48 次获星，达到异常阈值。 此前 72 小时至当日结束有相关记录，可能促成曝光：[HN](https://news.ycombinator.com/item?id=50901733)、[Release](https://github.com/walidboulanouar/freefall/releases/tag/v0.2.0) 根据仓库简介推测：与已有产品直接对比，用户容易理解迁移价值。 模型推测：该产品提供跨平台的语音和屏幕代理功能，支持多种AI模型，能够提升用户在不同AI模型间的交互体验。",
+      "basis": "ClickHouse 公开获星事件",
+      "created": "2026-12-15T00:03:35Z",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "digest": "49e8135e1fd195a1484baefc60f27d327dcd35a427fe06601d0115c1481a8225",
+      "events": 36,
+      "forks": 6908,
+      "id": "1497050842",
+      "language": "Python",
+      "license": "MIT",
+      "name": "walidboulanouar/freefall",
+      "new_search": true,
+      "posts": [
+        {
+          "author": "punnerud",
+          "metrics": {
+            "24": 94,
+            "6": 15,
+            "before": 1
+          },
+          "source": "HN",
+          "time": 1797317482,
+          "title": "Freefall – Open-source alternative to OpenAI Skydive",
+          "url": "https://news.ycombinator.com/item?id=50901733"
+        },
+        {
+          "author": "github-actions[bot]",
+          "metrics": {
+            "6": 33,
+            "before": 44
+          },
+          "source": "Release",
+          "time": 1797373301,
+          "title": "Freefall v0.2.0",
+          "url": "https://github.com/walidboulanouar/freefall/releases/tag/v0.2.0"
+        },
+        {
+          "author": "github-actions[bot]",
+          "metrics": {},
+          "source": "Release",
+          "time": 1797489811,
+          "title": "Freefall v0.3.0",
+          "url": "https://github.com/walidboulanouar/freefall/releases/tag/v0.3.0"
+        }
+      ],
+      "score": 56.95,
+      "snapshot": "2026-12-23T17:42:18+00:00",
+      "stars": 41388,
+      "summary": "该项目为 macOS、Windows 和 Linux 用户提供一个语音和屏幕代理，支持多种模型，解决用户在使用不同AI模型时的交互问题。",
+      "timeline": {
+        "daily": {
+          "2026-12-15": 48,
+          "2026-12-16": 89
+        },
+        "milestones": {
+          "1": "2026-12-15 06:13:11",
+          "10": "2026-12-15 11:28:54",
+          "100": "2026-12-16 07:11:40",
+          "50": "2026-12-16 00:19:31"
+        },
+        "records": 137,
+        "spikes": [
+          "2026-12-15",
+          "2026-12-16"
+        ]
+      },
+      "topics": [
+        "ai-agent",
+        "claude",
+        "computer-use",
+        "desktop-agent",
+        "gemini",
+        "linux",
+        "llm",
+        "macos"
+      ],
+      "unavailable": [
+        "stargazers"
+      ]
+    },
+    {
+      "ai": true,
+      "aliases": [
+        "jonathanmuller/NoModem"
+      ],
+      "created": "2026-12-17T08:51:46Z",
+      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+      "digest": "d941c11a661ce83f0a6cb6e7cb604b2ab75c7a95c725158d16c51dc19e122ffe",
+      "events": 26,
+      "forks": 1445,
+      "id": "1500399727",
+      "language": "C",
+      "license": "AGPL-3.0",
+      "name": "jonathanmuller/NoModem",
+      "new_search": true,
+      "score": 54.16,
+      "snapshot": "2026-12-23T17:42:18+00:00",
+      "stars": 10935,
+      "summary": "该项目为开发者提供了一种低成本、高功能的ESP32-S3设备，用于实现4G LTE通信，无需额外的模组或SIM卡，支持真实IP、UDP和TCP网络连接。",
+      "topics": []
+    },
+    {
+      "ai": true,
+      "aliases": [
+        "azakhary/humanoit"
+      ],
+      "created": "2026-12-15T16:09:30Z",
+      "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "digest": "41b918cf1880d79fb12a9bfbd95b2e27ce7445191da73a4b5b05ee2943ac494a",
+      "events": 16,
+      "forks": 1048,
+      "id": "1498030094",
+      "language": "JavaScript",
+      "license": "MIT",
+      "name": "azakhary/humanoit",
+      "new_search": true,
+      "score": 50.07,
+      "snapshot": "2026-12-23T17:42:18+00:00",
+      "stars": 7143,
+      "summary": "该项目为3D角色创建提供了一个开源的编辑器，支持身体和面部雕刻、发丝处理、服装设计和动画。",
+      "topics": []
+    },
+    {
+      "ai": true,
+      "aliases": [
+        "khanhduytran0/3uFPSync"
+      ],
+      "created": "2026-12-19T10:07:18Z",
+      "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+      "digest": "53d377a3e0149d4820d8426928c4464c717e1590947d5e1b3b6a142f14c41982",
+      "events": 13,
+      "forks": 355,
+      "id": "1503106147",
+      "language": "Python",
+      "license": "MIT",
+      "name": "khanhduytran0/3uFPSync",
+      "new_search": true,
+      "score": 48.35,
+      "snapshot": "2026-12-23T17:42:18+00:00",
+      "stars": 2078,
+      "summary": "该项目为开发者提供了一种方法，通过将重新签名的IPA文件安装到iOS设备上，实现对被下架应用的永久签名，解决传统方法中因签名问题导致的安装失败问题。",
+      "topics": []
+    },
+    {
+      "ai": true,
+      "aliases": [
+        "soci-art/3uFPSync-iOS"
+      ],
+      "created": "2026-12-19T19:41:53Z",
+      "description": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3uFPSync with aid native encrypted IPA + 3uTools c1f2 dual-channel install, on-device wireless pairing and built-in loopback.",
+      "digest": "e737130c90cd87bbb78a6db3ad3b43e0756a14cc4066d835e2069161b045bacc",
+      "events": 12,
+      "forks": 117,
+      "id": "1503632356",
+      "language": "Swift",
+      "license": "MIT",
+      "name": "soci-art/3uFPSync-iOS",
+      "new_search": true,
+      "score": 47.58,
+      "snapshot": "2026-12-23T17:42:18+00:00",
+      "stars": 970,
+      "summary": "该项目为iOS用户提供支持3uFPSync的加密IPA安装服务，解决加密IPA安装与回环隧道问题。",
+      "topics": []
+    },
+    {
+      "ai": true,
+      "aliases": [
+        "RitOnchain/opentick"
+      ],
+      "created": "2026-12-19T18:23:00Z",
+      "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+      "digest": "1049edd9881571b7815056d36259548d7e6e4b4213410f03a67e5d25cd77caaf",
+      "events": 11,
+      "forks": 199,
+      "id": "1503565304",
+      "language": "HTML",
+      "license": "MIT",
+      "name": "RitOnchain/opentick",
+      "new_search": true,
+      "score": 46.98,
+      "snapshot": "2026-12-23T17:42:18+00:00",
+      "stars": 1443,
+      "summary": "该项目为开发者和交易者提供一个轻量级、自托管的替代TradingView平台，支持多种市场和时间框架，无需注册或API密钥。",
+      "topics": [
+        "anthropic",
+        "rattle",
+        "self-hosted",
+        "tradingview-alternative"
+      ]
+    },
+    {
+      "ai": true,
+      "aliases": [
+        "Bndrwe/bob"
+      ],
+      "created": "2026-12-18T20:56:48Z",
+      "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
+      "digest": "cbe76f6816e70bffe38e174895f23f01777bed5bba3b893d70bd632836caa775",
+      "events": 11,
+      "forks": 304,
+      "id": "1502548912",
+      "language": "Python",
+      "license": "MIT",
+      "name": "Bndrwe/bob",
+      "new_search": true,
+      "score": 46.98,
+      "snapshot": "2026-12-23T17:42:18+00:00",
+      "stars": 3393,
+      "summary": "该项目为AI代理提供3D建模、光照和渲染服务，无需依赖，小巧高效，支持实时编辑和高质量渲染。",
+      "topics": [
+        "3d",
+        "agents",
+        "ai-agents",
+        "cad",
+        "llm-tools",
+        "mcp",
+        "path-tracing",
+        "rattle"
+      ]
+    },
+    {
+      "ai": true,
+      "aliases": [
+        "emberian/swarmholler"
+      ],
+      "created": "2026-12-16T21:24:57Z",
+      "description": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
+      "digest": "73ecb6f90719ffaca2a3f338f445f73887c707630271672c95a9cb4d969bfa65",
+      "events": 9,
+      "forks": 284,
+      "id": "1499823223",
+      "language": "Python",
+      "license": "未确认",
+      "name": "emberian/swarmholler",
+      "new_search": true,
+      "score": 45.37,
+      "snapshot": "2026-12-23T17:42:18+00:00",
+      "stars": 2526,
+      "summary": "该项目为研究人员和学者提供离线书籍和论文搜索服务，解决传统网络搜索受限的问题。",
+      "topics": []
+    }
+  ]
+}
