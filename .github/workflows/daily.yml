@@ -1,0 +1,49 @@
+name: HowTheyStar
+on:
+  schedule:
+    - cron: "17 2 * * *"
+  workflow_dispatch:
+    inputs:
+      day:
+        description: UTC YYYY-MM-DD (empty = yesterday)
+        required: false
+
+permissions:
+  contents: write
+  models: read
+
+concurrency:
+  group: howtheystar-daily
+  cancel-in-progress: false
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m unittest -v
+      - name: Collect and research
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MODEL: ${{ vars.MODEL }}
+          DAY: ${{ inputs.day }}
+          AI: ${{ vars.ENABLE_AI }}
+        run: |
+          args=(--repair)
+          if [[ -n "$DAY" ]]; then args+=(--date "$DAY"); fi
+          if [[ "$AI" == "true" ]]; then args+=(--ai); fi
+          python howtheystar.py "${args[@]}"
+      - name: Publish on default branch
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md data reports
+          git diff --cached --quiet && exit 0
+          git commit -m "Update HowTheyStar daily research"
+          git push
