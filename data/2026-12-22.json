@@ -3,20 +3,27 @@
   "missing": [],
   "projects": [
     {
-      "ai": false,
+      "ai": true,
+      "ai_reason": "可能关注设计师和开发者如何参考真实UI交互和设计指南。",
       "aliases": [
         "21ar/open-ui"
       ],
-      "analysis": "样本中未检出单日显著突增，暂不能判断传播原因。 根据仓库简介推测：合集便于收藏，可能带来资源型传播。",
+      "analysis": "样本中未检出单日显著突增，暂不能判断传播原因。 根据仓库简介推测：合集便于收藏，可能带来资源型传播。 模型推测：可能关注设计师和开发者如何参考真实UI交互和设计指南。",
       "basis": "ClickHouse 公开获星事件",
+      "channels": {
+        "Bluesky": "请求失败",
+        "GitHub": "完成",
+        "Reddit": "公开引用",
+        "X": "公开引用"
+      },
       "created": "2026-12-21T06:15:06Z",
       "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
-      "digest": "779dd2b475b2c2db1632bf86d53148200b148e6e3b3882c2bc9754baae50367e",
-      "editorial": true,
+      "digest": "43fd4bf219864bd6450f4a346bbf78cd777e909636a548326077240885877ff1",
       "events": 23,
-      "forks": 366,
+      "forks": 369,
       "id": "1505220364",
       "language": "Python",
+      "leads": [],
       "license": "未确认",
       "name": "21ar/open-ui",
       "new_search": true,
@@ -31,9 +38,9 @@
         }
       ],
       "score": 53.12,
-      "snapshot": "2026-12-23T17:23:42+00:00",
-      "stars": 3387,
-      "summary": "面向设计师和开发者的界面交互、动效与设计指南案例集。",
+      "snapshot": "2026-12-23T17:47:09+00:00",
+      "stars": 3400,
+      "summary": "21ar/open-ui 是一个汇集真实世界UI交互、运动模式和设计指南的集合，旨在为设计师和开发者提供参考。",
       "timeline": {
         "daily": {},
         "milestones": {},
@@ -48,18 +55,85 @@
     {
       "ai": false,
       "aliases": [
+        "the-shop/mitnc"
+      ],
+      "analysis": "样本中未检出单日显著突增，暂不能判断传播原因。",
+      "basis": "ClickHouse 公开获星事件",
+      "channels": {
+        "Bluesky": "请求失败",
+        "GitHub": "完成",
+        "Reddit": "公开引用",
+        "X": "公开引用"
+      },
+      "created": "2026-12-19T13:24:49Z",
+      "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "digest": "7615ab4eebad2e84260674385726da05005ed95408623918b971dff1142fb18b",
+      "events": 17,
+      "forks": 648,
+      "id": "1503277210",
+      "language": null,
+      "leads": [
+        {
+          "source": "X",
+          "url": "https://x.com/esrtweet/status/2134489682612269371",
+          "via": "https://github.com/the-shop/mitnc/issues/39"
+        },
+        {
+          "source": "X",
+          "url": "https://x.com/Super_Nius/status/2134537269986095315",
+          "via": "https://github.com/the-shop/mitnc/issues/50"
+        }
+      ],
+      "license": "NOASSERTION",
+      "name": "the-shop/mitnc",
+      "new_search": true,
+      "posts": [
+        {
+          "author": "grej",
+          "metrics": {},
+          "source": "HN",
+          "time": 1797696891,
+          "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+          "url": "https://news.ycombinator.com/item?id=50966598"
+        }
+      ],
+      "score": 50.57,
+      "snapshot": "2026-12-23T17:47:09+00:00",
+      "stars": 23286,
+      "summary": "主要语言为 未知。项目自述：MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "timeline": {
+        "daily": {},
+        "milestones": {},
+        "records": 0,
+        "spikes": []
+      },
+      "topics": [],
+      "unavailable": [
+        "stargazers"
+      ]
+    },
+    {
+      "ai": true,
+      "ai_reason": "该项目可能吸引关注开源替代方案的用户，尤其是那些需要在 macOS 上使用语音和屏幕代理功能的开发者。",
+      "aliases": [
         "walidboulanouar/freefall"
       ],
-      "analysis": "2026-12-15 记录到 48 次获星，达到异常阈值。 此前 72 小时至当日结束有相关记录，可能促成曝光：[HN](https://news.ycombinator.com/item?id=50901733)、[Release](https://github.com/walidboulanouar/freefall/releases/tag/v0.2.0) 根据仓库简介推测：与已有产品直接对比，用户容易理解迁移价值。",
+      "analysis": "2026-12-15 记录到 48 次获星，达到异常阈值。 此前 72 小时至当日结束有相关记录，可能促成曝光：[HN](https://news.ycombinator.com/item?id=50901733)、[Release](https://github.com/walidboulanouar/freefall/releases/tag/v0.2.0) 根据仓库简介推测：与已有产品直接对比，用户容易理解迁移价值。 模型推测：该项目可能吸引关注开源替代方案的用户，尤其是那些需要在 macOS 上使用语音和屏幕代理功能的开发者。",
       "basis": "ClickHouse 公开获星事件",
+      "channels": {
+        "Bluesky": "请求失败",
+        "GitHub": "完成",
+        "Reddit": "公开引用",
+        "X": "公开引用"
+      },
       "created": "2026-12-15T00:03:35Z",
       "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "digest": "9bbd316afd2d22ee6eccb1fa942b9c62eeffc288d09a8be011b7bc77bafce9a6",
-      "editorial": true,
+      "digest": "6d575fc46fdc44c2e2bcd9a7730ea760ccd65c96d33ad46dcb92576206d08c4d",
       "events": 17,
-      "forks": 6904,
+      "forks": 6908,
       "id": "1497050842",
       "language": "Python",
+      "leads": [],
       "license": "MIT",
       "name": "walidboulanouar/freefall",
       "new_search": true,
@@ -97,9 +171,9 @@
         }
       ],
       "score": 50.57,
-      "snapshot": "2026-12-23T17:23:42+00:00",
-      "stars": 41374,
-      "summary": "通过语音控制 macOS 的屏幕操作助手，定位为 OpenAI Skydive 的开源替代方案。",
+      "snapshot": "2026-12-23T17:47:09+00:00",
+      "stars": 41392,
+      "summary": "提供免费的开源替代品，用于OpenAI Skydive。支持 macOS，具备语音和屏幕代理功能，适用于任何模型。",
       "timeline": {
         "daily": {
           "2026-12-15": 48,
@@ -132,79 +206,34 @@
       ]
     },
     {
-      "ai": false,
-      "aliases": [
-        "the-shop/mitnc"
-      ],
-      "analysis": "样本中未检出单日显著突增，暂不能判断传播原因。",
-      "basis": "ClickHouse 公开获星事件",
-      "created": "2026-12-19T13:24:49Z",
-      "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-      "digest": "57e5d752546b9aeed9d42ced03e8efa23e8ee5b4710df17bc67da30e89a27383",
-      "editorial": true,
-      "events": 17,
-      "forks": 649,
-      "id": "1503277210",
-      "language": null,
-      "license": "NOASSERTION",
-      "name": "the-shop/mitnc",
-      "new_search": true,
-      "posts": [
-        {
-          "author": "grej",
-          "metrics": {},
-          "source": "HN",
-          "time": 1797696891,
-          "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-          "url": "https://news.ycombinator.com/item?id=50966598"
-        }
-      ],
-      "score": 50.57,
-      "snapshot": "2026-12-23T17:23:42+00:00",
-      "stars": 23270,
-      "summary": "一份以 MIT 为基础、对特定机构设限的许可文本，需核对适用条件。",
-      "timeline": {
-        "daily": {},
-        "milestones": {},
-        "records": 0,
-        "spikes": []
-      },
-      "topics": [],
-      "unavailable": [
-        "stargazers"
-      ]
-    },
-    {
-      "ai": false,
+      "ai": true,
       "aliases": [
         "anthropics/rattle"
       ],
       "created": "2026-12-17T15:10:54Z",
       "description": "",
-      "digest": "b325a76d673bf484e70174b8956aeeeb63ab0e3bfd2a7bcb8d9cfbefc7b8eaa8",
-      "editorial": true,
+      "digest": "0c4bd547c908344c997229f8a72355ce37f7b02eb2ba99258482a9bbe42d582a",
       "events": 13,
-      "forks": 2681,
+      "forks": 2683,
       "id": "1500835946",
       "language": "Rust",
       "license": "Apache-2.0",
       "name": "anthropics/rattle",
       "new_search": true,
       "score": 48.35,
-      "snapshot": "2026-12-23T17:23:42+00:00",
-      "stars": 32214,
-      "summary": "Rust 研究预览项目，维护者明确声明已停止维护且不接受贡献。",
+      "snapshot": "2026-12-23T17:47:09+00:00",
+      "stars": 32230,
+      "summary": "Rattle 是一种类似 Rust 的、依赖类型的语言，旨在提供端到端的程序验证，从通用程序到可执行文件的字节码在目标处理器上运行。它默认包括内存安全性，可扩展到大型系统的功能正确性证明，并明确说明其环境假设。",
       "topics": []
     },
     {
-      "ai": false,
+      "ai": true,
       "aliases": [
         "whstudio123/ChipCell"
       ],
       "created": "2026-12-21T10:00:52Z",
       "description": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
-      "digest": "6ed97da7241efa2099667dc4571f7819c6a3e3dabf5aaaa4f8be07e32326e2fa",
-      "editorial": true,
+      "digest": "7659beab4d0ea7d7d5c2566eee1861ba90205a2b43d1bfb88a150ea49f3b2eff",
       "events": 6,
       "forks": 204,
       "id": "1505450793",
@@ -213,31 +242,30 @@
       "name": "whstudio123/ChipCell",
       "new_search": true,
       "score": 42.22,
-      "snapshot": "2026-12-23T17:23:42+00:00",
-      "stars": 1040,
-      "summary": "使用 ESP32-S31 实现单芯片 LTE 基站的实验室研究项目。",
+      "snapshot": "2026-12-23T17:47:09+00:00",
+      "stars": 1043,
+      "summary": "whstudio123/ChipCell 是基于ESP32-S31的单芯片LTE基站，一个微控制器可认证测试SIM卡并为手机通过4G服务网页。该设备在屏蔽实验室中经测试，适用于iPhone 16和vivo S17t。",
       "topics": []
     },
     {
-      "ai": false,
+      "ai": true,
       "aliases": [
         "azakhary/humanoit"
       ],
       "created": "2026-12-15T16:09:30Z",
       "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-      "digest": "6eaa4548fe25f75ca62c1df62812345b70c909defb0e2029c9eba713f4b618f4",
-      "editorial": true,
+      "digest": "8fa1408394451558e9434e2306d89436e053005c639f80eb5f7d810f6cdae0d0",
       "events": 6,
-      "forks": 1047,
+      "forks": 1048,
       "id": "1498030094",
       "language": "JavaScript",
       "license": "MIT",
       "name": "azakhary/humanoit",
       "new_search": true,
       "score": 42.22,
-      "snapshot": "2026-12-23T17:23:42+00:00",
-      "stars": 7140,
-      "summary": "开源 3D 角色编辑器，覆盖体型、面部、发型、服装与动画制作。",
+      "snapshot": "2026-12-23T17:47:09+00:00",
+      "stars": 7144,
+      "summary": "azakhary/humanoit 是一个开源的3D角色编辑器，用于身体和面部雕刻、发丝造型、服装设计和动画。",
       "topics": []
     },
     {
@@ -247,8 +275,7 @@
       ],
       "created": "2026-12-16T14:12:21Z",
       "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
-      "digest": "edd8718efc26fce64c0322375ab7ee8f50b5e4e21a80c1c81fbb25547e0dd830",
-      "editorial": true,
+      "digest": "a43bb88aca1f7f8ab6f12c9dc939ee9a3f44b747f756c1104dd5a538bf3ed223",
       "events": 5,
       "forks": 528,
       "id": "1499332805",
@@ -257,42 +284,40 @@
       "name": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
       "new_search": true,
       "score": 40.85,
-      "snapshot": "2026-12-23T17:23:42+00:00",
+      "snapshot": "2026-12-23T17:47:09+00:00",
       "stars": 3510,
-      "summary": "记录 OPPO Pad Mini 运行 macOS 的移植、触控与双启动方案。",
+      "summary": "主要语言为 C++。项目自述：Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
       "topics": []
     },
     {
-      "ai": false,
+      "ai": true,
       "aliases": [
         "jonathanmuller/NoModem"
       ],
       "created": "2026-12-17T08:51:46Z",
       "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
-      "digest": "08705bc0a1c02bddef171a329a1c557bf24e181fe5c5d6a87b923f05833bfdff",
-      "editorial": true,
+      "digest": "16136731ce8494caa57f223644c2df1198d6d43f35b29c178f2a9bbe9dbeb5c1",
       "events": 4,
-      "forks": 1442,
+      "forks": 1446,
       "id": "1500399727",
       "language": "C",
       "license": "AGPL-3.0",
       "name": "jonathanmuller/NoModem",
       "new_search": true,
       "score": 39.24,
-      "snapshot": "2026-12-23T17:23:42+00:00",
-      "stars": 10930,
-      "summary": "围绕 ESP32-S3 的软件无线电与 LTE 实验项目。",
+      "snapshot": "2026-12-23T17:47:09+00:00",
+      "stars": 10940,
+      "summary": "Jonathan Muller的NoModem项目使用5美元的ESP32-S3开发了LTE功能，无需模组芯片或SIM卡。Wi-Fi无线电作为软件定义的LTE电话，配备SoftSIM、真实IP、UDP和TCP套接字，并包含接收仅模式的蜂窝扫描器。",
       "topics": []
     },
     {
-      "ai": false,
+      "ai": true,
       "aliases": [
         "loperdev/wingsuit"
       ],
       "created": "2026-12-15T18:26:29Z",
       "description": "Open-source voice control and AI agent for Mac. Talk to your Mac and it does the work. An alternative to OpenAI Skydive for Claude, OpenAI, OpenRouter or local models.",
-      "digest": "4ad9204cec2e2b981b68dfc7ce69cad85cb7cc4f8f7ad61ef840e2f7559374c4",
-      "editorial": true,
+      "digest": "1d275597b97125325c5315620b4527e9e5a059585bffbb53cd0bea1b9a6811c1",
       "events": 5,
       "forks": 40,
       "id": "1498196073",
@@ -301,9 +326,9 @@
       "name": "loperdev/wingsuit",
       "new_search": true,
       "score": 38.82,
-      "snapshot": "2026-12-23T17:23:42+00:00",
+      "snapshot": "2026-12-23T17:47:09+00:00",
       "stars": 570,
-      "summary": "Mac 语音控制助手，可连接多种云端及本地模型。",
+      "summary": "提供开放源码的语音控制和AI代理，用于Mac。与OpenAI Skydive、Claude、OpenAI或本地模型相比，它提供替代方案。",
       "topics": [
         "accessibility",
         "ai-agent",
@@ -316,14 +341,13 @@
       ]
     },
     {
-      "ai": false,
+      "ai": true,
       "aliases": [
         "shellus/phonelink"
       ],
       "created": "2026-12-18T23:54:43Z",
       "description": "把备用安卓机变成主力机里的第二部手机：客户端锁屏来电与网页双向通话、收发短信、远程切换 eSIM。Self-hosted Android calls, SMS & eSIM switching over WebRTC.",
-      "digest": "e6161f00b3ba4b665d2964a96befd0cb033736c3db2861e99766513e74f80ee3",
-      "editorial": true,
+      "digest": "85ce3a10107938e8eea71951dee9c2def59eaa4aeab5a11c166a21483e8abcf0",
       "events": 4,
       "forks": 138,
       "id": "1502681567",
@@ -332,9 +356,9 @@
       "name": "shellus/phonelink",
       "new_search": true,
       "score": 38.25,
-      "snapshot": "2026-12-23T17:23:42+00:00",
+      "snapshot": "2026-12-23T17:47:09+00:00",
       "stars": 761,
-      "summary": "让主力手机通过网页接听备用安卓机的电话、收发短信及切换 eSIM。",
+      "summary": "将备用安卓机变成主力机里的第二部手机：客户端锁屏来电与网页双向通话、收发短信、远程切换 eSIM。Self-hosted Android calls, SMS & eSIM switching over WebRTC。",
       "topics": [
         "android",
         "esim",

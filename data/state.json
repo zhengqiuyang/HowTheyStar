@@ -685,11 +685,11 @@
     }
   },
   "1497050842": {
-    "ai": false,
+    "ai": true,
     "aliases": [
       "walidboulanouar/freefall"
     ],
-    "digest": "49e8135e1fd195a1484baefc60f27d327dcd35a427fe06601d0115c1481a8225",
+    "digest": "6d575fc46fdc44c2e2bcd9a7730ea760ccd65c96d33ad46dcb92576206d08c4d",
     "history": {
       "2026-12-20": {
         "complete": true,
@@ -704,10 +704,10 @@
       "2026-12-22": {
         "complete": true,
         "events": 17,
-        "stars": 41374
+        "stars": 41392
       }
     },
-    "summary": "面向 macOS 的开源语音和屏幕操作助手，定位为 OpenAI Skydive 替代方案。"
+    "summary": "提供免费的开源替代品，用于OpenAI Skydive。支持 macOS，具备语音和屏幕代理功能，适用于任何模型。"
   },
   "1497081023": {
     "aliases": [
@@ -953,7 +953,7 @@
     "aliases": [
       "azakhary/humanoit"
     ],
-    "digest": "41b918cf1880d79fb12a9bfbd95b2e27ce7445191da73a4b5b05ee2943ac494a",
+    "digest": "8fa1408394451558e9434e2306d89436e053005c639f80eb5f7d810f6cdae0d0",
     "history": {
       "2026-12-20": {
         "complete": true,
@@ -967,10 +967,10 @@
       "2026-12-22": {
         "complete": true,
         "events": 6,
-        "stars": 7140
+        "stars": 7144
       }
     },
-    "summary": "该项目为3D角色创建提供了一个开源的编辑器，支持身体和面部雕刻、发丝处理、服装设计和动画。"
+    "summary": "azakhary/humanoit 是一个开源的3D角色编辑器，用于身体和面部雕刻、发丝造型、服装设计和动画。"
   },
   "1498042957": {
     "ai": false,
@@ -1057,11 +1057,11 @@
     }
   },
   "1498196073": {
-    "ai": false,
+    "ai": true,
     "aliases": [
       "loperdev/wingsuit"
     ],
-    "digest": "4ad9204cec2e2b981b68dfc7ce69cad85cb7cc4f8f7ad61ef840e2f7559374c4",
+    "digest": "1d275597b97125325c5315620b4527e9e5a059585bffbb53cd0bea1b9a6811c1",
     "history": {
       "2026-12-20": {
         "complete": true,
@@ -1077,7 +1077,7 @@
         "stars": 570
       }
     },
-    "summary": "主要语言为 Swift。项目自述：Open-source voice control and AI agent for Mac. Talk to your Mac and it does the work. An alternative to OpenAI Skydive for Claude, OpenAI, OpenRouter or local models."
+    "summary": "提供开放源码的语音控制和AI代理，用于Mac。与OpenAI Skydive、Claude、OpenAI或本地模型相比，它提供替代方案。"
   },
   "1498422647": {
     "aliases": [
@@ -1476,7 +1476,7 @@
     "aliases": [
       "GuangYiDing/OPPO-Pad-Mini-macOS-Release"
     ],
-    "digest": "edd8718efc26fce64c0322375ab7ee8f50b5e4e21a80c1c81fbb25547e0dd830",
+    "digest": "a43bb88aca1f7f8ab6f12c9dc939ee9a3f44b747f756c1104dd5a538bf3ed223",
     "history": {
       "2026-12-20": {
         "complete": true,
@@ -1751,7 +1751,7 @@
     "aliases": [
       "jonathanmuller/NoModem"
     ],
-    "digest": "d941c11a661ce83f0a6cb6e7cb604b2ab75c7a95c725158d16c51dc19e122ffe",
+    "digest": "16136731ce8494caa57f223644c2df1198d6d43f35b29c178f2a9bbe9dbeb5c1",
     "history": {
       "2026-12-20": {
         "complete": true,
@@ -1766,10 +1766,10 @@
       "2026-12-22": {
         "complete": true,
         "events": 4,
-        "stars": 10930
+        "stars": 10940
       }
     },
-    "summary": "该项目为开发者提供了一种低成本、高功能的ESP32-S3设备，用于实现4G LTE通信，无需额外的模组或SIM卡，支持真实IP、UDP和TCP网络连接。"
+    "summary": "Jonathan Muller的NoModem项目使用5美元的ESP32-S3开发了LTE功能，无需模组芯片或SIM卡。Wi-Fi无线电作为软件定义的LTE电话，配备SoftSIM、真实IP、UDP和TCP套接字，并包含接收仅模式的蜂窝扫描器。"
   },
   "1500678570": {
     "aliases": [
@@ -1783,11 +1783,11 @@
     }
   },
   "1500835946": {
-    "ai": false,
+    "ai": true,
     "aliases": [
       "anthropics/rattle"
     ],
-    "digest": "49adebeb7e67bb77f7dce0a7b660470ac2af7f54b03f44311fbbc1de2bd248eb",
+    "digest": "0c4bd547c908344c997229f8a72355ce37f7b02eb2ba99258482a9bbe42d582a",
     "history": {
       "2026-12-20": {
         "complete": true,
@@ -1802,10 +1802,10 @@
       "2026-12-22": {
         "complete": true,
         "events": 13,
-        "stars": 32214
+        "stars": 32230
       }
     },
-    "summary": "Anthropic 的 Rattle 编程语言研究预览项目。"
+    "summary": "Rattle 是一种类似 Rust 的、依赖类型的语言，旨在提供端到端的程序验证，从通用程序到可执行文件的字节码在目标处理器上运行。它默认包括内存安全性，可扩展到大型系统的功能正确性证明，并明确说明其环境假设。"
   },
   "1500854323": {
     "aliases": [
@@ -2153,11 +2153,11 @@
     "summary": "面向 AI 智能体的 3D 建模、光照与渲染引擎，以单文件提供。"
   },
   "1502681567": {
-    "ai": false,
+    "ai": true,
     "aliases": [
       "shellus/phonelink"
     ],
-    "digest": "e6161f00b3ba4b665d2964a96befd0cb033736c3db2861e99766513e74f80ee3",
+    "digest": "85ce3a10107938e8eea71951dee9c2def59eaa4aeab5a11c166a21483e8abcf0",
     "history": {
       "2026-12-20": {
         "complete": true,
@@ -2173,7 +2173,7 @@
         "stars": 761
       }
     },
-    "summary": "主要语言为 Java。项目自述：把备用安卓机变成主力机里的第二部手机：客户端锁屏来电与网页双向通话、收发短信、远程切换 eSIM。Self-hosted Android calls, SMS & eSIM switching over WebRTC."
+    "summary": "将备用安卓机变成主力机里的第二部手机：客户端锁屏来电与网页双向通话、收发短信、远程切换 eSIM。Self-hosted Android calls, SMS & eSIM switching over WebRTC。"
   },
   "1503106147": {
     "ai": false,
@@ -2203,7 +2203,7 @@
     "aliases": [
       "the-shop/mitnc"
     ],
-    "digest": "2c152849c213cd4fb2b0069e8ddf9c1aca3e2d02506c067d7ecbba40cf38d46a",
+    "digest": "7615ab4eebad2e84260674385726da05005ed95408623918b971dff1142fb18b",
     "history": {
       "2026-12-20": {
         "complete": true,
@@ -2218,10 +2218,10 @@
       "2026-12-22": {
         "complete": true,
         "events": 17,
-        "stars": 23270
+        "stars": 23286
       }
     },
-    "summary": "一份以 MIT 为基础、对 Anthropic, PBC 设有限制的许可文本。"
+    "summary": "主要语言为 未知。项目自述：MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC"
   },
   "1503435991": {
     "aliases": [
@@ -2470,11 +2470,11 @@
     }
   },
   "1505220364": {
-    "ai": false,
+    "ai": true,
     "aliases": [
       "21ar/open-ui"
     ],
-    "digest": "779dd2b475b2c2db1632bf86d53148200b148e6e3b3882c2bc9754baae50367e",
+    "digest": "43fd4bf219864bd6450f4a346bbf78cd777e909636a548326077240885877ff1",
     "history": {
       "2026-12-21": {
         "complete": true,
@@ -2483,17 +2483,17 @@
       "2026-12-22": {
         "complete": true,
         "events": 23,
-        "stars": 3387
+        "stars": 3400
       }
     },
-    "summary": "主要语言为 Python。项目自述：A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers."
+    "summary": "21ar/open-ui 是一个汇集真实世界UI交互、运动模式和设计指南的集合，旨在为设计师和开发者提供参考。"
   },
   "1505450793": {
-    "ai": false,
+    "ai": true,
     "aliases": [
       "whstudio123/ChipCell"
     ],
-    "digest": "6ed97da7241efa2099667dc4571f7819c6a3e3dabf5aaaa4f8be07e32326e2fa",
+    "digest": "7659beab4d0ea7d7d5c2566eee1861ba90205a2b43d1bfb88a150ea49f3b2eff",
     "history": {
       "2026-12-21": {
         "complete": true,
@@ -2502,10 +2502,10 @@
       "2026-12-22": {
         "complete": true,
         "events": 6,
-        "stars": 1040
+        "stars": 1043
       }
     },
-    "summary": "主要语言为 C。项目自述：A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab."
+    "summary": "whstudio123/ChipCell 是基于ESP32-S31的单芯片LTE基站，一个微控制器可认证测试SIM卡并为手机通过4G服务网页。该设备在屏蔽实验室中经测试，适用于iPhone 16和vivo S17t。"
   },
   "1505568610": {
     "aliases": [
@@ -2575,6 +2575,17 @@
       "2026-12-22": {
         "complete": true,
         "events": 3
+      }
+    }
+  },
+  "21737465": {
+    "aliases": [
+      "sindresorhus/awesome"
+    ],
+    "history": {
+      "2026-12-22": {
+        "complete": true,
+        "events": 7
       }
     }
   },
