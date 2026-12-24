@@ -14,7 +14,7 @@ function interval(m,n){
 }
 const page=document.querySelector('main')
 const tabs=document.querySelectorAll('.tabs a')
-if(view!=='project')tabs[['weekly','growth','posts'].includes(view)?['','weekly','growth','posts'].indexOf(view):0].classList.add('current')
+if(view!=='project')tabs[['weekly','growth','posts','compare','alerts','channels'].includes(view)?['','weekly','growth','posts','compare','alerts','channels'].indexOf(view):0].classList.add('current')
 function frame(label,title,desc){
  page.innerHTML=`<section class="night"><div class="wrap mast"><div class="kicker">✦　${label}</div><h1>${title}</h1><p>${desc}</p></div></section><section class="wrap library" id="library"></section>`
  return $('library')
@@ -73,7 +73,7 @@ if(view==='project'){
  const first=posts.find(p=>p.source!=='Release')
  root.innerHTML=`<div class="duo"><div><h2>0 → 1,000 Star</h2>
  <section class="paper">${c&&series(c).length>=2?'<div class="graph">'+plot(c)+'</div>':'暂无足够的获星时间戳，未绘制曲线。'}
- <div class="line"><strong>首星到千星</strong><b>${elapsed(m)}</b></div>
+ <div class="line"><strong>首星到千星</strong>${m[1000]?'<a class="tag" href="compare.html?id='+r.id+'">加入对比 ↗</a>':''}<b>${elapsed(m)}</b></div>
  ${marks.map(n=>`<div class="moment"><b>${n} ★</b><span>${m[n]||'暂无记录'}</span></div>`).join('')}
  ${distribution}<small>${esc(c?.basis||'暂未采集')} · UTC · 仅展示可见记录。0 为起点示意，不推算首次净星达标时间。</small></section></div>
  <div><h2>增长复盘</h2><section class="paper"><small>${esc(payload.asof||'历史案例')}　${study?.ai_reason?esc(study?.model||'Qwen3')+' 增长假设':''}</small>

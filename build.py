@@ -58,7 +58,7 @@ def build():
     out = Path("_site")
     out.mkdir(exist_ok=True)
     template = Path("web/index.html").read_text(encoding="utf8")
-    for asset in ["style.css","app.js","archive.js"]:
+    for asset in ["style.css","app.js","archive.js","insights.js"]:
         contents = Path("web",asset).read_bytes()
         (out/asset).write_bytes(contents)
         template = template.replace(asset,asset+"?v="+sha256(contents).hexdigest()[:10])
@@ -74,6 +74,19 @@ def build():
         save(doc["date"],doc,doc["date"]+" 开源观察")
     save("index",docs[0],"每日开源观察")
     projects,weeks,posts,reviews=collect(docs,json.loads(Path("data/cases.json").read_text(encoding="utf8")))
+    from signals import signals,feed
+    state=json.loads(Path("data/state.json").read_text(encoding="utf8"))
+    alerts=[]
+    for doc in docs:
+        alerts.extend(doc["alerts"] if "alerts" in doc else signals(doc,state))
+    for a in alerts:
+        a["known"]=a["id"] in projects
+    feed(out,alerts)
+    save("alerts",dict(view="alerts",alerts=alerts,gaps=[d["date"] for d in docs if d["missing"]]),"潜力预警")
+    save("compare",dict(view="compare",reviews=[r for r in reviews if "1000" in r["milestones"]]),"增长曲线对比")
+    samples=[dict(id=k,name=t["latest"]["name"],**p) for k,t in projects.items()
+             for p in t["posts"] if p["source"]!="Release"]
+    save("channels",dict(view="channels",posts=samples),"渠道观察")
     for key,track in projects.items():
         assert key.isdigit()
         save("project-"+key,dict(view="project",**track),track["latest"]["name"])

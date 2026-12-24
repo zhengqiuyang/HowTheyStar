@@ -512,7 +512,7 @@
         "url": "https://news.ycombinator.com/item?id=38183942"
       }
     ],
-    "summary": "Robust Speech Recognition via Large-Scale Weak Supervision",
+    "summary": "多语言语音识别与转写模型。",
     "timeline": {
       "daily": {
         "2022-09-16": 1,
@@ -555,7 +555,7 @@
         "url": "https://news.ycombinator.com/item?id=26373326"
       }
     ],
-    "summary": "CLIP (Contrastive Language-Image Pretraining),  Predict the most relevant text snippet given an image",
+    "summary": "将图像与文本映射到可比较的表示空间。",
     "timeline": {
       "daily": {
         "2021-01-05": 64,
@@ -659,7 +659,7 @@
         "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.19"
       }
     ],
-    "summary": "Coding agent that runs in your terminal",
+    "summary": "可在终端运行的编程智能体。",
     "timeline": {
       "daily": {
         "2025-04-16": 1000
@@ -748,7 +748,7 @@
         "url": "https://github.com/google/gemma.cpp/releases/tag/v0.1.2"
       }
     ],
-    "summary": "lightweight, standalone C++ inference engine for Google's Gemma models.",
+    "summary": "用于运行 Gemma 模型的轻量级 C++ 推理实现。",
     "timeline": {
       "daily": {
         "2024-02-21": 272,
@@ -800,7 +800,7 @@
         "url": "https://news.ycombinator.com/item?id=35465287"
       }
     ],
-    "summary": "The repository provides code for running inference with the SegmentAnything Model (SAM), links for downloading the trained model checkpoints, and example notebooks that show how to use the model.",
+    "summary": "通过交互提示对图像中的物体进行分割。",
     "timeline": {
       "daily": {
         "2023-04-05": 1000
@@ -849,7 +849,7 @@
         "url": "https://news.ycombinator.com/item?id=36053858"
       }
     ],
-    "summary": "PyTorch code and models for the DINOv2 self-supervised learning method.",
+    "summary": "基于自监督学习的视觉特征模型。",
     "timeline": {
       "daily": {
         "2023-04-17": 278,
@@ -953,7 +953,7 @@
         "url": "https://github.com/microsoft/PowerToys/releases/tag/v0.51.1"
       }
     ],
-    "summary": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
+    "summary": "提升 Windows 桌面效率的实用工具集。",
     "timeline": {
       "daily": {
         "2019-05-06": 31,
@@ -1029,7 +1029,7 @@
         "url": "https://news.ycombinator.com/item?id=47791179"
       }
     ],
-    "summary": "An extremely fast Python type checker and language server, written in Rust.",
+    "summary": "使用 Rust 实现的 Python 类型检查器和语言服务器。",
     "timeline": {
       "daily": {
         "2025-05-07": 1000
@@ -1130,7 +1130,7 @@
         "url": "https://news.ycombinator.com/item?id=44376445"
       }
     ],
-    "summary": "The reactive Python notebook: pair program with agents, execute as a script, share as an app, and version with Git. ",
+    "summary": "具有响应式依赖更新能力的 Python 笔记本。",
     "timeline": {
       "daily": {
         "2023-08-14": 2,
@@ -1346,7 +1346,7 @@
         "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.239"
       }
     ],
-    "summary": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language",
+    "summary": "在终端中使用的 AI 编程工具。",
     "timeline": {
       "daily": {
         "2025-02-24": 397,
@@ -1412,7 +1412,7 @@
         "url": "https://news.ycombinator.com/item?id=50807566"
       }
     ],
-    "summary": "Public repository for Agent Skills",
+    "summary": "Anthropic 发布的智能体技能示例。",
     "timeline": {
       "daily": {
         "2025-10-16": 106,
@@ -1476,7 +1476,7 @@
         "url": "https://news.ycombinator.com/item?id=42884909"
       }
     ],
-    "summary": "deepseek-ai/DeepSeek-V3",
+    "summary": "DeepSeek 的混合专家语言模型。",
     "timeline": {
       "daily": {
         "2024-12-26": 883,
@@ -1520,7 +1520,7 @@
         "url": "https://news.ycombinator.com/item?id=40280930"
       }
     ],
-    "summary": "DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model",
+    "summary": "采用混合专家架构的语言模型系列。",
     "timeline": {
       "daily": {
         "2024-05-06": 90,
@@ -1604,7 +1604,7 @@
         "url": "https://news.ycombinator.com/item?id=42937701"
       }
     ],
-    "summary": "🤗 smolagents: a barebones library for agents that think in code.",
+    "summary": "用于构建智能体的轻量级 Python 库。",
     "timeline": {
       "daily": {
         "2024-12-26": 30,
@@ -1687,7 +1687,7 @@
         "url": "https://news.ycombinator.com/item?id=40502090"
       }
     ],
-    "summary": "LLM training in simple, raw C/CUDA",
+    "summary": "使用 C 和 CUDA 训练语言模型的实现。",
     "timeline": {
       "daily": {
         "2024-04-08": 1000
@@ -1757,7 +1757,7 @@
         "url": "https://news.ycombinator.com/item?id=41443920"
       }
     ],
-    "summary": "The simplest, fastest repository for training/finetuning medium-sized GPTs.",
+    "summary": "用于训练和微调 GPT 模型的简洁代码库。",
     "timeline": {
       "daily": {
         "2022-12-29": 94,
@@ -1854,7 +1854,7 @@
         "url": "https://news.ycombinator.com/item?id=33462548"
       }
     ],
-    "summary": "A tiny scalar-valued autograd engine and a neural net library on top of it with PyTorch-like API",
+    "summary": "面向教学的小型自动微分引擎。",
     "timeline": {
       "daily": {
         "2020-04-13": 212,
@@ -2026,7 +2026,7 @@
         "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui/releases/tag/v1.2.0"
       }
     ],
-    "summary": "Stable Diffusion web UI",
+    "summary": "在浏览器中使用 Stable Diffusion 的图形界面。",
     "timeline": {
       "daily": {
         "2022-08-23": 10,
@@ -2088,7 +2088,7 @@
         "url": "https://news.ycombinator.com/item?id=49736466"
       }
     ],
-    "summary": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+    "summary": "供编程智能体使用的分阶段安全审计技能。",
     "timeline": {
       "daily": {
         "2026-06-19": 1,
@@ -2240,7 +2240,7 @@
         "url": "https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.2.0"
       }
     ],
-    "summary": "God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai",
+    "summary": "在浏览器中呈现卫星和地理数据的模拟界面。",
     "timeline": {
       "daily": {
         "2026-06-24": 1,
@@ -2364,7 +2364,7 @@
         "url": "https://news.ycombinator.com/item?id=49785774"
       }
     ],
-    "summary": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
+    "summary": "在多级存储间调度混合专家模型推理的引擎。",
     "timeline": {
       "daily": {
         "2026-07-09": 1,
@@ -2431,6 +2431,1272 @@
         "2026-09-06",
         "2026-09-12",
         "2026-09-13"
+      ]
+    }
+  },
+  {
+    "aliases": [
+      "openai/openai-agents-python"
+    ],
+    "analysis": "当前路径下从首条到千次获星用时 8.4 小时。样本内 2025-03-11 的记录最多，共 711 次。千星前检索到 1 条 HN 帖。首尾两日可能不完整。",
+    "basis": "ClickHouse · openai/openai-agents-python",
+    "created": "2025-03-11T03:42:36Z",
+    "id": "946380199",
+    "name": "openai/openai-agents-python",
+    "posts": [
+      {
+        "author": "dphuang2",
+        "metrics": {
+          "6": 633,
+          "before": 19
+        },
+        "source": "HN",
+        "time": 1741713586,
+        "title": "OpenAI Agents SDK",
+        "url": "https://news.ycombinator.com/item?id=43334818"
+      },
+      {
+        "author": "sascha_heyer",
+        "metrics": {},
+        "source": "HN",
+        "time": 1761865050,
+        "title": "OpenAI rejects 1,200-line community PR for Google's A2A agent protocol",
+        "url": "https://news.ycombinator.com/item?id=45766384"
+      },
+      {
+        "author": "seratch",
+        "metrics": {},
+        "source": "Release",
+        "time": 1763601397,
+        "title": "v0.6.1",
+        "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.6.1"
+      },
+      {
+        "author": "rm-openai",
+        "metrics": {},
+        "source": "Release",
+        "time": 1764887815,
+        "title": "v0.6.2",
+        "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.6.2"
+      },
+      {
+        "author": "rm-openai",
+        "metrics": {},
+        "source": "Release",
+        "time": 1765476441,
+        "title": "v0.6.3",
+        "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.6.3"
+      }
+    ],
+    "summary": "用于构建和协调智能体的 Python SDK。",
+    "timeline": {
+      "daily": {
+        "2025-03-11": 711,
+        "2025-03-12": 289
+      },
+      "milestones": {
+        "1": "2025-03-11 17:09:32",
+        "10": "2025-03-11 17:14:35",
+        "100": "2025-03-11 17:46:00",
+        "1000": "2025-03-12 01:34:56",
+        "50": "2025-03-11 17:26:12",
+        "500": "2025-03-11 21:56:56"
+      },
+      "records": 1000,
+      "spikes": [
+        "2025-03-11",
+        "2025-03-12"
+      ]
+    }
+  },
+  {
+    "aliases": [
+      "openai/skills"
+    ],
+    "analysis": "当前路径下从首条到千次获星用时 1130.2 小时。样本内 2025-12-21 的记录最多，共 75 次。千星前检索到 0 条 HN 帖。首尾两日可能不完整。",
+    "basis": "ClickHouse · openai/skills",
+    "created": "2025-11-25T06:25:42Z",
+    "id": "1103643573",
+    "name": "openai/skills",
+    "posts": [],
+    "summary": "OpenAI 发布的 Codex 技能目录。",
+    "timeline": {
+      "daily": {
+        "2025-12-18": 15,
+        "2025-12-19": 19,
+        "2025-12-20": 38,
+        "2025-12-21": 75,
+        "2025-12-22": 68,
+        "2025-12-23": 37,
+        "2025-12-24": 32,
+        "2025-12-25": 48,
+        "2025-12-26": 50,
+        "2025-12-27": 24,
+        "2025-12-28": 26,
+        "2025-12-29": 16,
+        "2025-12-30": 12,
+        "2025-12-31": 10,
+        "2026-01-01": 10,
+        "2026-01-02": 12,
+        "2026-01-03": 13,
+        "2026-01-04": 20,
+        "2026-01-05": 8,
+        "2026-01-06": 16,
+        "2026-01-07": 31,
+        "2026-01-08": 13,
+        "2026-01-09": 18,
+        "2026-01-10": 10,
+        "2026-01-11": 17,
+        "2026-01-12": 15,
+        "2026-01-13": 11,
+        "2026-01-14": 13,
+        "2026-01-15": 9,
+        "2026-01-16": 16,
+        "2026-01-17": 15,
+        "2026-01-18": 12,
+        "2026-01-19": 23,
+        "2026-01-20": 7,
+        "2026-01-21": 13,
+        "2026-01-22": 8,
+        "2026-01-23": 8,
+        "2026-01-24": 8,
+        "2026-01-25": 16,
+        "2026-01-26": 19,
+        "2026-01-27": 14,
+        "2026-01-28": 7,
+        "2026-01-29": 13,
+        "2026-01-30": 16,
+        "2026-01-31": 13,
+        "2026-02-01": 12,
+        "2026-02-02": 41,
+        "2026-02-03": 53
+      },
+      "milestones": {
+        "1": "2025-12-18 05:33:31",
+        "10": "2025-12-18 20:52:18",
+        "100": "2025-12-21 06:01:35",
+        "1000": "2026-02-03 07:44:33",
+        "50": "2025-12-20 11:30:47",
+        "500": "2026-01-03 15:14:47"
+      },
+      "records": 1000,
+      "spikes": [
+        "2025-12-20",
+        "2025-12-21"
+      ]
+    }
+  },
+  {
+    "aliases": [
+      "openai/shap-e"
+    ],
+    "analysis": "当前路径下从首条到千次获星用时 29.9 小时。样本内 2023-05-05 的记录最多，共 628 次。千星前检索到 2 条 HN 帖。首尾两日可能不完整。",
+    "basis": "ClickHouse · openai/shap-e",
+    "created": "2023-04-19T18:54:32Z",
+    "id": "630141866",
+    "name": "openai/shap-e",
+    "posts": [
+      {
+        "author": "davidhay",
+        "metrics": {
+          "24": 750,
+          "6": 220,
+          "before": 147
+        },
+        "source": "HN",
+        "time": 1683261195,
+        "title": "OpenAI releases code and model for Shap-E. Generative model for 3D assets",
+        "url": "https://news.ycombinator.com/item?id=35825253"
+      },
+      {
+        "author": "tim_sw",
+        "metrics": {
+          "before": 651
+        },
+        "source": "HN",
+        "time": 1683335264,
+        "title": "Shap-E: Generate 3D objects conditioned on text or images",
+        "url": "https://news.ycombinator.com/item?id=35836976"
+      }
+    ],
+    "summary": "从文字或图像生成三维物体的模型。",
+    "timeline": {
+      "daily": {
+        "2023-05-05": 628,
+        "2023-05-06": 372
+      },
+      "milestones": {
+        "1": "2023-05-05 00:24:41",
+        "10": "2023-05-05 01:13:25",
+        "100": "2023-05-05 03:12:40",
+        "1000": "2023-05-06 06:17:55",
+        "50": "2023-05-05 02:01:58",
+        "500": "2023-05-05 17:51:52"
+      },
+      "records": 1000,
+      "spikes": [
+        "2023-05-05",
+        "2023-05-06"
+      ]
+    }
+  },
+  {
+    "aliases": [
+      "openai/point-e"
+    ],
+    "analysis": "当前路径下从首条到千次获星用时 30.3 小时。样本内 2022-12-20 的记录最多，共 599 次。千星前检索到 1 条 HN 帖。首尾两日可能不完整。",
+    "basis": "ClickHouse · openai/point-e",
+    "created": "2022-12-06T16:32:13Z",
+    "id": "575048321",
+    "name": "openai/point-e",
+    "posts": [
+      {
+        "author": "smusamashah",
+        "metrics": {
+          "6": 147,
+          "before": 101
+        },
+        "source": "HN",
+        "time": 1671534949,
+        "title": "Point-E: Point cloud diffusion for 3D model synthesis",
+        "url": "https://news.ycombinator.com/item?id=34064345"
+      }
+    ],
+    "summary": "从文本提示生成三维点云的模型。",
+    "timeline": {
+      "daily": {
+        "2022-12-20": 599,
+        "2022-12-21": 401
+      },
+      "milestones": {
+        "1": "2022-12-20 01:14:36",
+        "10": "2022-12-20 03:02:47",
+        "100": "2022-12-20 11:00:50",
+        "1000": "2022-12-21 07:33:37",
+        "50": "2022-12-20 06:00:28",
+        "500": "2022-12-20 21:57:41"
+      },
+      "records": 1000,
+      "spikes": [
+        "2022-12-20",
+        "2022-12-21"
+      ]
+    }
+  },
+  {
+    "aliases": [
+      "google-research/bert"
+    ],
+    "analysis": "当前路径下从首条到千次获星用时 145.9 小时。样本内 2018-10-31 的记录最多，共 437 次。千星前检索到 1 条 HN 帖。首尾两日可能不完整。",
+    "basis": "ClickHouse · google-research/bert",
+    "created": "2018-10-25T22:57:34Z",
+    "id": "154747577",
+    "name": "google-research/bert",
+    "posts": [
+      {
+        "author": "ArtWomb",
+        "metrics": {
+          "before": 736
+        },
+        "source": "HN",
+        "time": 1541022226,
+        "title": "TensorFlow Code for Google Research's BERT: Pre-Training Method for NLP Tasks",
+        "url": "https://news.ycombinator.com/item?id=18349516"
+      }
+    ],
+    "summary": "用于自然语言理解的双向预训练语言模型。",
+    "timeline": {
+      "daily": {
+        "2018-10-25": 2,
+        "2018-10-26": 91,
+        "2018-10-27": 55,
+        "2018-10-28": 48,
+        "2018-10-29": 109,
+        "2018-10-30": 113,
+        "2018-10-31": 437,
+        "2018-11-01": 145
+      },
+      "milestones": {
+        "1": "2018-10-25 23:16:15",
+        "10": "2018-10-26 03:30:11",
+        "100": "2018-10-27 02:02:51",
+        "1000": "2018-11-01 01:12:50",
+        "50": "2018-10-26 14:08:48",
+        "500": "2018-10-31 15:36:19"
+      },
+      "records": 1000,
+      "spikes": [
+        "2018-10-26",
+        "2018-10-27",
+        "2018-10-28",
+        "2018-10-29",
+        "2018-10-31"
+      ]
+    }
+  },
+  {
+    "aliases": [
+      "google-research/tuning_playbook"
+    ],
+    "analysis": "当前路径下从首条到千次获星用时 26.2 小时。样本内 2023-01-19 的记录最多，共 751 次。千星前检索到 2 条 HN 帖。首尾两日可能不完整。",
+    "basis": "ClickHouse · google-research/tuning_playbook",
+    "created": "2023-01-18T23:32:32Z",
+    "id": "590669331",
+    "name": "google-research/tuning_playbook",
+    "posts": [
+      {
+        "author": "rainboiboi",
+        "metrics": {
+          "6": 45,
+          "before": 15
+        },
+        "source": "HN",
+        "time": 1674099753,
+        "title": "Google Research – Deep Learning Tuning Playbook",
+        "url": "https://news.ycombinator.com/item?id=34436454"
+      },
+      {
+        "author": "hexhowells",
+        "metrics": {
+          "6": 637,
+          "before": 263
+        },
+        "source": "HN",
+        "time": 1674157882,
+        "title": "Deep Learning Tuning Playbook",
+        "url": "https://news.ycombinator.com/item?id=34444748"
+      },
+      {
+        "author": "tehnub",
+        "metrics": {},
+        "source": "HN",
+        "time": 1674191832,
+        "title": "Deep learning tuning playbook",
+        "url": "https://news.ycombinator.com/item?id=34449527"
+      },
+      {
+        "author": "Exorust",
+        "metrics": {},
+        "source": "HN",
+        "time": 1736279247,
+        "title": "How to tune your DL models?",
+        "url": "https://news.ycombinator.com/item?id=42626554"
+      },
+      {
+        "author": "Anon84",
+        "metrics": {},
+        "source": "HN",
+        "time": 1742603261,
+        "title": "Playbook for maximizing the performance of deep learning models",
+        "url": "https://news.ycombinator.com/item?id=43442161"
+      }
+    ],
+    "summary": "深度学习模型训练与调参实践手册。",
+    "timeline": {
+      "daily": {
+        "2023-01-19": 751,
+        "2023-01-20": 249
+      },
+      "milestones": {
+        "1": "2023-01-19 00:29:55",
+        "10": "2023-01-19 02:33:20",
+        "100": "2023-01-19 18:10:08",
+        "1000": "2023-01-20 02:44:32",
+        "50": "2023-01-19 08:02:42",
+        "500": "2023-01-19 21:29:47"
+      },
+      "records": 1000,
+      "spikes": [
+        "2023-01-19",
+        "2023-01-20"
+      ]
+    }
+  },
+  {
+    "aliases": [
+      "google/langextract"
+    ],
+    "analysis": "当前路径下从首条到千次获星用时 551.6 小时。样本内 2025-07-31 的记录最多，共 465 次。千星前检索到 1 条 HN 帖。首尾两日可能不完整。",
+    "basis": "ClickHouse · google/langextract",
+    "created": "2025-07-08T20:46:06Z",
+    "id": "1016323751",
+    "name": "google/langextract",
+    "posts": [
+      {
+        "author": "aksg87",
+        "metrics": {
+          "24": 0,
+          "6": 0,
+          "72": 1,
+          "before": 1
+        },
+        "source": "Release",
+        "time": 1753221566,
+        "title": "LangExtract v1.0.0 - Structured Information Extraction",
+        "url": "https://github.com/google/langextract/releases/tag/v1.0.0"
+      },
+      {
+        "author": "simonpure",
+        "metrics": {
+          "24": 438,
+          "6": 40,
+          "before": 11
+        },
+        "source": "HN",
+        "time": 1753887406,
+        "title": "LangExtract: Python library for extracting structured data from language models",
+        "url": "https://news.ycombinator.com/item?id=44735059"
+      },
+      {
+        "author": "aksg87",
+        "metrics": {
+          "6": 105,
+          "before": 856
+        },
+        "source": "Release",
+        "time": 1754116838,
+        "title": "v1.0.1: Fix libmagic dependency issue",
+        "url": "https://github.com/google/langextract/releases/tag/v1.0.1"
+      },
+      {
+        "author": "aksg87",
+        "metrics": {},
+        "source": "Release",
+        "time": 1754228832,
+        "title": "v1.0.2: Removes pylibmagic dependency ",
+        "url": "https://github.com/google/langextract/releases/tag/v1.0.2"
+      }
+    ],
+    "summary": "通过示例从非结构化文本提取结构化信息。",
+    "timeline": {
+      "daily": {
+        "2025-07-10": 1,
+        "2025-07-24": 1,
+        "2025-07-26": 4,
+        "2025-07-28": 3,
+        "2025-07-30": 96,
+        "2025-07-31": 465,
+        "2025-08-01": 247,
+        "2025-08-02": 183
+      },
+      "milestones": {
+        "1": "2025-07-10 14:11:25",
+        "10": "2025-07-30 13:11:48",
+        "100": "2025-07-30 23:43:11",
+        "1000": "2025-08-02 13:50:17",
+        "50": "2025-07-30 20:37:58",
+        "500": "2025-07-31 18:07:35"
+      },
+      "records": 1000,
+      "spikes": [
+        "2025-07-30",
+        "2025-07-31",
+        "2025-08-01",
+        "2025-08-02"
+      ]
+    }
+  },
+  {
+    "aliases": [
+      "google/adk-python"
+    ],
+    "analysis": "当前路径下从首条到千次获星用时 12.9 小时。样本内 2025-04-09 的记录最多，共 861 次。千星前检索到 1 条 HN 帖。首尾两日可能不完整。",
+    "basis": "ClickHouse · google/adk-python",
+    "created": "2025-04-01T20:44:40Z",
+    "id": "958830659",
+    "name": "google/adk-python",
+    "posts": [
+      {
+        "author": "fhinkel",
+        "metrics": {
+          "6": 574,
+          "before": 25
+        },
+        "source": "HN",
+        "time": 1744210341,
+        "title": "Agent Development Kit (ADK) from Google",
+        "url": "https://news.ycombinator.com/item?id=43632824"
+      },
+      {
+        "author": "hangfei",
+        "metrics": {
+          "6": 644,
+          "before": 49
+        },
+        "source": "Release",
+        "time": 1744213372,
+        "title": "v0.1.0",
+        "url": "https://github.com/google/adk-python/releases/tag/v0.1.0"
+      },
+      {
+        "author": "rtaylorgarlock",
+        "metrics": {},
+        "source": "HN",
+        "time": 1744392481,
+        "title": "Google ADK",
+        "url": "https://news.ycombinator.com/item?id=43656283"
+      },
+      {
+        "author": "hangfei",
+        "metrics": {},
+        "source": "Release",
+        "time": 1745006722,
+        "title": "v0.2.0",
+        "url": "https://github.com/google/adk-python/releases/tag/v0.2.0"
+      },
+      {
+        "author": "hangfei",
+        "metrics": {},
+        "source": "Release",
+        "time": 1745534318,
+        "title": "v0.3.0",
+        "url": "https://github.com/google/adk-python/releases/tag/v0.3.0"
+      }
+    ],
+    "summary": "用于开发和部署智能体的 Python 工具包。",
+    "timeline": {
+      "daily": {
+        "2025-04-09": 861,
+        "2025-04-10": 139
+      },
+      "milestones": {
+        "1": "2025-04-09 12:43:54",
+        "10": "2025-04-09 14:06:11",
+        "100": "2025-04-09 16:26:41",
+        "1000": "2025-04-10 01:39:47",
+        "50": "2025-04-09 15:43:08",
+        "500": "2025-04-09 19:58:15"
+      },
+      "records": 1000,
+      "spikes": [
+        "2025-04-09",
+        "2025-04-10"
+      ]
+    }
+  },
+  {
+    "aliases": [
+      "google-deepmind/alphafold3"
+    ],
+    "analysis": "当前路径下从首条到千次获星用时 7.8 小时。样本内 2024-11-11 的记录最多，共 1000 次。千星前检索到 1 条 HN 帖。首尾两日可能不完整。",
+    "basis": "ClickHouse · google-deepmind/alphafold3",
+    "created": "2024-11-11T10:38:11Z",
+    "id": "886637886",
+    "name": "google-deepmind/alphafold3",
+    "posts": [
+      {
+        "author": "Augustin-Zidek",
+        "metrics": {
+          "6": 760,
+          "before": 0
+        },
+        "source": "Release",
+        "time": 1731322192,
+        "title": "AlphaFold v3.0.0",
+        "url": "https://github.com/google-deepmind/alphafold3/releases/tag/v3.0.0"
+      },
+      {
+        "author": "MurizS",
+        "metrics": {
+          "6": 676,
+          "before": 291
+        },
+        "source": "HN",
+        "time": 1731331166,
+        "title": "AlphaFold 3 Code",
+        "url": "https://news.ycombinator.com/item?id=42106906"
+      },
+      {
+        "author": "Augustin-Zidek",
+        "metrics": {},
+        "source": "Release",
+        "time": 1737623706,
+        "title": "AlphaFold v3.0.1",
+        "url": "https://github.com/google-deepmind/alphafold3/releases/tag/v3.0.1"
+      },
+      {
+        "author": "Augustin-Zidek",
+        "metrics": {},
+        "source": "Release",
+        "time": 1776689194,
+        "title": "AlphaFold v3.0.2",
+        "url": "https://github.com/google-deepmind/alphafold3/releases/tag/v3.0.2"
+      }
+    ],
+    "summary": "用于预测生物分子结构的研究模型。",
+    "timeline": {
+      "daily": {
+        "2024-11-11": 1000
+      },
+      "milestones": {
+        "1": "2024-11-11 12:01:01",
+        "10": "2024-11-11 12:10:00",
+        "100": "2024-11-11 12:24:17",
+        "1000": "2024-11-11 19:50:35",
+        "50": "2024-11-11 12:15:20",
+        "500": "2024-11-11 14:47:23"
+      },
+      "records": 1000,
+      "spikes": [
+        "2024-11-11"
+      ]
+    }
+  },
+  {
+    "aliases": [
+      "microsoft/OmniParser"
+    ],
+    "analysis": "当前路径下从首条到千次获星用时 450.4 小时。样本内 2024-10-27 的记录最多，共 451 次。千星前检索到 0 条 HN 帖。首尾两日可能不完整。",
+    "basis": "ClickHouse · microsoft/OmniParser",
+    "created": "2024-09-20T05:18:18Z",
+    "id": "860252770",
+    "name": "microsoft/OmniParser",
+    "posts": [
+      {
+        "author": "yadong-lu",
+        "metrics": {},
+        "source": "Release",
+        "time": 1739406800,
+        "title": "v1.5.0",
+        "url": "https://github.com/microsoft/OmniParser/releases/tag/v1.5.0"
+      },
+      {
+        "author": "yadong-lu",
+        "metrics": {},
+        "source": "Release",
+        "time": 1739408797,
+        "title": "v.2.0.0",
+        "url": "https://github.com/microsoft/OmniParser/releases/tag/v.2.0.0"
+      },
+      {
+        "author": "punnerud",
+        "metrics": {},
+        "source": "HN",
+        "time": 1739647586,
+        "title": "OmniParser V2 – A simple screen parsing tool towards pure vision based GUI agent",
+        "url": "https://news.ycombinator.com/item?id=43061423"
+      },
+      {
+        "author": "danboarder",
+        "metrics": {},
+        "source": "HN",
+        "time": 1740130542,
+        "title": "OmniTool – Control a Windows 11 VM with OmniParser plus vision model of choice",
+        "url": "https://news.ycombinator.com/item?id=43125713"
+      },
+      {
+        "author": "ataymano",
+        "metrics": {},
+        "source": "Release",
+        "time": 1757709245,
+        "title": "v.2.0.1",
+        "url": "https://github.com/microsoft/OmniParser/releases/tag/v.2.0.1"
+      }
+    ],
+    "summary": "把屏幕截图中的界面元素转换为结构化信息。",
+    "timeline": {
+      "daily": {
+        "2024-10-08": 1,
+        "2024-10-09": 1,
+        "2024-10-10": 6,
+        "2024-10-12": 1,
+        "2024-10-13": 1,
+        "2024-10-15": 1,
+        "2024-10-23": 4,
+        "2024-10-24": 53,
+        "2024-10-25": 219,
+        "2024-10-26": 262,
+        "2024-10-27": 451
+      },
+      "milestones": {
+        "1": "2024-10-08 22:09:56",
+        "10": "2024-10-13 21:20:46",
+        "100": "2024-10-25 02:43:00",
+        "1000": "2024-10-27 16:32:44",
+        "50": "2024-10-24 19:17:29",
+        "500": "2024-10-26 16:00:38"
+      },
+      "records": 1000,
+      "spikes": [
+        "2024-10-24",
+        "2024-10-25",
+        "2024-10-26",
+        "2024-10-27"
+      ]
+    }
+  },
+  {
+    "aliases": [
+      "microsoft/autogen"
+    ],
+    "analysis": "当前路径下从首条到千次获星用时 729.0 小时。样本内 2023-09-28 的记录最多，共 412 次。千星前检索到 0 条 HN 帖。首尾两日可能不完整。",
+    "basis": "ClickHouse · microsoft/autogen",
+    "created": "2023-08-18T11:43:45Z",
+    "id": "680120071",
+    "name": "microsoft/autogen",
+    "posts": [
+      {
+        "author": "sonichi",
+        "metrics": {
+          "24": 4,
+          "6": 0,
+          "72": 8,
+          "before": 10
+        },
+        "source": "Release",
+        "time": 1695146427,
+        "title": "v0.1.0rc2",
+        "url": "https://github.com/microsoft/autogen/releases/tag/v0.1.0rc2"
+      },
+      {
+        "author": "sonichi",
+        "metrics": {
+          "24": 4,
+          "6": 0,
+          "72": 8,
+          "before": 10
+        },
+        "source": "Release",
+        "time": 1695148184,
+        "title": "v0.1.1rc1",
+        "url": "https://github.com/microsoft/autogen/releases/tag/v0.1.1rc1"
+      },
+      {
+        "author": "sonichi",
+        "metrics": {
+          "24": 2,
+          "6": 0,
+          "72": 5,
+          "before": 16
+        },
+        "source": "Release",
+        "time": 1695264921,
+        "title": "v0.1.1",
+        "url": "https://github.com/microsoft/autogen/releases/tag/v0.1.1"
+      },
+      {
+        "author": "barretlee",
+        "metrics": {},
+        "source": "HN",
+        "time": 1697105539,
+        "title": "AutoGen: A Multi-Agent Framework for Streamlining Task Customization",
+        "url": "https://news.ycombinator.com/item?id=37855314"
+      },
+      {
+        "author": "infruset",
+        "metrics": {},
+        "source": "HN",
+        "time": 1697623637,
+        "title": "Autogen: Enable next-gen large language model applications",
+        "url": "https://news.ycombinator.com/item?id=37926741"
+      },
+      {
+        "author": "plurby",
+        "metrics": {},
+        "source": "HN",
+        "time": 1725866289,
+        "title": "Autogen Studio",
+        "url": "https://news.ycombinator.com/item?id=41486170"
+      },
+      {
+        "author": "gfortaine",
+        "metrics": {},
+        "source": "HN",
+        "time": 1730943924,
+        "title": "Magentic-One",
+        "url": "https://news.ycombinator.com/item?id=42072376"
+      }
+    ],
+    "summary": "用于构建多智能体应用的框架。",
+    "timeline": {
+      "daily": {
+        "2023-08-29": 1,
+        "2023-08-30": 1,
+        "2023-09-01": 1,
+        "2023-09-02": 1,
+        "2023-09-04": 1,
+        "2023-09-06": 3,
+        "2023-09-19": 2,
+        "2023-09-20": 5,
+        "2023-09-21": 2,
+        "2023-09-22": 2,
+        "2023-09-23": 2,
+        "2023-09-24": 2,
+        "2023-09-25": 15,
+        "2023-09-26": 134,
+        "2023-09-27": 304,
+        "2023-09-28": 412,
+        "2023-09-29": 112
+      },
+      "milestones": {
+        "1": "2023-08-29 20:51:22",
+        "10": "2023-09-19 15:24:56",
+        "100": "2023-09-26 12:53:01",
+        "1000": "2023-09-29 05:48:25",
+        "50": "2023-09-26 03:50:46",
+        "500": "2023-09-28 02:27:30"
+      },
+      "records": 1000,
+      "spikes": [
+        "2023-09-26",
+        "2023-09-27",
+        "2023-09-28",
+        "2023-09-29"
+      ]
+    }
+  },
+  {
+    "aliases": [
+      "microsoft/vscode-copilot-chat"
+    ],
+    "analysis": "当前路径下从首条到千次获星用时 90.3 小时。样本内 2025-06-30 的记录最多，共 362 次。千星前检索到 1 条 HN 帖。首尾两日可能不完整。",
+    "basis": "ClickHouse · microsoft/vscode-copilot-chat",
+    "created": "2025-06-10T16:21:19Z",
+    "id": "999686447",
+    "name": "microsoft/vscode-copilot-chat",
+    "posts": [
+      {
+        "author": "ulugbekna",
+        "metrics": {
+          "24": 227,
+          "6": 18,
+          "72": 580,
+          "before": 0
+        },
+        "source": "HN",
+        "time": 1751022403,
+        "title": "Copilot Chat in VS Code is now open source",
+        "url": "https://news.ycombinator.com/item?id=44395782"
+      },
+      {
+        "author": "joaomoreno",
+        "metrics": {},
+        "source": "Release",
+        "time": 1771511844,
+        "title": "v0.38.2026021904",
+        "url": "https://github.com/microsoft/vscode-copilot-chat/releases/tag/v0.38.2026021904"
+      },
+      {
+        "author": "joaomoreno",
+        "metrics": {},
+        "source": "Release",
+        "time": 1771518306,
+        "title": "v0.38.2026021905",
+        "url": "https://github.com/microsoft/vscode-copilot-chat/releases/tag/v0.38.2026021905"
+      },
+      {
+        "author": "joaomoreno",
+        "metrics": {},
+        "source": "Release",
+        "time": 1771628372,
+        "title": "v0.37.8",
+        "url": "https://github.com/microsoft/vscode-copilot-chat/releases/tag/v0.37.8"
+      }
+    ],
+    "summary": "Visual Studio Code 的 Copilot Chat 扩展。",
+    "timeline": {
+      "daily": {
+        "2025-06-27": 119,
+        "2025-06-28": 165,
+        "2025-06-29": 132,
+        "2025-06-30": 362,
+        "2025-07-01": 222
+      },
+      "milestones": {
+        "1": "2025-06-27 11:15:34",
+        "10": "2025-06-27 15:00:11",
+        "100": "2025-06-27 22:40:01",
+        "1000": "2025-07-01 05:34:31",
+        "50": "2025-06-27 19:48:16",
+        "500": "2025-06-30 03:14:27"
+      },
+      "records": 1000,
+      "spikes": [
+        "2025-06-27",
+        "2025-06-28",
+        "2025-06-29",
+        "2025-06-30"
+      ]
+    }
+  },
+  {
+    "aliases": [
+      "vercel-labs/agent-browser"
+    ],
+    "analysis": "当前路径下从首条到千次获星用时 40.8 小时。样本内 2026-01-12 的记录最多，共 541 次。千星前检索到 2 条 HN 帖。首尾两日可能不完整。",
+    "basis": "ClickHouse · vercel-labs/agent-browser",
+    "created": "2026-01-11T05:38:15Z",
+    "id": "1132001614",
+    "name": "vercel-labs/agent-browser",
+    "posts": [
+      {
+        "author": "nkko",
+        "metrics": {
+          "6": 100,
+          "before": 505
+        },
+        "source": "HN",
+        "time": 1768222512,
+        "title": "Headless browser automation CLI for AI agents from Vercel",
+        "url": "https://news.ycombinator.com/item?id=46587783"
+      },
+      {
+        "author": "handfuloflight",
+        "metrics": {
+          "before": 976
+        },
+        "source": "HN",
+        "time": 1768293766,
+        "title": "Agent-browser by Vercel: Browser automation CLI for AI agents",
+        "url": "https://news.ycombinator.com/item?id=46598611"
+      },
+      {
+        "author": "franze",
+        "metrics": {},
+        "source": "HN",
+        "time": 1769357616,
+        "title": "Agent-Browser by Vercel Labs",
+        "url": "https://news.ycombinator.com/item?id=46755345"
+      },
+      {
+        "author": "github-actions[bot]",
+        "metrics": {},
+        "source": "Release",
+        "time": 1771476222,
+        "title": "v0.12.0",
+        "url": "https://github.com/vercel-labs/agent-browser/releases/tag/v0.12.0"
+      },
+      {
+        "author": "github-actions[bot]",
+        "metrics": {},
+        "source": "Release",
+        "time": 1771568257,
+        "title": "v0.13.0",
+        "url": "https://github.com/vercel-labs/agent-browser/releases/tag/v0.13.0"
+      },
+      {
+        "author": "github-actions[bot]",
+        "metrics": {},
+        "source": "Release",
+        "time": 1771866402,
+        "title": "v0.14.0",
+        "url": "https://github.com/vercel-labs/agent-browser/releases/tag/v0.14.0"
+      }
+    ],
+    "summary": "面向 AI 智能体的浏览器自动化命令行工具。",
+    "timeline": {
+      "daily": {
+        "2026-01-11": 129,
+        "2026-01-12": 541,
+        "2026-01-13": 330
+      },
+      "milestones": {
+        "1": "2026-01-11 17:26:29",
+        "10": "2026-01-11 18:08:20",
+        "100": "2026-01-11 23:16:00",
+        "1000": "2026-01-13 10:11:33",
+        "50": "2026-01-11 21:21:36",
+        "500": "2026-01-12 12:20:56"
+      },
+      "records": 1000,
+      "spikes": [
+        "2026-01-11",
+        "2026-01-12",
+        "2026-01-13"
+      ]
+    }
+  },
+  {
+    "aliases": [
+      "vercel-labs/skills"
+    ],
+    "analysis": "当前路径下从首条到千次获星用时 384.2 小时。样本内 2026-01-28 的记录最多，共 97 次。千星前检索到 0 条 HN 帖。首尾两日可能不完整。",
+    "basis": "ClickHouse · vercel-labs/skills",
+    "created": "2026-01-14T21:31:18Z",
+    "id": "1134543109",
+    "name": "vercel-labs/skills",
+    "posts": [
+      {
+        "author": "huozhi",
+        "metrics": {
+          "24": 97,
+          "6": 19,
+          "72": 242,
+          "before": 186
+        },
+        "source": "Release",
+        "time": 1769629276,
+        "title": "v1.2.0",
+        "url": "https://github.com/vercel-labs/skills/releases/tag/v1.2.0"
+      },
+      {
+        "author": "github-actions[bot]",
+        "metrics": {
+          "24": 74,
+          "6": 9,
+          "72": 182,
+          "before": 281
+        },
+        "source": "Release",
+        "time": 1769703665,
+        "title": "v1.2.1",
+        "url": "https://github.com/vercel-labs/skills/releases/tag/v1.2.1"
+      },
+      {
+        "author": "github-actions[bot]",
+        "metrics": {
+          "24": 80,
+          "6": 14,
+          "72": 189,
+          "before": 282
+        },
+        "source": "Release",
+        "time": 1769714593,
+        "title": "v1.2.2",
+        "url": "https://github.com/vercel-labs/skills/releases/tag/v1.2.2"
+      }
+    ],
+    "summary": "Anthropic 发布的智能体技能示例。",
+    "timeline": {
+      "daily": {
+        "2026-01-26": 12,
+        "2026-01-27": 90,
+        "2026-01-28": 97,
+        "2026-01-29": 94,
+        "2026-01-30": 76,
+        "2026-01-31": 67,
+        "2026-02-01": 43,
+        "2026-02-02": 52,
+        "2026-02-03": 33,
+        "2026-02-04": 39,
+        "2026-02-05": 45,
+        "2026-02-06": 61,
+        "2026-02-07": 71,
+        "2026-02-08": 60,
+        "2026-02-09": 61,
+        "2026-02-10": 60,
+        "2026-02-11": 39
+      },
+      "milestones": {
+        "1": "2026-01-26 19:06:14",
+        "10": "2026-01-26 23:31:27",
+        "100": "2026-01-27 22:47:57",
+        "1000": "2026-02-11 19:20:56",
+        "50": "2026-01-27 06:08:43",
+        "500": "2026-02-02 04:13:36"
+      },
+      "records": 1000,
+      "spikes": [
+        "2026-01-27",
+        "2026-01-28",
+        "2026-01-29",
+        "2026-01-30"
+      ]
+    }
+  },
+  {
+    "aliases": [
+      "github/spec-kit"
+    ],
+    "analysis": "当前路径下从首条到千次获星用时 204.6 小时。样本内 2025-09-03 的记录最多，共 514 次。千星前检索到 1 条 HN 帖。首尾两日可能不完整。",
+    "basis": "ClickHouse · github/spec-kit",
+    "created": "2025-08-21T22:54:31Z",
+    "id": "1042367133",
+    "name": "github/spec-kit",
+    "posts": [
+      {
+        "author": "mercat",
+        "metrics": {
+          "24": 222,
+          "6": 77,
+          "before": 741
+        },
+        "source": "HN",
+        "time": 1756976783,
+        "title": "Spec-Driven Development Toolkit from GitHub",
+        "url": "https://news.ycombinator.com/item?id=45125190"
+      },
+      {
+        "author": "saikatsg",
+        "metrics": {},
+        "source": "HN",
+        "time": 1757095979,
+        "title": "GitHub Spec Kit",
+        "url": "https://news.ycombinator.com/item?id=45141725"
+      },
+      {
+        "author": "srikanth235",
+        "metrics": {},
+        "source": "HN",
+        "time": 1757153659,
+        "title": "Spec-Driven Development with Claude Code",
+        "url": "https://news.ycombinator.com/item?id=45148050"
+      },
+      {
+        "author": "obilgic",
+        "metrics": {},
+        "source": "HN",
+        "time": 1757207059,
+        "title": "GitHub/spec-kit: Get started with Spec-Driven Development",
+        "url": "https://news.ycombinator.com/item?id=45154355"
+      },
+      {
+        "author": "jimmcslim",
+        "metrics": {},
+        "source": "HN",
+        "time": 1757244696,
+        "title": "GitHub's spec-kit: Toolkit to help you get started with Spec-Driven Development",
+        "url": "https://news.ycombinator.com/item?id=45157282"
+      },
+      {
+        "author": "github-actions[bot]",
+        "metrics": {},
+        "source": "Release",
+        "time": 1780403588,
+        "title": "Spec Kit - 0.9.1",
+        "url": "https://github.com/github/spec-kit/releases/tag/v0.9.1"
+      },
+      {
+        "author": "github-actions[bot]",
+        "metrics": {},
+        "source": "Release",
+        "time": 1780440399,
+        "title": "Spec Kit - 0.9.2",
+        "url": "https://github.com/github/spec-kit/releases/tag/v0.9.2"
+      },
+      {
+        "author": "github-actions[bot]",
+        "metrics": {},
+        "source": "Release",
+        "time": 1780521977,
+        "title": "Spec Kit - 0.9.3",
+        "url": "https://github.com/github/spec-kit/releases/tag/v0.9.3"
+      }
+    ],
+    "summary": "通过规格文档组织软件开发流程的工具集。",
+    "timeline": {
+      "daily": {
+        "2025-08-27": 1,
+        "2025-08-28": 2,
+        "2025-08-29": 2,
+        "2025-09-01": 2,
+        "2025-09-02": 36,
+        "2025-09-03": 514,
+        "2025-09-04": 330,
+        "2025-09-05": 113
+      },
+      "milestones": {
+        "1": "2025-08-27 23:09:31",
+        "10": "2025-09-02 18:23:58",
+        "100": "2025-09-03 02:22:16",
+        "1000": "2025-09-05 11:44:13",
+        "50": "2025-09-03 00:18:57",
+        "500": "2025-09-03 20:52:52"
+      },
+      "records": 1000,
+      "spikes": [
+        "2025-09-02",
+        "2025-09-03",
+        "2025-09-04",
+        "2025-09-05"
+      ]
+    }
+  },
+  {
+    "aliases": [
+      "google-research/timesfm"
+    ],
+    "analysis": "当前路径下从首条到千次获星用时 95.9 小时。样本内 2024-05-08 的记录最多，共 344 次。千星前检索到 1 条 HN 帖。首尾两日可能不完整。",
+    "basis": "ClickHouse · google-research/timesfm",
+    "created": "2024-04-29T21:26:26Z",
+    "id": "793784055",
+    "name": "google-research/timesfm",
+    "posts": [
+      {
+        "author": "yeldarb",
+        "metrics": {
+          "24": 568,
+          "6": 252,
+          "72": 916,
+          "before": 2
+        },
+        "source": "HN",
+        "time": 1715175274,
+        "title": "TimesFM: Time Series Foundation Model for time-series forecasting",
+        "url": "https://news.ycombinator.com/item?id=40297946"
+      },
+      {
+        "author": "siriuz42",
+        "metrics": {},
+        "source": "Release",
+        "time": 1729280422,
+        "title": "TimesFM v1.2.1",
+        "url": "https://github.com/google-research/timesfm/releases/tag/v1.2.1"
+      },
+      {
+        "author": "rajatsen91",
+        "metrics": {},
+        "source": "Release",
+        "time": 1735672048,
+        "title": "TimesFM v1.2.6",
+        "url": "https://github.com/google-research/timesfm/releases/tag/v1.2.6"
+      },
+      {
+        "author": "oldfuture",
+        "metrics": {},
+        "source": "HN",
+        "time": 1760954949,
+        "title": "Time Series Foundation Model",
+        "url": "https://news.ycombinator.com/item?id=45642145"
+      },
+      {
+        "author": "tzury",
+        "metrics": {},
+        "source": "HN",
+        "time": 1771472922,
+        "title": "TimesFM (Time Series Foundation Model)",
+        "url": "https://news.ycombinator.com/item?id=47069663"
+      },
+      {
+        "author": "codepawl",
+        "metrics": {},
+        "source": "HN",
+        "time": 1774934519,
+        "title": "Google's 200M-parameter time-series foundation model with 16k context",
+        "url": "https://news.ycombinator.com/item?id=47583045"
+      },
+      {
+        "author": "rajatsen91",
+        "metrics": {},
+        "source": "Release",
+        "time": 1781209229,
+        "title": "TimesFM-2.0.1",
+        "url": "https://github.com/google-research/timesfm/releases/tag/v2.0.1"
+      }
+    ],
+    "summary": "用于时间序列预测的基础模型。",
+    "timeline": {
+      "daily": {
+        "2024-05-08": 344,
+        "2024-05-09": 302,
+        "2024-05-10": 161,
+        "2024-05-11": 178,
+        "2024-05-12": 15
+      },
+      "milestones": {
+        "1": "2024-05-08 03:24:40",
+        "10": "2024-05-08 14:20:21",
+        "100": "2024-05-08 15:46:17",
+        "1000": "2024-05-12 03:15:42",
+        "50": "2024-05-08 15:04:11",
+        "500": "2024-05-09 08:31:36"
+      },
+      "records": 1000,
+      "spikes": [
+        "2024-05-08",
+        "2024-05-09",
+        "2024-05-10",
+        "2024-05-11"
       ]
     }
   }
