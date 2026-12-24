@@ -1496,5 +1496,942 @@
         "2024-12-27"
       ]
     }
+  },
+  {
+    "aliases": [
+      "deepseek-ai/DeepSeek-V2"
+    ],
+    "analysis": "当前路径下从首条到千次获星用时 67.9 小时。样本内 2024-05-07 的记录最多，共 430 次。千星前检索到 1 条 HN 帖。首尾两日可能不完整。",
+    "basis": "ClickHouse · deepseek-ai/DeepSeek-V2",
+    "created": "2024-04-22T06:55:47Z",
+    "id": "790044051",
+    "name": "deepseek-ai/DeepSeek-V2",
+    "posts": [
+      {
+        "author": "jasondavies",
+        "metrics": {
+          "24": 429,
+          "6": 167,
+          "before": 92
+        },
+        "source": "HN",
+        "time": 1715040639,
+        "title": "DeepSeek-V2: A Strong, Economical, and Efficient Moe Language Model",
+        "url": "https://news.ycombinator.com/item?id=40280930"
+      }
+    ],
+    "summary": "DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model",
+    "timeline": {
+      "daily": {
+        "2024-05-06": 90,
+        "2024-05-07": 430,
+        "2024-05-08": 317,
+        "2024-05-09": 163
+      },
+      "milestones": {
+        "1": "2024-05-06 13:51:56",
+        "10": "2024-05-06 14:14:19",
+        "100": "2024-05-07 00:36:54",
+        "1000": "2024-05-09 09:46:18",
+        "50": "2024-05-06 15:33:21",
+        "500": "2024-05-07 19:15:21"
+      },
+      "records": 1000,
+      "spikes": [
+        "2024-05-06",
+        "2024-05-07",
+        "2024-05-08",
+        "2024-05-09"
+      ]
+    }
+  },
+  {
+    "aliases": [
+      "huggingface/smolagents"
+    ],
+    "analysis": "当前路径下从首条到千次获星用时 149.1 小时。样本内 2025-01-01 的记录最多，共 330 次。千星前检索到 0 条 HN 帖。首尾两日可能不完整。",
+    "basis": "ClickHouse · huggingface/smolagents",
+    "created": "2024-12-05T11:28:04Z",
+    "id": "898968194",
+    "name": "huggingface/smolagents",
+    "posts": [
+      {
+        "author": "aymeric-roucher",
+        "metrics": {
+          "24": 33,
+          "6": 13,
+          "72": 263,
+          "before": 65
+        },
+        "source": "Release",
+        "time": 1735315152,
+        "title": "v0.1.0: First ever release!",
+        "url": "https://github.com/huggingface/smolagents/releases/tag/v0.1.0"
+      },
+      {
+        "author": "aymeric-roucher",
+        "metrics": {
+          "6": 134,
+          "before": 544
+        },
+        "source": "Release",
+        "time": 1735670187,
+        "title": "v1.0.0",
+        "url": "https://github.com/huggingface/smolagents/releases/tag/v1.0.0"
+      },
+      {
+        "author": "aymeric-roucher",
+        "metrics": {},
+        "source": "Release",
+        "time": 1736201965,
+        "title": "v1.1.0",
+        "url": "https://github.com/huggingface/smolagents/releases/tag/v1.1.0"
+      },
+      {
+        "author": "OutOfHere",
+        "metrics": {},
+        "source": "HN",
+        "time": 1736280473,
+        "title": "HuggingFace smolagents: a barebones Python library for LLM agents",
+        "url": "https://news.ycombinator.com/item?id=42626808"
+      },
+      {
+        "author": "transpute",
+        "metrics": {},
+        "source": "HN",
+        "time": 1738698927,
+        "title": "Open Deep Research",
+        "url": "https://news.ycombinator.com/item?id=42937701"
+      }
+    ],
+    "summary": "🤗 smolagents: a barebones library for agents that think in code.",
+    "timeline": {
+      "daily": {
+        "2024-12-26": 30,
+        "2024-12-27": 49,
+        "2024-12-28": 22,
+        "2024-12-29": 76,
+        "2024-12-30": 172,
+        "2024-12-31": 321,
+        "2025-01-01": 330
+      },
+      "milestones": {
+        "1": "2024-12-26 11:28:15",
+        "10": "2024-12-26 14:59:01",
+        "100": "2024-12-28 19:07:09",
+        "1000": "2025-01-01 16:32:25",
+        "50": "2024-12-27 08:10:10",
+        "500": "2024-12-31 17:08:43"
+      },
+      "records": 1000,
+      "spikes": [
+        "2024-12-26",
+        "2024-12-27",
+        "2024-12-29",
+        "2024-12-30",
+        "2024-12-31",
+        "2025-01-01"
+      ]
+    }
+  },
+  {
+    "aliases": [
+      "karpathy/llm.c"
+    ],
+    "analysis": "当前路径下从首条到千次获星用时 3.0 小时。样本内 2024-04-08 的记录最多，共 1000 次。千星前检索到 1 条 HN 帖。首尾两日可能不完整。",
+    "basis": "ClickHouse · karpathy/llm.c",
+    "created": "2024-04-08T16:58:11Z",
+    "id": "783833344",
+    "name": "karpathy/llm.c",
+    "posts": [
+      {
+        "author": "tosh",
+        "metrics": {
+          "before": 207
+        },
+        "source": "HN",
+        "time": 1712608729,
+        "title": "Llm.c – LLM training in simple, pure C/CUDA",
+        "url": "https://news.ycombinator.com/item?id=39973467"
+      },
+      {
+        "author": "tosh",
+        "metrics": {},
+        "source": "HN",
+        "time": 1712775204,
+        "title": "Full forward pass of GPT-2 in one file of pure CUDA",
+        "url": "https://news.ycombinator.com/item?id=39994391"
+      },
+      {
+        "author": "sva_",
+        "metrics": {},
+        "source": "HN",
+        "time": 1712859169,
+        "title": "Layernorm",
+        "url": "https://news.ycombinator.com/item?id=40005090"
+      },
+      {
+        "author": "neeleshs",
+        "metrics": {},
+        "source": "HN",
+        "time": 1714850529,
+        "title": "Llm.c State of the Union",
+        "url": "https://news.ycombinator.com/item?id=40259696"
+      },
+      {
+        "author": "tosh",
+        "metrics": {},
+        "source": "HN",
+        "time": 1716911926,
+        "title": "Reproducing GPT-2 in llm.c",
+        "url": "https://news.ycombinator.com/item?id=40502090"
+      }
+    ],
+    "summary": "LLM training in simple, raw C/CUDA",
+    "timeline": {
+      "daily": {
+        "2024-04-08": 1000
+      },
+      "milestones": {
+        "1": "2024-04-08 19:47:16",
+        "10": "2024-04-08 19:59:23",
+        "100": "2024-04-08 20:21:14",
+        "1000": "2024-04-08 22:49:12",
+        "50": "2024-04-08 20:11:58",
+        "500": "2024-04-08 21:16:05"
+      },
+      "records": 1000,
+      "spikes": [
+        "2024-04-08"
+      ]
+    }
+  },
+  {
+    "aliases": [
+      "karpathy/nanoGPT"
+    ],
+    "analysis": "当前路径下从首条到千次获星用时 86.9 小时。样本内 2022-12-30 的记录最多，共 274 次。千星前检索到 0 条 HN 帖。首尾两日可能不完整。",
+    "basis": "ClickHouse · karpathy/nanoGPT",
+    "created": "2022-12-28T00:51:12Z",
+    "id": "582822129",
+    "name": "karpathy/nanoGPT",
+    "posts": [
+      {
+        "author": "isoprophlex",
+        "metrics": {},
+        "source": "HN",
+        "time": 1672769125,
+        "title": "nanoGPT: The simplest repository for training medium-sized GPTs",
+        "url": "https://news.ycombinator.com/item?id=34235187"
+      },
+      {
+        "author": "Terretta",
+        "metrics": {},
+        "source": "HN",
+        "time": 1673386872,
+        "title": "The simplest, fastest repository for training and fine-tuning medium-sized GPTs",
+        "url": "https://news.ycombinator.com/item?id=34331919"
+      },
+      {
+        "author": "trekhleb",
+        "metrics": {},
+        "source": "HN",
+        "time": 1673426065,
+        "title": "NanoGPT",
+        "url": "https://news.ycombinator.com/item?id=34336386"
+      },
+      {
+        "author": "ulrischa",
+        "metrics": {},
+        "source": "HN",
+        "time": 1718084967,
+        "title": "NanoGPT: The simplest, fastest repository for training medium-sized GPTs",
+        "url": "https://news.ycombinator.com/item?id=40642871"
+      },
+      {
+        "author": "Bluestein",
+        "metrics": {},
+        "source": "HN",
+        "time": 1725445028,
+        "title": "Tiny Shakespeare, of the good old char-RNN fame",
+        "url": "https://news.ycombinator.com/item?id=41443920"
+      }
+    ],
+    "summary": "The simplest, fastest repository for training/finetuning medium-sized GPTs.",
+    "timeline": {
+      "daily": {
+        "2022-12-29": 94,
+        "2022-12-30": 274,
+        "2022-12-31": 238,
+        "2023-01-01": 271,
+        "2023-01-02": 123
+      },
+      "milestones": {
+        "1": "2022-12-29 19:03:14",
+        "10": "2022-12-29 19:26:09",
+        "100": "2022-12-30 00:20:14",
+        "1000": "2023-01-02 09:59:16",
+        "50": "2022-12-29 21:05:27",
+        "500": "2022-12-31 15:05:00"
+      },
+      "records": 1000,
+      "spikes": [
+        "2022-12-29",
+        "2022-12-30",
+        "2022-12-31",
+        "2023-01-01"
+      ]
+    }
+  },
+  {
+    "aliases": [
+      "karpathy/micrograd"
+    ],
+    "analysis": "当前路径下从首条到千次获星用时 2778.0 小时。样本内 2020-04-14 的记录最多，共 219 次。千星前检索到 4 条 HN 帖。首尾两日可能不完整。",
+    "basis": "ClickHouse · karpathy/micrograd",
+    "created": "2020-04-13T04:31:18Z",
+    "id": "255231293",
+    "name": "karpathy/micrograd",
+    "posts": [
+      {
+        "author": "RichardRNN",
+        "metrics": {
+          "24": 212,
+          "6": 47,
+          "72": 348,
+          "before": 221
+        },
+        "source": "HN",
+        "time": 1586826018,
+        "title": "MicroGrad: A tiny autograd engine (~50 LOC) and neural net library on top of it",
+        "url": "https://news.ycombinator.com/item?id=22861813"
+      },
+      {
+        "author": "EvgeniyZh",
+        "metrics": {
+          "24": 156,
+          "6": 73,
+          "72": 269,
+          "before": 309
+        },
+        "source": "HN",
+        "time": 1586859877,
+        "title": "Karpathy/micrograd: A tiny autograd engine and a neural net library on top of it",
+        "url": "https://news.ycombinator.com/item?id=22864345"
+      },
+      {
+        "author": "sebg",
+        "metrics": {
+          "24": 18,
+          "6": 5,
+          "72": 152,
+          "before": 569
+        },
+        "source": "HN",
+        "time": 1587085905,
+        "title": "Micrograd: A tiny autograd engine (~50 LOC) and a neural net library (~60 LOC)",
+        "url": "https://news.ycombinator.com/item?id=22895286"
+      },
+      {
+        "author": "mooreds",
+        "metrics": {
+          "24": 13,
+          "6": 2,
+          "72": 28,
+          "before": 830
+        },
+        "source": "HN",
+        "time": 1587914546,
+        "title": "A tiny scalar-valued autograd engine",
+        "url": "https://news.ycombinator.com/item?id=22987775"
+      },
+      {
+        "author": "memorable",
+        "metrics": {},
+        "source": "HN",
+        "time": 1667539429,
+        "title": "Micrograd: A Tiny Autograd Engine",
+        "url": "https://news.ycombinator.com/item?id=33462548"
+      }
+    ],
+    "summary": "A tiny scalar-valued autograd engine and a neural net library on top of it with PyTorch-like API",
+    "timeline": {
+      "daily": {
+        "2020-04-13": 212,
+        "2020-04-14": 219,
+        "2020-04-15": 93,
+        "2020-04-16": 43,
+        "2020-04-17": 19,
+        "2020-04-18": 61,
+        "2020-04-19": 70,
+        "2020-04-20": 51,
+        "2020-04-21": 17,
+        "2020-04-22": 13,
+        "2020-04-23": 7,
+        "2020-04-24": 10,
+        "2020-04-25": 10,
+        "2020-04-26": 8,
+        "2020-04-27": 12,
+        "2020-04-28": 8,
+        "2020-04-29": 5,
+        "2020-04-30": 4,
+        "2020-05-01": 2,
+        "2020-05-02": 3,
+        "2020-05-03": 5,
+        "2020-05-04": 3,
+        "2020-05-05": 3,
+        "2020-05-06": 4,
+        "2020-05-07": 2,
+        "2020-05-09": 3,
+        "2020-05-10": 2,
+        "2020-05-11": 7,
+        "2020-05-12": 9,
+        "2020-05-13": 3,
+        "2020-05-14": 8,
+        "2020-05-15": 3,
+        "2020-05-16": 3,
+        "2020-05-17": 2,
+        "2020-05-18": 3,
+        "2020-05-19": 3,
+        "2020-05-20": 3,
+        "2020-05-21": 1,
+        "2020-05-22": 1,
+        "2020-05-23": 1,
+        "2020-05-24": 3,
+        "2020-05-25": 1,
+        "2020-05-26": 1,
+        "2020-06-01": 2,
+        "2020-06-02": 4,
+        "2020-06-03": 1,
+        "2020-06-04": 1,
+        "2020-06-05": 2,
+        "2020-06-06": 1,
+        "2020-06-09": 2,
+        "2020-06-11": 2,
+        "2020-06-12": 4,
+        "2020-06-15": 2,
+        "2020-06-16": 2,
+        "2020-06-18": 2,
+        "2020-06-19": 4,
+        "2020-06-20": 2,
+        "2020-06-21": 1,
+        "2020-06-23": 2,
+        "2020-06-24": 2,
+        "2020-06-26": 1,
+        "2020-06-27": 1,
+        "2020-06-28": 3,
+        "2020-06-29": 2,
+        "2020-07-03": 1,
+        "2020-07-07": 2,
+        "2020-07-09": 1,
+        "2020-07-10": 2,
+        "2020-07-15": 1,
+        "2020-07-18": 1,
+        "2020-07-19": 1,
+        "2020-07-28": 1,
+        "2020-07-30": 2,
+        "2020-08-01": 2,
+        "2020-08-04": 1,
+        "2020-08-06": 1
+      },
+      "milestones": {
+        "1": "2020-04-13 04:40:14",
+        "10": "2020-04-13 05:07:27",
+        "100": "2020-04-13 10:41:42",
+        "1000": "2020-08-06 22:39:50",
+        "50": "2020-04-13 07:11:37",
+        "500": "2020-04-15 17:37:14"
+      },
+      "records": 1000,
+      "spikes": [
+        "2020-04-13",
+        "2020-04-14",
+        "2020-04-15",
+        "2020-04-16"
+      ]
+    }
+  },
+  {
+    "aliases": [
+      "AUTOMATIC1111/stable-diffusion-webui"
+    ],
+    "analysis": "当前路径下从首条到千次获星用时 387.0 小时。样本内 2022-09-07 的记录最多，共 207 次。千星前检索到 0 条 HN 帖。首尾两日可能不完整。",
+    "basis": "ClickHouse · AUTOMATIC1111/stable-diffusion-webui",
+    "created": "2022-08-22T14:05:26Z",
+    "id": "527591471",
+    "name": "AUTOMATIC1111/stable-diffusion-webui",
+    "posts": [
+      {
+        "author": "feross",
+        "metrics": {},
+        "source": "HN",
+        "time": 1662753765,
+        "title": "A Web UI for Stable Diffusion",
+        "url": "https://news.ycombinator.com/item?id=32784181"
+      },
+      {
+        "author": "anon012012",
+        "metrics": {},
+        "source": "HN",
+        "time": 1663675561,
+        "title": "Show HN: A couple of links about Stable Diffusion AI Generation",
+        "url": "https://news.ycombinator.com/item?id=32910564"
+      },
+      {
+        "author": "nonbirithm",
+        "metrics": {},
+        "source": "HN",
+        "time": 1665361277,
+        "title": "Stable-diffusion-webui is using stolen code",
+        "url": "https://news.ycombinator.com/item?id=33146603"
+      },
+      {
+        "author": "extesy",
+        "metrics": {},
+        "source": "HN",
+        "time": 1665693101,
+        "title": "An Apology from Emad (Stable Diffusion) to Automatic1111",
+        "url": "https://news.ycombinator.com/item?id=33196127"
+      },
+      {
+        "author": "smusamashah",
+        "metrics": {},
+        "source": "HN",
+        "time": 1665765225,
+        "title": "An Apology",
+        "url": "https://news.ycombinator.com/item?id=33205721"
+      },
+      {
+        "author": "AUTOMATIC1111",
+        "metrics": {},
+        "source": "Release",
+        "time": 1674588002,
+        "title": "v1.0.0-pre",
+        "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui/releases/tag/v1.0.0-pre"
+      },
+      {
+        "author": "AUTOMATIC1111",
+        "metrics": {},
+        "source": "Release",
+        "time": 1682941012,
+        "title": "1.1.0",
+        "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui/releases/tag/v1.1.0"
+      },
+      {
+        "author": "AUTOMATIC1111",
+        "metrics": {},
+        "source": "Release",
+        "time": 1683955315,
+        "title": "1.2.0",
+        "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui/releases/tag/v1.2.0"
+      }
+    ],
+    "summary": "Stable Diffusion web UI",
+    "timeline": {
+      "daily": {
+        "2022-08-23": 10,
+        "2022-08-24": 7,
+        "2022-08-25": 8,
+        "2022-08-26": 26,
+        "2022-08-27": 46,
+        "2022-08-28": 66,
+        "2022-08-29": 129,
+        "2022-08-30": 115,
+        "2022-08-31": 54,
+        "2022-09-01": 31,
+        "2022-09-02": 27,
+        "2022-09-03": 22,
+        "2022-09-04": 28,
+        "2022-09-05": 64,
+        "2022-09-06": 128,
+        "2022-09-07": 207,
+        "2022-09-08": 32
+      },
+      "milestones": {
+        "1": "2022-08-23 00:07:38",
+        "10": "2022-08-23 22:58:01",
+        "100": "2022-08-28 03:35:44",
+        "1000": "2022-09-08 03:05:22",
+        "50": "2022-08-26 22:30:29",
+        "500": "2022-09-02 07:32:53"
+      },
+      "records": 1000,
+      "spikes": [
+        "2022-08-27",
+        "2022-08-28",
+        "2022-08-29",
+        "2022-09-07"
+      ]
+    }
+  },
+  {
+    "aliases": [
+      "cloudflare/security-audit-skill"
+    ],
+    "analysis": "当前路径下从首条到千次获星用时 2281.5 小时。样本内 2026-09-17 的记录最多，共 277 次。千星前检索到 1 条 HN 帖。首尾两日可能不完整。",
+    "basis": "ClickHouse · cloudflare/security-audit-skill",
+    "created": "2026-06-18T14:08:44Z",
+    "id": "1273427276",
+    "name": "cloudflare/security-audit-skill",
+    "posts": [
+      {
+        "author": "donk8r",
+        "metrics": {
+          "24": 254,
+          "6": 73,
+          "72": 357,
+          "before": 559
+        },
+        "source": "HN",
+        "time": 1789619815,
+        "title": "Cloudflare/Security-Audit-Skill",
+        "url": "https://news.ycombinator.com/item?id=49736466"
+      }
+    ],
+    "summary": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+    "timeline": {
+      "daily": {
+        "2026-06-19": 1,
+        "2026-06-20": 2,
+        "2026-06-21": 7,
+        "2026-06-22": 4,
+        "2026-06-24": 4,
+        "2026-06-26": 2,
+        "2026-06-27": 1,
+        "2026-06-28": 6,
+        "2026-06-29": 9,
+        "2026-06-30": 6,
+        "2026-07-01": 3,
+        "2026-07-05": 1,
+        "2026-08-07": 2,
+        "2026-08-21": 2,
+        "2026-09-02": 2,
+        "2026-09-04": 3,
+        "2026-09-05": 1,
+        "2026-09-06": 5,
+        "2026-09-09": 1,
+        "2026-09-10": 2,
+        "2026-09-11": 6,
+        "2026-09-12": 1,
+        "2026-09-14": 56,
+        "2026-09-15": 155,
+        "2026-09-16": 211,
+        "2026-09-17": 277,
+        "2026-09-18": 106,
+        "2026-09-19": 32,
+        "2026-09-20": 23,
+        "2026-09-21": 27,
+        "2026-09-22": 42
+      },
+      "milestones": {
+        "1": "2026-06-19 21:16:47",
+        "10": "2026-06-21 22:07:23",
+        "100": "2026-09-14 18:41:28",
+        "1000": "2026-09-22 22:48:45",
+        "50": "2026-08-21 16:29:18",
+        "500": "2026-09-17 00:23:23"
+      },
+      "records": 1000,
+      "spikes": [
+        "2026-09-14",
+        "2026-09-15",
+        "2026-09-16",
+        "2026-09-17"
+      ]
+    }
+  },
+  {
+    "aliases": [
+      "bilawalsidhu/gods-eye-view"
+    ],
+    "analysis": "当前路径下从首条到千次获星用时 1886.8 小时。样本内 2026-09-05 的记录最多，共 227 次。千星前检索到 3 条 HN 帖。首尾两日可能不完整。",
+    "basis": "ClickHouse · bilawalsidhu/gods-eye-view",
+    "created": "2026-06-22T23:37:22Z",
+    "id": "1277471539",
+    "name": "bilawalsidhu/gods-eye-view",
+    "posts": [
+      {
+        "author": "bauerpl",
+        "metrics": {
+          "24": 12,
+          "6": 6,
+          "72": 47,
+          "before": 23
+        },
+        "source": "HN",
+        "time": 1787741797,
+        "title": "A spy satellite simulator in the browser, except the data is real",
+        "url": "https://news.ycombinator.com/item?id=49446839"
+      },
+      {
+        "author": "pella",
+        "metrics": {
+          "24": 22,
+          "6": 2,
+          "72": 49,
+          "before": 31
+        },
+        "source": "HN",
+        "time": 1787796120,
+        "title": "God's Eye View: A spy-satellite simulator in the browser",
+        "url": "https://news.ycombinator.com/item?id=49458562"
+      },
+      {
+        "author": "pelagicAustral",
+        "metrics": {
+          "24": 10,
+          "6": 3,
+          "72": 28,
+          "before": 62
+        },
+        "source": "HN",
+        "time": 1787926714,
+        "title": "God's Eye View",
+        "url": "https://news.ycombinator.com/item?id=49478871"
+      },
+      {
+        "author": "bilawalsidhu",
+        "metrics": {
+          "24": 2,
+          "6": 0,
+          "72": 26,
+          "before": 94
+        },
+        "source": "Release",
+        "time": 1788216609,
+        "title": "v0.1.0 — One-click install, keyless boot, Provider Settings",
+        "url": "https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.1.0"
+      },
+      {
+        "author": "bilawalsidhu",
+        "metrics": {
+          "24": 9,
+          "6": 0,
+          "72": 150,
+          "before": 96
+        },
+        "source": "Release",
+        "time": 1788291786,
+        "title": "v0.1.1 — Installation and live-data fixes",
+        "url": "https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.1.1"
+      },
+      {
+        "author": "metrofun",
+        "metrics": {},
+        "source": "HN",
+        "time": 1789072179,
+        "title": "A spy satellite simulator in the browser, except the data is real",
+        "url": "https://news.ycombinator.com/item?id=49649746"
+      },
+      {
+        "author": "simonebrunozzi",
+        "metrics": {},
+        "source": "HN",
+        "time": 1789595644,
+        "title": "God's Eye View",
+        "url": "https://news.ycombinator.com/item?id=49733568"
+      },
+      {
+        "author": "samehkhamis",
+        "metrics": {},
+        "source": "Release",
+        "time": 1790992843,
+        "title": "v0.2.0 — God's Eye View through Your Agent",
+        "url": "https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.2.0"
+      }
+    ],
+    "summary": "God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai",
+    "timeline": {
+      "daily": {
+        "2026-06-24": 1,
+        "2026-06-28": 1,
+        "2026-07-03": 1,
+        "2026-08-25": 16,
+        "2026-08-26": 11,
+        "2026-08-27": 20,
+        "2026-08-28": 16,
+        "2026-08-29": 12,
+        "2026-08-30": 7,
+        "2026-08-31": 9,
+        "2026-09-01": 2,
+        "2026-09-02": 10,
+        "2026-09-03": 15,
+        "2026-09-04": 166,
+        "2026-09-05": 227,
+        "2026-09-06": 181,
+        "2026-09-07": 23,
+        "2026-09-08": 11,
+        "2026-09-09": 83,
+        "2026-09-10": 188
+      },
+      "milestones": {
+        "1": "2026-06-24 05:39:00",
+        "10": "2026-08-25 12:20:16",
+        "100": "2026-09-02 14:59:03",
+        "1000": "2026-09-10 20:29:13",
+        "50": "2026-08-27 23:59:41",
+        "500": "2026-09-05 21:14:09"
+      },
+      "records": 1000,
+      "spikes": [
+        "2026-09-04",
+        "2026-09-05",
+        "2026-09-06"
+      ]
+    }
+  },
+  {
+    "aliases": [
+      "JustVugg/colibri"
+    ],
+    "analysis": "当前路径下从首条到千次获星用时 1630.4 小时。样本内 2026-09-12 的记录最多，共 217 次。千星前检索到 2 条 HN 帖。首尾两日可能不完整。",
+    "basis": "ClickHouse · JustVugg/colibri",
+    "created": "2026-07-01T12:27:49Z",
+    "id": "1286080397",
+    "name": "JustVugg/colibri",
+    "posts": [
+      {
+        "author": "vforno",
+        "metrics": {
+          "24": 6,
+          "6": 0,
+          "72": 19,
+          "before": 0
+        },
+        "source": "HN",
+        "time": 1783584304,
+        "title": "Show HN: Getting GLM 5.2 running on my slow computer",
+        "url": "https://news.ycombinator.com/item?id=48842459"
+      },
+      {
+        "author": "github-actions[bot]",
+        "metrics": {
+          "24": 1,
+          "6": 0,
+          "72": 5,
+          "before": 74
+        },
+        "source": "Release",
+        "time": 1784457128,
+        "title": "colibrì v1.0.0",
+        "url": "https://github.com/JustVugg/colibri/releases/tag/v1.0.0"
+      },
+      {
+        "author": "github-actions[bot]",
+        "metrics": {
+          "24": 2,
+          "6": 0,
+          "72": 5,
+          "before": 79
+        },
+        "source": "Release",
+        "time": 1784705906,
+        "title": "colibri v1.1.0",
+        "url": "https://github.com/JustVugg/colibri/releases/tag/v1.1.0"
+      },
+      {
+        "author": "github-actions[bot]",
+        "metrics": {
+          "24": 1,
+          "6": 0,
+          "72": 5,
+          "before": 80
+        },
+        "source": "Release",
+        "time": 1784757795,
+        "title": "colibri v1.1.1",
+        "url": "https://github.com/JustVugg/colibri/releases/tag/v1.1.1"
+      },
+      {
+        "author": "Bluestein",
+        "metrics": {
+          "24": 2,
+          "6": 0,
+          "72": 5,
+          "before": 109
+        },
+        "source": "HN",
+        "time": 1786451834,
+        "title": "Call for probes: building the GLM-5.2 Expert Atlas",
+        "url": "https://news.ycombinator.com/item?id=49257324"
+      },
+      {
+        "author": "vforno",
+        "metrics": {},
+        "source": "HN",
+        "time": 1789989645,
+        "title": "Brio mode in Colibri: Scoring a closed set instead of generating",
+        "url": "https://news.ycombinator.com/item?id=49785774"
+      }
+    ],
+    "summary": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
+    "timeline": {
+      "daily": {
+        "2026-07-09": 1,
+        "2026-07-10": 9,
+        "2026-07-11": 7,
+        "2026-07-12": 9,
+        "2026-07-13": 14,
+        "2026-07-14": 11,
+        "2026-07-15": 11,
+        "2026-07-16": 7,
+        "2026-07-17": 1,
+        "2026-07-18": 2,
+        "2026-07-19": 2,
+        "2026-07-20": 2,
+        "2026-07-21": 2,
+        "2026-07-22": 2,
+        "2026-07-23": 1,
+        "2026-07-24": 1,
+        "2026-07-25": 3,
+        "2026-07-27": 4,
+        "2026-07-28": 1,
+        "2026-07-29": 2,
+        "2026-08-01": 3,
+        "2026-08-02": 1,
+        "2026-08-06": 1,
+        "2026-08-07": 10,
+        "2026-08-08": 1,
+        "2026-08-11": 2,
+        "2026-08-12": 2,
+        "2026-08-13": 2,
+        "2026-08-19": 1,
+        "2026-08-21": 1,
+        "2026-08-22": 1,
+        "2026-08-23": 1,
+        "2026-08-26": 2,
+        "2026-08-27": 2,
+        "2026-08-30": 1,
+        "2026-09-01": 1,
+        "2026-09-02": 1,
+        "2026-09-03": 2,
+        "2026-09-04": 15,
+        "2026-09-05": 20,
+        "2026-09-06": 38,
+        "2026-09-07": 1,
+        "2026-09-08": 2,
+        "2026-09-09": 3,
+        "2026-09-10": 27,
+        "2026-09-11": 73,
+        "2026-09-12": 217,
+        "2026-09-13": 195,
+        "2026-09-14": 72,
+        "2026-09-15": 210
+      },
+      "milestones": {
+        "1": "2026-07-09 22:22:44",
+        "10": "2026-07-10 23:30:45",
+        "100": "2026-08-07 16:57:41",
+        "1000": "2026-09-15 20:44:51",
+        "50": "2026-07-14 23:20:08",
+        "500": "2026-09-12 20:22:49"
+      },
+      "records": 1000,
+      "spikes": [
+        "2026-09-06",
+        "2026-09-12",
+        "2026-09-13"
+      ]
+    }
   }
 ]

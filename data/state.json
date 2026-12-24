@@ -1870,7 +1870,7 @@
       "2026-12-23": {
         "complete": true,
         "events": 2,
-        "stars": 461
+        "stars": 463
       }
     },
     "summary": "kdrcoding/bmw-headunit-carplay 是一个免费的 Windows 应用程序，用于在 BMW iDrive 车载系统上安装 Apple CarPlay 和 Android Auto：CIC，NBT，NBT EVO（iDrive 5/6），EntryNav2，以及 iDrive 7/8 的 SSH 解锁和额外应用。由 esysmax.com 制作。"
@@ -1939,7 +1939,7 @@
       "2026-12-23": {
         "complete": true,
         "events": 3,
-        "stars": 889
+        "stars": 893
       }
     },
     "summary": "MiG-NJU/MiniSkydive 是一个开源的全双工代理，用于实时计算机使用和交互。MiniSkydive：探索开源全双工代理用于实时计算机使用和交互。"
@@ -2682,7 +2682,7 @@
       "2026-12-23": {
         "complete": true,
         "events": 7,
-        "stars": 32413
+        "stars": 32420
       }
     },
     "summary": "Rattle 是一种类似 Rust 的依赖类型语言，旨在实现正确性、快速编译和快速二进制。它默认提供内存安全性，并支持对大型系统的功能正确性证明。"
@@ -3390,7 +3390,7 @@
       "2026-12-23": {
         "complete": true,
         "events": 6,
-        "stars": 23455
+        "stars": 23460
       }
     },
     "summary": "一份以 MIT 为基础、对 Anthropic, PBC 设有限制的许可文本，需核对适用条件。"
@@ -3559,7 +3559,7 @@
       "2026-12-23": {
         "complete": true,
         "events": 12,
-        "stars": 1879
+        "stars": 1882
       }
     },
     "summary": "PycKamil/skyfall 是一个基于 Gemma 和 Apple Core AI 的本地 macOS 计算机使用代理，它能理解屏幕并提出操作，而无需将数据发送到云端。"
@@ -3805,7 +3805,7 @@
       "2026-12-23": {
         "complete": true,
         "events": 8,
-        "stars": 3607
+        "stars": 3608
       }
     },
     "summary": "21ar/open-ui 是一个精心整理的现实世界交互、运动模式和设计指南的集合，供设计师和开发者使用。"
@@ -3971,7 +3971,7 @@
       "2026-12-23": {
         "complete": true,
         "events": 5,
-        "stars": 455
+        "stars": 462
       }
     },
     "summary": "houlong-xiong/Harmonic-Reasoning 是一个用于实现同步思考和行动的异步连续时间滚动去噪算法，适用于反应式VLA策略。该算法的用途是为反应式VLA策略提供异步连续时间滚动去噪功能。"
