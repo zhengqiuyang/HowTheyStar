@@ -1,4 +1,4 @@
-# HowTheyStar · 2026-12-22
+# HowTheyStar · 2026-12-23
 
 UTC · GH Archive 24/24 小时 · 10 个项目 · [使用与口径](GUIDE.md)
 
@@ -6,26 +6,45 @@ UTC · GH Archive 24/24 小时 · 10 个项目 · [使用与口径](GUIDE.md)
 
 | 项目 | 分数 | 观察获星 | 总星 | 许可证 | 简介 |
 |---|---:|---:|---:|---|---|
-| [21ar/open-ui](https://github.com/21ar/open-ui) | 53.12 | 23 | 3,400 | 未确认 | 21ar/open-ui 是一个汇集真实世界UI交互、运动模式和设计指南的集合，旨在为设计师和开发者提供参考。 |
-| [the-shop/mitnc](https://github.com/the-shop/mitnc) | 50.57 | 17 | 23,286 | NOASSERTION | 一份以 MIT 为基础、对 Anthropic, PBC 设有限制的许可文本，需核对适用条件。 |
-| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 50.57 | 17 | 41,392 | MIT | 提供免费的开源替代品，用于OpenAI Skydive。支持 macOS，具备语音和屏幕代理功能，适用于任何模型。 |
-| [anthropics/rattle](https://github.com/anthropics/rattle) | 48.35 | 13 | 32,230 | Apache-2.0 | Rattle 是一种类似 Rust 的、依赖类型的语言，旨在提供端到端的程序验证，从通用程序到可执行文件的字节码在目标处理器上运行。它默认包括内存安全性，可扩展到大型系统的功能正确性证明，并明确说明其环境假设。 |
-| [whstudio123/ChipCell](https://github.com/whstudio123/ChipCell) | 42.22 | 6 | 1,043 | GPL-3.0 | whstudio123/ChipCell 是基于ESP32-S31的单芯片LTE基站，一个微控制器可认证测试SIM卡并为手机通过4G服务网页。该设备在屏蔽实验室中经测试，适用于iPhone 16和vivo S17t。 |
-| [azakhary/humanoit](https://github.com/azakhary/humanoit) | 42.22 | 6 | 7,144 | MIT | azakhary/humanoit 是一个开源的3D角色编辑器，用于身体和面部雕刻、发丝造型、服装设计和动画。 |
-| [GuangYiDing/OPPO-Pad-Mini-macOS-Release](https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release) | 40.85 | 5 | 3,510 | NOASSERTION | 记录 OPPO Pad Mini 运行 macOS 的移植、触控与双启动方案。 |
-| [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) | 39.24 | 4 | 10,940 | AGPL-3.0 | Jonathan Muller的NoModem项目使用5美元的ESP32-S3开发了LTE功能，无需模组芯片或SIM卡。Wi-Fi无线电作为软件定义的LTE电话，配备SoftSIM、真实IP、UDP和TCP套接字，并包含接收仅模式的蜂窝扫描器。 |
-| [loperdev/wingsuit](https://github.com/loperdev/wingsuit) | 38.82 | 5 | 570 | MIT | 提供开放源码的语音控制和AI代理，用于Mac。与OpenAI Skydive、Claude、OpenAI或本地模型相比，它提供替代方案。 |
-| [shellus/phonelink](https://github.com/shellus/phonelink) | 38.25 | 4 | 761 | MIT | 将备用安卓机变成主力机里的第二部手机：客户端锁屏来电与网页双向通话、收发短信、远程切换 eSIM。Self-hosted Android calls, SMS &amp; eSIM switching over WebRTC。 |
+| [PycKamil/skyfall](https://github.com/PycKamil/skyfall) | 67.69 | 12 | 1,879 | MIT | PycKamil/skyfall 是一个基于 Gemma 和 Apple Core AI 的本地 macOS 计算机使用代理，它能理解屏幕并提出操作，而无需将数据发送到云端。 |
+| [21ar/open-ui](https://github.com/21ar/open-ui) | 44.44 | 8 | 3,607 | 未确认 | 21ar/open-ui 是一个精心整理的现实世界交互、运动模式和设计指南的集合，供设计师和开发者使用。 |
+| [anthropics/rattle](https://github.com/anthropics/rattle) | 43.97 | 7 | 32,413 | Apache-2.0 | Rattle 是一种类似 Rust 的依赖类型语言，旨在实现正确性、快速编译和快速二进制。它默认提供内存安全性，并支持对大型系统的功能正确性证明。 |
+| [Bndrwe/bob](https://github.com/Bndrwe/bob) | 43.52 | 5 | 3,494 | MIT | Bndrwe/bob 是一个用于AI代理的3D建模、照明和渲染引擎。该引擎是一个1.16 MB的文件，没有依赖项。 |
+| [MiG-NJU/MiniSkydive](https://github.com/MiG-NJU/MiniSkydive) | 42.84 | 3 | 889 | Apache-2.0 | MiG-NJU/MiniSkydive 是一个开源的全双工代理，用于实时计算机使用和交互。MiniSkydive：探索开源全双工代理用于实时计算机使用和交互。 |
+| [the-shop/mitnc](https://github.com/the-shop/mitnc) | 42.68 | 6 | 23,455 | NOASSERTION | 一份以 MIT 为基础、对 Anthropic, PBC 设有限制的许可文本，需核对适用条件。 |
+| [southforemancrack/Lossless-Scaling-Desktop](https://github.com/southforemancrack/Lossless-Scaling-Desktop) | 41.16 | 6 | 746 | 未确认 | 主要语言为 HTML。项目自述：Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms |
+| [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) | 40.02 | 4 | 11,035 | AGPL-3.0 | jonathanmuller/NoModem 是一个基于 ESP32-S3 的 LTE 项目，无需模组芯片和 SIM 卡。Wi-Fi 无线电通过 SoftSIM 实现软件定义的 LTE 手机，支持真实 IP、UDP 和 TCP 套接字。包含仅接收的蜂窝扫描功能。 |
+| [houlong-xiong/Harmonic-Reasoning](https://github.com/houlong-xiong/Harmonic-Reasoning) | 38.01 | 5 | 455 | Apache-2.0 | houlong-xiong/Harmonic-Reasoning 是一个用于实现同步思考和行动的异步连续时间滚动去噪算法，适用于反应式VLA策略。该算法的用途是为反应式VLA策略提供异步连续时间滚动去噪功能。 |
+| [kdrcoding/bmw-headunit-carplay](https://github.com/kdrcoding/bmw-headunit-carplay) | 35.92 | 2 | 461 | GPL-3.0 | kdrcoding/bmw-headunit-carplay 是一个免费的 Windows 应用程序，用于在 BMW iDrive 车载系统上安装 Apple CarPlay 和 Android Auto：CIC，NBT，NBT EVO（iDrive 5/6），EntryNav2，以及 iDrive 7/8 的 SSH 解锁和额外应用。由 esysmax.com 制作。 |
 
 ## 增长复盘
 
 历史仅取前千条可见记录，以各段标注来源为准，可能缺失或截断。帖子与增长时间相邻不等于归因。HN 为检索到的直接链接，身份和全网首发均未经确认。
 
+### PycKamil/skyfall
+
+口径：ClickHouse 公开获星事件
+
+样本中未检出单日显著突增，暂不能判断传播原因。 根据仓库简介推测：本地使用或自托管可能吸引重视数据控制的用户。 模型推测：可能开发者在使用 macOS 时，可以省去数据上传到云端的步骤，直接在本地处理屏幕信息和操作。
+
+暂无历史记录。
+
+> 历史覆盖不足，仅查到 0 条。
+
+来源请求失败：stargazers
+
+GitHub 完成 · Bluesky 请求失败 · Reddit 公开引用 · X 公开引用
+
+- 2026-12-21 21:49:44 · Release · PycKamil · [Skyfall 0.1.0 (alpha)](https://github.com/PycKamil/skyfall/releases/tag/v0.1.0)
+- 2026-12-21 22:28:15 · Release · PycKamil · [Skyfall 0.1.1 (alpha)](https://github.com/PycKamil/skyfall/releases/tag/v0.1.1)
+- 2026-12-22 07:48:42 · Release · PycKamil · [Skyfall 0.2.0 (alpha)](https://github.com/PycKamil/skyfall/releases/tag/v0.2.0)
+- 2026-12-23 19:11:38 · HN · malshe · [Skyfall: A local-first macOS computer-use agent powered by Gemma](https://news.ycombinator.com/item?id=51027509)
+
 ### 21ar/open-ui
 
 口径：ClickHouse 公开获星事件
 
-样本中未检出单日显著突增，暂不能判断传播原因。 根据仓库简介推测：合集便于收藏，可能带来资源型传播。 模型推测：可能关注设计师和开发者如何参考真实UI交互和设计指南。
+样本中未检出单日显著突增，暂不能判断传播原因。 根据仓库简介推测：合集便于收藏，可能带来资源型传播。 模型推测：可能设计师在寻找真实世界交互案例时，能省去自行收集和整理资料的步骤。
 
 暂无历史记录。
 
@@ -33,15 +52,15 @@ UTC · GH Archive 24/24 小时 · 10 个项目 · [使用与口径](GUIDE.md)
 
 来源请求失败：stargazers
 
-Bluesky 请求失败 · GitHub 完成 · Reddit 公开引用 · X 公开引用
+GitHub 完成 · Bluesky 请求失败 · Reddit 公开引用 · X 公开引用
 
 - 2026-12-22 14:30:25 · HN · luispa · [Open UI: library of 2,500 UI interactions from 500 apps for designers and agents](https://news.ycombinator.com/item?id=51007226)
 
-### the-shop/mitnc
+### anthropics/rattle
 
 口径：ClickHouse 公开获星事件
 
-样本中未检出单日显著突增，暂不能判断传播原因。
+样本中未检出单日显著突增，暂不能判断传播原因。 模型推测：可能开发者在使用 Rattle 时，可以省去手动进行内存安全检查的步骤，从而更专注于逻辑正确性的证明。
 
 暂无历史记录。
 
@@ -49,26 +68,10 @@ Bluesky 请求失败 · GitHub 完成 · Reddit 公开引用 · X 公开引用
 
 来源请求失败：stargazers
 
-Bluesky 请求失败 · GitHub 完成 · Reddit 公开引用 · X 公开引用
+GitHub 完成 · Bluesky 请求失败 · Reddit 公开引用 · X 公开引用
 
-- [X 引用待核实](https://x.com/esrtweet/status/2134489682612269371)
-- [X 引用待核实](https://x.com/Super_Nius/status/2134537269986095315)
-- 2026-12-19 16:14:51 · HN · grej · [MIT + NO CLAUDE License (MITNC-1.0)](https://news.ycombinator.com/item?id=50966598)
-
-### walidboulanouar/freefall
-
-口径：ClickHouse 公开获星事件
-
-2026-12-15 记录到 48 次获星，达到异常阈值。 此前 72 小时至当日结束有相关记录，可能促成曝光：[HN](https://news.ycombinator.com/item?id=50901733)、[Release](https://github.com/walidboulanouar/freefall/releases/tag/v0.2.0) 根据仓库简介推测：与已有产品直接对比，用户容易理解迁移价值。 模型推测：该项目可能吸引关注开源替代方案的用户，尤其是那些需要在 macOS 上使用语音和屏幕代理功能的开发者。
-
-**1★** 2026-12-15 06:13:11 · **10★** 2026-12-15 11:28:54 · **100★** 2026-12-16 07:11:40 · **50★** 2026-12-16 00:19:31
-
-> 历史覆盖不足，仅查到 137 条。
-
-来源请求失败：stargazers
-
-Bluesky 请求失败 · GitHub 完成 · Reddit 公开引用 · X 公开引用
-
-- 2026-12-15 06:51:22 · HN · punnerud · [Freefall – Open-source alternative to OpenAI Skydive](https://news.ycombinator.com/item?id=50901733)，帖前 1 次，6h 内 +15，24h 内 +94
-- 2026-12-15 22:21:41 · Release · github-actions\[bot\] · [Freefall v0.2.0](https://github.com/walidboulanouar/freefall/releases/tag/v0.2.0)，帖前 44 次，6h 内 +33
-- 2026-12-17 06:43:31 · Release · github-actions\[bot\] · [Freefall v0.3.0](https://github.com/walidboulanouar/freefall/releases/tag/v0.3.0)
+- 2026-12-18 15:06:56 · HN · linguisticsjunk · [Rattle: Anthropic&#x27;s Formally Verified Rust](https://news.ycombinator.com/item?id=50952448)
+- 2026-12-18 16:15:01 · HN · guybedo · [Anthropic&#x27;s Rattle Language](https://news.ycombinator.com/item?id=50953345)
+- 2026-12-19 19:12:00 · HN · ent101 · [No Thanks](https://news.ycombinator.com/item?id=50968830)
+- 2026-12-20 10:06:38 · HN · giis · [No Thanks](https://news.ycombinator.com/item?id=50975211)
+- 2026-12-20 17:55:52 · HN · ajbt200128 · [Please consider making Rattle private](https://news.ycombinator.com/item?id=50979555)
