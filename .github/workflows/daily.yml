@@ -54,6 +54,13 @@ jobs:
           if [[ -n "$DAY" ]]; then args+=(--date "$DAY"); fi
           if [[ "$AI" != "false" && "${LOCAL_AI:-}" == 1 ]]; then args+=(--ai); fi
           python howtheystar.py "${args[@]}"
+      - name: Expand historical cohort
+        if: github.event_name != 'push'
+        continue-on-error: true
+        timeout-minutes: 8
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python insights.py
       - name: Publish on default branch
         if: github.event_name != 'push'
         run: |

@@ -436,5 +436,1065 @@
         "2024-08-18"
       ]
     }
+  },
+  {
+    "aliases": [
+      "openai/whisper"
+    ],
+    "analysis": "当前路径下从首条到千次获星用时 119.7 小时。样本内 2022-09-21 的记录最多，共 980 次。千星前检索到 0 条 HN 帖。首尾两日可能不完整。",
+    "basis": "ClickHouse · openai/whisper",
+    "created": "2022-09-16T20:02:54Z",
+    "id": "537603333",
+    "name": "openai/whisper",
+    "posts": [
+      {
+        "author": "fudged71",
+        "metrics": {},
+        "source": "HN",
+        "time": 1670351074,
+        "title": "OpenAI quietly launched Whisper V2 in a GitHub commit",
+        "url": "https://news.ycombinator.com/item?id=33884716"
+      },
+      {
+        "author": "tosh",
+        "metrics": {},
+        "source": "HN",
+        "time": 1670360127,
+        "title": "OpenAI Whisper",
+        "url": "https://news.ycombinator.com/item?id=33886903"
+      },
+      {
+        "author": "github-actions[bot]",
+        "metrics": {},
+        "source": "Release",
+        "time": 1674000787,
+        "title": "v20230117",
+        "url": "https://github.com/openai/whisper/releases/tag/v20230117"
+      },
+      {
+        "author": "modinfo",
+        "metrics": {},
+        "source": "HN",
+        "time": 1674070319,
+        "title": "Robust Speech Recognition via Large-Scale Weak Supervision – OpenAI",
+        "url": "https://news.ycombinator.com/item?id=34431759"
+      },
+      {
+        "author": "github-actions[bot]",
+        "metrics": {},
+        "source": "Release",
+        "time": 1674587520,
+        "title": "v20230124",
+        "url": "https://github.com/openai/whisper/releases/tag/v20230124"
+      },
+      {
+        "author": "github-actions[bot]",
+        "metrics": {},
+        "source": "Release",
+        "time": 1678157626,
+        "title": "v20230306",
+        "url": "https://github.com/openai/whisper/releases/tag/v20230306"
+      },
+      {
+        "author": "crakenzak",
+        "metrics": {},
+        "source": "HN",
+        "time": 1699296646,
+        "title": "OpenAI releases Whisper v3, new generation open source ASR model",
+        "url": "https://news.ycombinator.com/item?id=38166965"
+      },
+      {
+        "author": "samber",
+        "metrics": {},
+        "source": "HN",
+        "time": 1699396219,
+        "title": "Whisper v3",
+        "url": "https://news.ycombinator.com/item?id=38183942"
+      }
+    ],
+    "summary": "Robust Speech Recognition via Large-Scale Weak Supervision",
+    "timeline": {
+      "daily": {
+        "2022-09-16": 1,
+        "2022-09-17": 2,
+        "2022-09-18": 2,
+        "2022-09-19": 10,
+        "2022-09-20": 5,
+        "2022-09-21": 980
+      },
+      "milestones": {
+        "1": "2022-09-16 20:24:24",
+        "10": "2022-09-19 20:49:47",
+        "100": "2022-09-21 17:00:13",
+        "1000": "2022-09-21 20:04:53",
+        "50": "2022-09-21 16:41:43",
+        "500": "2022-09-21 18:24:14"
+      },
+      "records": 1000,
+      "spikes": [
+        "2022-09-21"
+      ]
+    }
+  },
+  {
+    "aliases": [
+      "openai/CLIP"
+    ],
+    "analysis": "当前路径下从首条到千次获星用时 111.1 小时。样本内 2021-01-06 的记录最多，共 334 次。千星前检索到 0 条 HN 帖。首尾两日可能不完整。",
+    "basis": "ClickHouse · openai/CLIP",
+    "created": "2020-12-16T11:24:42Z",
+    "id": "321960447",
+    "name": "openai/CLIP",
+    "posts": [
+      {
+        "author": "prakhargurunani",
+        "metrics": {},
+        "source": "HN",
+        "time": 1615093735,
+        "title": "Clip – a neural network trained on a variety of (image, text) pairs",
+        "url": "https://news.ycombinator.com/item?id=26373326"
+      }
+    ],
+    "summary": "CLIP (Contrastive Language-Image Pretraining),  Predict the most relevant text snippet given an image",
+    "timeline": {
+      "daily": {
+        "2021-01-05": 64,
+        "2021-01-06": 334,
+        "2021-01-07": 251,
+        "2021-01-08": 210,
+        "2021-01-09": 100,
+        "2021-01-10": 41
+      },
+      "milestones": {
+        "1": "2021-01-05 19:05:15",
+        "10": "2021-01-05 20:34:21",
+        "100": "2021-01-06 02:21:09",
+        "1000": "2021-01-10 10:11:00",
+        "50": "2021-01-05 22:50:37",
+        "500": "2021-01-07 09:03:55"
+      },
+      "records": 1000,
+      "spikes": [
+        "2021-01-05",
+        "2021-01-06",
+        "2021-01-07",
+        "2021-01-08"
+      ]
+    }
+  },
+  {
+    "aliases": [
+      "openai/codex"
+    ],
+    "analysis": "当前路径下从首条到千次获星用时 0.9 小时。样本内 2025-04-16 的记录最多，共 1000 次。千星前检索到 1 条 HN 帖。首尾两日可能不完整。",
+    "basis": "ClickHouse · openai/codex",
+    "created": "2025-04-13T05:37:54Z",
+    "id": "965415649",
+    "name": "openai/codex",
+    "posts": [
+      {
+        "author": "mfiguiere",
+        "metrics": {
+          "before": 126
+        },
+        "source": "HN",
+        "time": 1744824290,
+        "title": "OpenAI Codex CLI: Lightweight coding agent that runs in your terminal",
+        "url": "https://news.ycombinator.com/item?id=43708025"
+      },
+      {
+        "author": "tosh",
+        "metrics": {},
+        "source": "HN",
+        "time": 1745306214,
+        "title": "Codex: Support multiple providers via Responses-Completion transformation",
+        "url": "https://news.ycombinator.com/item?id=43759792"
+      },
+      {
+        "author": "sschmitt",
+        "metrics": {},
+        "source": "HN",
+        "time": 1747636323,
+        "title": "Any good, apply-patch implementation by Open AI?",
+        "url": "https://news.ycombinator.com/item?id=44026999"
+      },
+      {
+        "author": "bundie",
+        "metrics": {},
+        "source": "HN",
+        "time": 1748776975,
+        "title": "Codex CLI is going native",
+        "url": "https://news.ycombinator.com/item?id=44150093"
+      },
+      {
+        "author": "GustavSHartz",
+        "metrics": {},
+        "source": "HN",
+        "time": 1750163598,
+        "title": "Will OpenAI Train on You Data with Codex CLI and Custom Provider?",
+        "url": "https://news.ycombinator.com/item?id=44298357"
+      },
+      {
+        "author": "github-actions[bot]",
+        "metrics": {},
+        "source": "Release",
+        "time": 1796472891,
+        "title": "0.176.0-alpha.17",
+        "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.17"
+      },
+      {
+        "author": "github-actions[bot]",
+        "metrics": {},
+        "source": "Release",
+        "time": 1796480984,
+        "title": "0.176.0-alpha.18",
+        "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.18"
+      },
+      {
+        "author": "github-actions[bot]",
+        "metrics": {},
+        "source": "Release",
+        "time": 1796490465,
+        "title": "0.176.0-alpha.19",
+        "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.19"
+      }
+    ],
+    "summary": "Coding agent that runs in your terminal",
+    "timeline": {
+      "daily": {
+        "2025-04-16": 1000
+      },
+      "milestones": {
+        "1": "2025-04-16 17:05:54",
+        "10": "2025-04-16 17:08:08",
+        "100": "2025-04-16 17:24:37",
+        "1000": "2025-04-16 17:57:37",
+        "50": "2025-04-16 17:19:16",
+        "500": "2025-04-16 17:34:53"
+      },
+      "records": 1000,
+      "spikes": [
+        "2025-04-16"
+      ]
+    }
+  },
+  {
+    "aliases": [
+      "google/gemma.cpp"
+    ],
+    "analysis": "当前路径下从首条到千次获星用时 54.7 小时。样本内 2024-02-22 的记录最多，共 594 次。千星前检索到 2 条 HN 帖。首尾两日可能不完整。",
+    "basis": "ClickHouse · google/gemma.cpp",
+    "created": "2024-02-13T04:36:03Z",
+    "id": "756673810",
+    "name": "google/gemma.cpp",
+    "posts": [
+      {
+        "author": "yu3zhou4",
+        "metrics": {
+          "24": 740,
+          "6": 120,
+          "before": 19
+        },
+        "source": "HN",
+        "time": 1708522988,
+        "title": "Source code of Google Gemma model in C++",
+        "url": "https://news.ycombinator.com/item?id=39453652"
+      },
+      {
+        "author": "ot",
+        "metrics": {
+          "24": 635,
+          "6": 276,
+          "before": 215
+        },
+        "source": "HN",
+        "time": 1708552122,
+        "title": "Gemma.cpp: lightweight, standalone C++ inference engine for Gemma models",
+        "url": "https://news.ycombinator.com/item?id=39460055"
+      },
+      {
+        "author": "dan-zheng",
+        "metrics": {
+          "6": 38,
+          "before": 837
+        },
+        "source": "Release",
+        "time": 1708629081,
+        "title": "v0.1.0",
+        "url": "https://github.com/google/gemma.cpp/releases/tag/v0.1.0"
+      },
+      {
+        "author": "mfiguiere",
+        "metrics": {},
+        "source": "HN",
+        "time": 1708701323,
+        "title": "Gemma.cpp: lightweight, standalone C++ inference engine for Gemma models",
+        "url": "https://news.ycombinator.com/item?id=39481554"
+      },
+      {
+        "author": "austinvhuang",
+        "metrics": {},
+        "source": "Release",
+        "time": 1710526707,
+        "title": "v0.1.1",
+        "url": "https://github.com/google/gemma.cpp/releases/tag/v0.1.1"
+      },
+      {
+        "author": "austinvhuang",
+        "metrics": {},
+        "source": "Release",
+        "time": 1712285530,
+        "title": "v0.1.2",
+        "url": "https://github.com/google/gemma.cpp/releases/tag/v0.1.2"
+      }
+    ],
+    "summary": "lightweight, standalone C++ inference engine for Google's Gemma models.",
+    "timeline": {
+      "daily": {
+        "2024-02-21": 272,
+        "2024-02-22": 594,
+        "2024-02-23": 134
+      },
+      "milestones": {
+        "1": "2024-02-21 05:47:48",
+        "10": "2024-02-21 13:33:18",
+        "100": "2024-02-21 17:59:14",
+        "1000": "2024-02-23 12:27:29",
+        "50": "2024-02-21 15:04:45",
+        "500": "2024-02-22 04:03:44"
+      },
+      "records": 1000,
+      "spikes": [
+        "2024-02-21",
+        "2024-02-22",
+        "2024-02-23"
+      ]
+    }
+  },
+  {
+    "aliases": [
+      "facebookresearch/segment-anything"
+    ],
+    "analysis": "当前路径下从首条到千次获星用时 7.2 小时。样本内 2023-04-05 的记录最多，共 1000 次。千星前检索到 1 条 HN 帖。首尾两日可能不完整。",
+    "basis": "ClickHouse · facebookresearch/segment-anything",
+    "created": "2023-03-23T17:03:03Z",
+    "id": "618058471",
+    "name": "facebookresearch/segment-anything",
+    "posts": [
+      {
+        "author": "zerojames",
+        "metrics": {
+          "before": 83
+        },
+        "source": "HN",
+        "time": 1680705455,
+        "title": "Segment Anything by Meta Research",
+        "url": "https://news.ycombinator.com/item?id=35455011"
+      },
+      {
+        "author": "pvsukale3",
+        "metrics": {},
+        "source": "HN",
+        "time": 1680765447,
+        "title": "Segment Anything: Model released by Meta for image segmentation",
+        "url": "https://news.ycombinator.com/item?id=35465287"
+      }
+    ],
+    "summary": "The repository provides code for running inference with the SegmentAnything Model (SAM), links for downloading the trained model checkpoints, and example notebooks that show how to use the model.",
+    "timeline": {
+      "daily": {
+        "2023-04-05": 1000
+      },
+      "milestones": {
+        "1": "2023-04-05 12:49:58",
+        "10": "2023-04-05 13:20:25",
+        "100": "2023-04-05 14:50:00",
+        "1000": "2023-04-05 20:03:03",
+        "50": "2023-04-05 14:05:43",
+        "500": "2023-04-05 17:40:06"
+      },
+      "records": 1000,
+      "spikes": [
+        "2023-04-05"
+      ]
+    }
+  },
+  {
+    "aliases": [
+      "facebookresearch/dinov2"
+    ],
+    "analysis": "当前路径下从首条到千次获星用时 13.9 小时。样本内 2023-04-18 的记录最多，共 722 次。千星前检索到 1 条 HN 帖。首尾两日可能不完整。",
+    "basis": "ClickHouse · facebookresearch/dinov2",
+    "created": "2023-03-29T16:00:37Z",
+    "id": "620911108",
+    "name": "facebookresearch/dinov2",
+    "posts": [
+      {
+        "author": "guluarte",
+        "metrics": {
+          "6": 397,
+          "before": 126
+        },
+        "source": "HN",
+        "time": 1681765150,
+        "title": "DINOv2: Learning Robust Visual Features Without Supervision",
+        "url": "https://news.ycombinator.com/item?id=35606537"
+      },
+      {
+        "author": "ftxbro",
+        "metrics": {},
+        "source": "HN",
+        "time": 1684900259,
+        "title": "DINOv2: Computer Vision Foundation Model by Meta AI Is on GitHub as CC-by-NC 4.0",
+        "url": "https://news.ycombinator.com/item?id=36053858"
+      }
+    ],
+    "summary": "PyTorch code and models for the DINOv2 self-supervised learning method.",
+    "timeline": {
+      "daily": {
+        "2023-04-17": 278,
+        "2023-04-18": 722
+      },
+      "milestones": {
+        "1": "2023-04-17 17:44:59",
+        "10": "2023-04-17 18:46:45",
+        "100": "2023-04-17 20:34:28",
+        "1000": "2023-04-18 07:39:37",
+        "50": "2023-04-17 19:57:03",
+        "500": "2023-04-18 02:44:17"
+      },
+      "records": 1000,
+      "spikes": [
+        "2023-04-17",
+        "2023-04-18"
+      ]
+    }
+  },
+  {
+    "aliases": [
+      "microsoft/PowerToys"
+    ],
+    "analysis": "当前路径下从首条到千次获星用时 47.2 小时。样本内 2019-05-08 的记录最多，共 568 次。千星前检索到 3 条 HN 帖。首尾两日可能不完整。",
+    "basis": "ClickHouse · microsoft/PowerToys",
+    "created": "2019-05-01T17:44:02Z",
+    "id": "184456251",
+    "name": "microsoft/PowerToys",
+    "posts": [
+      {
+        "author": "TiredOfLife",
+        "metrics": {
+          "24": 400,
+          "6": 123,
+          "before": 36
+        },
+        "source": "HN",
+        "time": 1557188709,
+        "title": "PowerToys – Windows system utilities to maximize productivity",
+        "url": "https://news.ycombinator.com/item?id=19845287"
+      },
+      {
+        "author": "MagicPropmaker",
+        "metrics": {
+          "before": 889
+        },
+        "source": "HN",
+        "time": 1557343696,
+        "title": "Microsoft PowerToys for Windows 10",
+        "url": "https://news.ycombinator.com/item?id=19862053"
+      },
+      {
+        "author": "ingve",
+        "metrics": {
+          "before": 997
+        },
+        "source": "HN",
+        "time": 1557352288,
+        "title": "Microsoft Reboots PowerToys for Windows 10",
+        "url": "https://news.ycombinator.com/item?id=19863335"
+      },
+      {
+        "author": "dgellow",
+        "metrics": {},
+        "source": "HN",
+        "time": 1567719223,
+        "title": "PowerToys: Windows system utilities to maximize productivity",
+        "url": "https://news.ycombinator.com/item?id=20890828"
+      },
+      {
+        "author": "nailer",
+        "metrics": {},
+        "source": "HN",
+        "time": 1567773086,
+        "title": "Fancy Zones, a tiling window manager",
+        "url": "https://news.ycombinator.com/item?id=20895031"
+      },
+      {
+        "author": "dedavis6797",
+        "metrics": {},
+        "source": "Release",
+        "time": 1635544780,
+        "title": "Release v0.49.1",
+        "url": "https://github.com/microsoft/PowerToys/releases/tag/v0.49.1"
+      },
+      {
+        "author": "dedavis6797",
+        "metrics": {},
+        "source": "Release",
+        "time": 1638297315,
+        "title": "Release v0.51.0",
+        "url": "https://github.com/microsoft/PowerToys/releases/tag/v0.51.0"
+      },
+      {
+        "author": "crutkas",
+        "metrics": {},
+        "source": "Release",
+        "time": 1638553553,
+        "title": "Release v0.51.1",
+        "url": "https://github.com/microsoft/PowerToys/releases/tag/v0.51.1"
+      }
+    ],
+    "summary": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
+    "timeline": {
+      "daily": {
+        "2019-05-06": 31,
+        "2019-05-07": 401,
+        "2019-05-08": 568
+      },
+      "milestones": {
+        "1": "2019-05-06 22:50:10",
+        "10": "2019-05-06 23:17:30",
+        "100": "2019-05-07 03:43:22",
+        "1000": "2019-05-08 21:59:22",
+        "50": "2019-05-07 01:14:26",
+        "500": "2019-05-08 06:48:47"
+      },
+      "records": 1000,
+      "spikes": [
+        "2019-05-06",
+        "2019-05-07",
+        "2019-05-08"
+      ]
+    }
+  },
+  {
+    "aliases": [
+      "astral-sh/ty"
+    ],
+    "analysis": "当前路径下从首条到千次获星用时 7.0 小时。样本内 2025-05-07 的记录最多，共 1000 次。千星前检索到 1 条 HN 帖。首尾两日可能不完整。",
+    "basis": "ClickHouse · astral-sh/ty",
+    "created": "2025-05-02T16:37:51Z",
+    "id": "976731654",
+    "name": "astral-sh/ty",
+    "posts": [
+      {
+        "author": "arathore",
+        "metrics": {
+          "before": 195
+        },
+        "source": "HN",
+        "time": 1746639146,
+        "title": "Ty: A fast Python type checker and language server",
+        "url": "https://news.ycombinator.com/item?id=43918484"
+      },
+      {
+        "author": "github-actions[bot]",
+        "metrics": {},
+        "source": "Release",
+        "time": 1773337307,
+        "title": "0.0.22",
+        "url": "https://github.com/astral-sh/ty/releases/tag/0.0.22"
+      },
+      {
+        "author": "github-actions[bot]",
+        "metrics": {},
+        "source": "Release",
+        "time": 1773405343,
+        "title": "0.0.23",
+        "url": "https://github.com/astral-sh/ty/releases/tag/0.0.23"
+      },
+      {
+        "author": "github-actions[bot]",
+        "metrics": {},
+        "source": "Release",
+        "time": 1773939422,
+        "title": "0.0.24",
+        "url": "https://github.com/astral-sh/ty/releases/tag/0.0.24"
+      },
+      {
+        "author": "HiPHInch",
+        "metrics": {},
+        "source": "HN",
+        "time": 1776336053,
+        "title": "Ty Type system feature overview",
+        "url": "https://news.ycombinator.com/item?id=47791179"
+      }
+    ],
+    "summary": "An extremely fast Python type checker and language server, written in Rust.",
+    "timeline": {
+      "daily": {
+        "2025-05-07": 1000
+      },
+      "milestones": {
+        "1": "2025-05-07 14:58:23",
+        "10": "2025-05-07 15:18:01",
+        "100": "2025-05-07 16:16:32",
+        "1000": "2025-05-07 21:56:47",
+        "50": "2025-05-07 15:45:22",
+        "500": "2025-05-07 19:21:32"
+      },
+      "records": 1000,
+      "spikes": [
+        "2025-05-07"
+      ]
+    }
+  },
+  {
+    "aliases": [
+      "marimo-team/marimo"
+    ],
+    "analysis": "当前路径下从首条到千次获星用时 3623.8 小时。样本内 2024-01-12 的记录最多，共 199 次。千星前检索到 2 条 HN 帖。首尾两日可能不完整。",
+    "basis": "ClickHouse · marimo-team/marimo",
+    "created": "2023-08-14T18:56:20Z",
+    "id": "678526156",
+    "name": "marimo-team/marimo",
+    "posts": [
+      {
+        "author": "alsodumb",
+        "metrics": {
+          "24": 120,
+          "6": 38,
+          "72": 155,
+          "before": 649
+        },
+        "source": "HN",
+        "time": 1704765594,
+        "title": "Marimo – a fresh take at reactive Python notebooks",
+        "url": "https://news.ycombinator.com/item?id=38921267"
+      },
+      {
+        "author": "akshayka",
+        "metrics": {
+          "before": 812
+        },
+        "source": "HN",
+        "time": 1705084397,
+        "title": "Show HN: Marimo – an open-source reactive notebook for Python",
+        "url": "https://news.ycombinator.com/item?id=38971966"
+      },
+      {
+        "author": "Terretta",
+        "metrics": {},
+        "source": "HN",
+        "time": 1723814174,
+        "title": "Marimo 0.7.x reactive notebook for Python adds reactive SQL cells",
+        "url": "https://news.ycombinator.com/item?id=41266152"
+      },
+      {
+        "author": "mscolnick",
+        "metrics": {},
+        "source": "HN",
+        "time": 1725053442,
+        "title": "Sandbox Python notebooks with uv and marimo",
+        "url": "https://news.ycombinator.com/item?id=41404681"
+      },
+      {
+        "author": "akshayka",
+        "metrics": {},
+        "source": "Release",
+        "time": 1743709977,
+        "title": "0.12.3",
+        "url": "https://github.com/marimo-team/marimo/releases/tag/0.12.3"
+      },
+      {
+        "author": "mscolnick",
+        "metrics": {},
+        "source": "Release",
+        "time": 1744062765,
+        "title": "0.12.5",
+        "url": "https://github.com/marimo-team/marimo/releases/tag/0.12.5"
+      },
+      {
+        "author": "akshayka",
+        "metrics": {},
+        "source": "Release",
+        "time": 1744142835,
+        "title": "0.12.6",
+        "url": "https://github.com/marimo-team/marimo/releases/tag/0.12.6"
+      },
+      {
+        "author": "subset",
+        "metrics": {},
+        "source": "HN",
+        "time": 1750854066,
+        "title": "Marimo: Reactive and Reproducible Python Notebooks",
+        "url": "https://news.ycombinator.com/item?id=44376445"
+      }
+    ],
+    "summary": "The reactive Python notebook: pair program with agents, execute as a script, share as an app, and version with Git. ",
+    "timeline": {
+      "daily": {
+        "2023-08-14": 2,
+        "2023-08-15": 3,
+        "2023-08-16": 3,
+        "2023-08-17": 1,
+        "2023-08-18": 1,
+        "2023-08-21": 1,
+        "2023-08-22": 4,
+        "2023-08-23": 18,
+        "2023-08-24": 7,
+        "2023-08-25": 4,
+        "2023-08-26": 2,
+        "2023-08-28": 1,
+        "2023-08-29": 1,
+        "2023-08-30": 1,
+        "2023-08-31": 1,
+        "2023-09-01": 2,
+        "2023-09-05": 2,
+        "2023-09-06": 1,
+        "2023-09-07": 2,
+        "2023-09-08": 1,
+        "2023-09-09": 2,
+        "2023-09-12": 4,
+        "2023-09-13": 2,
+        "2023-09-14": 1,
+        "2023-09-16": 1,
+        "2023-09-19": 2,
+        "2023-09-20": 1,
+        "2023-09-22": 1,
+        "2023-09-23": 2,
+        "2023-09-24": 2,
+        "2023-09-25": 1,
+        "2023-09-28": 4,
+        "2023-09-29": 2,
+        "2023-09-30": 6,
+        "2023-10-01": 1,
+        "2023-10-02": 3,
+        "2023-10-04": 1,
+        "2023-10-05": 2,
+        "2023-10-06": 2,
+        "2023-10-07": 1,
+        "2023-10-09": 1,
+        "2023-10-12": 2,
+        "2023-10-17": 1,
+        "2023-10-18": 2,
+        "2023-10-19": 21,
+        "2023-10-20": 6,
+        "2023-10-21": 6,
+        "2023-10-22": 10,
+        "2023-10-23": 6,
+        "2023-10-24": 4,
+        "2023-10-25": 1,
+        "2023-10-26": 7,
+        "2023-10-27": 68,
+        "2023-10-28": 16,
+        "2023-10-29": 5,
+        "2023-10-31": 15,
+        "2023-11-01": 20,
+        "2023-11-02": 26,
+        "2023-11-03": 15,
+        "2023-11-04": 7,
+        "2023-11-05": 9,
+        "2023-11-06": 6,
+        "2023-11-07": 5,
+        "2023-11-08": 3,
+        "2023-11-09": 4,
+        "2023-11-10": 18,
+        "2023-11-11": 14,
+        "2023-11-12": 28,
+        "2023-11-13": 12,
+        "2023-11-14": 3,
+        "2023-11-15": 4,
+        "2023-11-16": 5,
+        "2023-11-17": 6,
+        "2023-11-18": 9,
+        "2023-11-19": 6,
+        "2023-11-20": 8,
+        "2023-11-21": 5,
+        "2023-11-22": 2,
+        "2023-11-23": 1,
+        "2023-11-24": 2,
+        "2023-11-26": 3,
+        "2023-11-27": 3,
+        "2023-11-29": 1,
+        "2023-11-30": 11,
+        "2023-12-01": 17,
+        "2023-12-02": 5,
+        "2023-12-03": 3,
+        "2023-12-05": 2,
+        "2023-12-06": 3,
+        "2023-12-07": 1,
+        "2023-12-08": 3,
+        "2023-12-09": 1,
+        "2023-12-10": 1,
+        "2023-12-11": 10,
+        "2023-12-13": 3,
+        "2023-12-15": 1,
+        "2023-12-16": 5,
+        "2023-12-17": 2,
+        "2023-12-18": 13,
+        "2023-12-19": 12,
+        "2023-12-20": 2,
+        "2023-12-21": 2,
+        "2023-12-22": 3,
+        "2023-12-23": 10,
+        "2023-12-26": 2,
+        "2023-12-27": 1,
+        "2023-12-28": 3,
+        "2023-12-29": 1,
+        "2023-12-30": 2,
+        "2023-12-31": 1,
+        "2024-01-01": 1,
+        "2024-01-02": 2,
+        "2024-01-04": 2,
+        "2024-01-05": 2,
+        "2024-01-06": 1,
+        "2024-01-07": 1,
+        "2024-01-08": 17,
+        "2024-01-09": 125,
+        "2024-01-10": 17,
+        "2024-01-11": 18,
+        "2024-01-12": 199
+      },
+      "milestones": {
+        "1": "2023-08-14 22:29:54",
+        "10": "2023-08-18 22:14:32",
+        "100": "2023-10-09 08:34:10",
+        "1000": "2024-01-12 22:20:14",
+        "50": "2023-08-31 18:57:53",
+        "500": "2023-11-30 15:00:02"
+      },
+      "records": 1000,
+      "spikes": [
+        "2023-10-27",
+        "2024-01-09",
+        "2024-01-12"
+      ]
+    }
+  },
+  {
+    "aliases": [
+      "anthropics/claude-code"
+    ],
+    "analysis": "当前路径下从首条到千次获星用时 13.6 小时。样本内 2025-02-25 的记录最多，共 603 次。千星前检索到 0 条 HN 帖。首尾两日可能不完整。",
+    "basis": "ClickHouse · anthropics/claude-code",
+    "created": "2025-02-22T17:41:21Z",
+    "id": "937253475",
+    "name": "anthropics/claude-code",
+    "posts": [
+      {
+        "author": "kerim-ca",
+        "metrics": {},
+        "source": "HN",
+        "time": 1767842116,
+        "title": "Claude Code 2.1.0 Released",
+        "url": "https://news.ycombinator.com/item?id=46536751"
+      },
+      {
+        "author": "AntiDyatlov",
+        "metrics": {},
+        "source": "HN",
+        "time": 1767894719,
+        "title": "Claude Code Crashes on Startup",
+        "url": "https://news.ycombinator.com/item?id=46544093"
+      },
+      {
+        "author": "mooreds",
+        "metrics": {},
+        "source": "HN",
+        "time": 1767974612,
+        "title": "Anthropic Blocked Opencode",
+        "url": "https://news.ycombinator.com/item?id=46555271"
+      },
+      {
+        "author": "mickdarling",
+        "metrics": {},
+        "source": "HN",
+        "time": 1768077226,
+        "title": "Claude Code Unable to generate a AGPLv3 license due to content filtering policy",
+        "url": "https://news.ycombinator.com/item?id=46569652"
+      },
+      {
+        "author": "Olshansky",
+        "metrics": {},
+        "source": "HN",
+        "time": 1768087219,
+        "title": "[Claude Code Plugin Proposal] Add agent-session-commit to iterate on AGENTS.md",
+        "url": "https://news.ycombinator.com/item?id=46570980"
+      },
+      {
+        "author": "ashwin-ant",
+        "metrics": {},
+        "source": "Release",
+        "time": 1787187281,
+        "title": "v2.1.237",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.237"
+      },
+      {
+        "author": "ashwin-ant",
+        "metrics": {},
+        "source": "Release",
+        "time": 1787258031,
+        "title": "v2.1.238",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.238"
+      },
+      {
+        "author": "ashwin-ant",
+        "metrics": {},
+        "source": "Release",
+        "time": 1787342063,
+        "title": "v2.1.239",
+        "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.239"
+      }
+    ],
+    "summary": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language",
+    "timeline": {
+      "daily": {
+        "2025-02-24": 397,
+        "2025-02-25": 603
+      },
+      "milestones": {
+        "1": "2025-02-24 18:26:16",
+        "10": "2025-02-24 18:46:51",
+        "100": "2025-02-24 19:46:28",
+        "1000": "2025-02-25 08:01:05",
+        "50": "2025-02-24 19:08:55",
+        "500": "2025-02-25 01:18:37"
+      },
+      "records": 1000,
+      "spikes": [
+        "2025-02-24",
+        "2025-02-25"
+      ]
+    }
+  },
+  {
+    "aliases": [
+      "anthropics/skills"
+    ],
+    "analysis": "当前路径下从首条到千次获星用时 33.5 小时。样本内 2025-10-17 的记录最多，共 819 次。千星前检索到 1 条 HN 帖。首尾两日可能不完整。",
+    "basis": "ClickHouse · anthropics/skills",
+    "created": "2025-09-22T15:53:31Z",
+    "id": "1061953414",
+    "name": "anthropics/skills",
+    "posts": [
+      {
+        "author": "michaelmior",
+        "metrics": {
+          "before": 877
+        },
+        "source": "HN",
+        "time": 1760739101,
+        "title": "Skills",
+        "url": "https://news.ycombinator.com/item?id=45622743"
+      },
+      {
+        "author": "jinqueeny",
+        "metrics": {},
+        "source": "HN",
+        "time": 1760931635,
+        "title": "Example skills that demonstrate what's possible with Claude's skills system",
+        "url": "https://news.ycombinator.com/item?id=45640018"
+      },
+      {
+        "author": "Anon84",
+        "metrics": {},
+        "source": "HN",
+        "time": 1772136795,
+        "title": "anthropics/skills: Public repository for Agent Skills",
+        "url": "https://news.ycombinator.com/item?id=47171432"
+      },
+      {
+        "author": "prakashqwerty",
+        "metrics": {},
+        "source": "HN",
+        "time": 1796734474,
+        "title": "Anthropic front end design skill rules on colour choices",
+        "url": "https://news.ycombinator.com/item?id=50807566"
+      }
+    ],
+    "summary": "Public repository for Agent Skills",
+    "timeline": {
+      "daily": {
+        "2025-10-16": 106,
+        "2025-10-17": 819,
+        "2025-10-18": 75
+      },
+      "milestones": {
+        "1": "2025-10-16 16:25:51",
+        "10": "2025-10-16 17:32:34",
+        "100": "2025-10-16 23:39:08",
+        "1000": "2025-10-18 01:57:51",
+        "50": "2025-10-16 21:46:55",
+        "500": "2025-10-17 11:41:32"
+      },
+      "records": 1000,
+      "spikes": [
+        "2025-10-16",
+        "2025-10-17",
+        "2025-10-18"
+      ]
+    }
+  },
+  {
+    "aliases": [
+      "deepseek-ai/DeepSeek-V3"
+    ],
+    "analysis": "当前路径下从首条到千次获星用时 14.2 小时。样本内 2024-12-26 的记录最多，共 883 次。千星前检索到 2 条 HN 帖。首尾两日可能不完整。",
+    "basis": "ClickHouse · deepseek-ai/DeepSeek-V3",
+    "created": "2024-12-26T09:52:40Z",
+    "id": "908531752",
+    "name": "deepseek-ai/DeepSeek-V3",
+    "posts": [
+      {
+        "author": "mgt19937",
+        "metrics": {
+          "6": 451,
+          "before": 38
+        },
+        "source": "HN",
+        "time": 1735213068,
+        "title": "DeepSeek-V3",
+        "url": "https://news.ycombinator.com/item?id=42514633"
+      },
+      {
+        "author": "pongogogo",
+        "metrics": {
+          "6": 415,
+          "before": 579
+        },
+        "source": "HN",
+        "time": 1735240831,
+        "title": "DeepSeek-v3 Technical Report [pdf]",
+        "url": "https://news.ycombinator.com/item?id=42517113"
+      },
+      {
+        "author": "tmo9d",
+        "metrics": {},
+        "source": "HN",
+        "time": 1738300740,
+        "title": "Suggestion: Read the DeepSeek model license - note the Governing Jurisdiction",
+        "url": "https://news.ycombinator.com/item?id=42884909"
+      }
+    ],
+    "summary": "deepseek-ai/DeepSeek-V3",
+    "timeline": {
+      "daily": {
+        "2024-12-26": 883,
+        "2024-12-27": 117
+      },
+      "milestones": {
+        "1": "2024-12-26 11:12:02",
+        "10": "2024-12-26 11:21:27",
+        "100": "2024-12-26 12:01:06",
+        "1000": "2024-12-27 01:22:22",
+        "50": "2024-12-26 11:42:23",
+        "500": "2024-12-26 17:55:45"
+      },
+      "records": 1000,
+      "spikes": [
+        "2024-12-26",
+        "2024-12-27"
+      ]
+    }
   }
 ]

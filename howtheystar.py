@@ -426,11 +426,23 @@ def repair():
             if not part:
                 continue
             doc["missing"].remove(hour_id)
+            for c in doc.get("watch",[]):
+                if any(c["id"]==r["id"] for r in doc["projects"]):
+                    continue
+                snap=state.get(c["id"],{}).get("history",{}).get(day)
+                if snap:
+                    snap["events"]+=part.get(c["id"],[None,0])[1]
+                    snap["complete"]=not doc["missing"]
             for r in doc["projects"]:
                 r["events"] += part.get(r["id"],[None,0])[1]
                 snap = state.get(r["id"],{}).get("history",{}).get(day)
                 if snap:
                     snap.update(events=r["events"], complete=not doc["missing"])
+        if "watch" in doc:
+            for c in doc["watch"]:
+                c["events"]=state.get(c["id"],{}).get("history",{}).get(day,{}).get("events",c["events"])
+            from signals import signals
+            doc["alerts"]=signals(doc,state)
         doc["repaired"] = True
         write(target,doc)
         write(DATA/"state.json",state)
@@ -457,6 +469,12 @@ def main():
     if existing and len(existing["missing"]) < len(missing):
         raise SystemExit("refusing to replace a more complete report")
     ranked = candidates(hours, args.date, state)
+    watch = []
+    for c in ranked:
+        repo=c.get("item") or {}
+        if not repo.get("archived"):
+            watch.append(dict(id=c["id"],name=c["name"],events=c["events"],
+                              stars=repo.get("stargazers_count"),new_search=c["new_search"]))
     rows = []
     for item in ranked[:args.limit+10]:
         r = lookup(item)
@@ -486,6 +504,9 @@ def main():
         r.pop("_readme",None)
     print("AI summaries",sum(r["ai"] for r in rows),"AI hypotheses",sum(bool(r.get("ai_reason")) for r in rows))
     doc = dict(date=day,missing=missing,projects=rows)
+    from signals import signals
+    doc["watch"]=watch
+    doc["alerts"]=signals(doc,state)
     report = render(doc)
     for r in ranked:
         entry = state.setdefault(r["id"],dict(history={}))
