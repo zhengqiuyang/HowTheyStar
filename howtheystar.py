@@ -200,7 +200,7 @@ def summary(row, previous, ai):
     except Exception as e:
         warn("README", e)
     row["_readme"] = text
-    digest = hashlib.sha256(("v04.2" + text + row["description"]).encode()).hexdigest()
+    digest = hashlib.sha256(("v05-4b" + text + row["description"]).encode()).hexdigest()
     row["digest"] = digest
     if previous.get("digest") == digest and previous.get("ai"):
         row.update(ai=True, summary=previous["summary"])
@@ -478,10 +478,11 @@ def main():
             research(r)
             r["analysis"] = analysis(r)
             if args.ai and r["ai"]:
-                guess = generate("基于简介明确写出的一个特性，解释哪些用户可能因此关注项目。使用「可能」，禁止补充功能、性能、平台、渠道、数字或因果判断。", [r["summary"],r["description"],r["events"],r["timeline"]["spikes"]])
+                guess = generate("依据原文明确特性，写一条可能吸引用户的具体场景，说明什么人能省去哪一步工作。使用「可能」，不得杜撰特性、数字、渠道、效果或因果关系。", [r["description"],r["summary"]])
                 if guess:
                     r["ai_reason"] = guess
                     r["analysis"] += " 模型推测：" + clean(guess)
+        if r["ai"]: r["model"] = "Qwen3-4B"
         r.pop("_readme",None)
     print("AI summaries",sum(r["ai"] for r in rows),"AI hypotheses",sum(bool(r.get("ai_reason")) for r in rows))
     doc = dict(date=day,missing=missing,projects=rows)

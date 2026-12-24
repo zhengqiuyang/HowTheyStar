@@ -34,7 +34,7 @@ jobs:
         if: github.event_name != 'push' && vars.ENABLE_AI != 'false'
         with:
           path: ${{ runner.temp }}/howtheystar/qwen.gguf
-          key: qwen3-1.7b-q8-061b54da
+          key: qwen3-4b-q4-7485fe6f
       - name: Run local Chinese model
         if: github.event_name != 'push' && vars.ENABLE_AI != 'false'
         continue-on-error: true
