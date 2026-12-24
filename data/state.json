@@ -1853,7 +1853,7 @@
     "aliases": [
       "kdrcoding/bmw-headunit-carplay"
     ],
-    "digest": "53450e74fa5389a74a298e10d8c1f7b3b30997502390ffcc761aa41c5f036ea5",
+    "digest": "c5b3bf7dec07003a4d5238066a256e3337b04ee647f27fa55d24c69ed8089edb",
     "history": {
       "2026-12-20": {
         "complete": true,
@@ -1870,10 +1870,10 @@
       "2026-12-23": {
         "complete": true,
         "events": 2,
-        "stars": 463
+        "stars": 494
       }
     },
-    "summary": "kdrcoding/bmw-headunit-carplay 是一个免费的 Windows 应用程序，用于在 BMW iDrive 车载系统上安装 Apple CarPlay 和 Android Auto：CIC，NBT，NBT EVO（iDrive 5/6），EntryNav2，以及 iDrive 7/8 的 SSH 解锁和额外应用。由 esysmax.com 制作。"
+    "summary": "kdrcoding/bmw-headunit-carplay 是一个免费的 Windows 应用程序，用于在 BMW iDrive 车载系统上安装 Apple CarPlay 和 Android Auto：CIC，NBT，NBT EVO（iDrive 5/6），EntryNav2，以及 iDrive 7/8 的 SSH 解锁和额外应用。该软件由 esysmax.com 制作。"
   },
   "1498756514": {
     "aliases": [
@@ -1918,7 +1918,7 @@
     "aliases": [
       "MiG-NJU/MiniSkydive"
     ],
-    "digest": "77c3df4ca3001e11ce3de4b5e43eea177e01fc88419e02e88b0daa084fba0a18",
+    "digest": "5ac8822862e50295aa890368a8ffe03613c9e5049ee5d4ebf9bb772c62b7a4c5",
     "history": {
       "2026-12-19": {
         "complete": true,
@@ -1939,7 +1939,7 @@
       "2026-12-23": {
         "complete": true,
         "events": 3,
-        "stars": 893
+        "stars": 1073
       }
     },
     "summary": "MiG-NJU/MiniSkydive 是一个开源的全双工代理，用于实时计算机使用和交互。MiniSkydive：探索开源全双工代理用于实时计算机使用和交互。"
@@ -2490,6 +2490,28 @@
       }
     }
   },
+  "1500126892": {
+    "aliases": [
+      "hawerjamon/freefall"
+    ],
+    "history": {
+      "2026-12-23": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
+  "1500127146": {
+    "aliases": [
+      "vunokfertoas/rattle"
+    ],
+    "history": {
+      "2026-12-23": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
   "1500150563": {
     "ai": true,
     "aliases": [
@@ -2632,7 +2654,7 @@
       "2026-12-23": {
         "complete": true,
         "events": 4,
-        "stars": 11035
+        "stars": 11113
       }
     },
     "summary": "jonathanmuller/NoModem 是一个基于 ESP32-S3 的 LTE 项目，无需模组芯片和 SIM 卡。Wi-Fi 无线电通过 SoftSIM 实现软件定义的 LTE 手机，支持真实 IP、UDP 和 TCP 套接字。包含仅接收的蜂窝扫描功能。"
@@ -2682,7 +2704,7 @@
       "2026-12-23": {
         "complete": true,
         "events": 7,
-        "stars": 32420
+        "stars": 32634
       }
     },
     "summary": "Rattle 是一种类似 Rust 的依赖类型语言，旨在实现正确性、快速编译和快速二进制。它默认提供内存安全性，并支持对大型系统的功能正确性证明。"
@@ -3193,6 +3215,17 @@
       }
     }
   },
+  "1502507293": {
+    "aliases": [
+      "hawerjamon/vodka"
+    ],
+    "history": {
+      "2026-12-23": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
   "1502507609": {
     "aliases": [
       "vunokfertoas/ai-stocks",
@@ -3249,7 +3282,7 @@
       "2026-12-23": {
         "complete": true,
         "events": 5,
-        "stars": 3494
+        "stars": 3627
       }
     },
     "summary": "Bndrwe/bob 是一个用于AI代理的3D建模、照明和渲染引擎。该引擎是一个1.16 MB的文件，没有依赖项。"
@@ -3390,7 +3423,7 @@
       "2026-12-23": {
         "complete": true,
         "events": 6,
-        "stars": 23460
+        "stars": 23765
       }
     },
     "summary": "一份以 MIT 为基础、对 Anthropic, PBC 设有限制的许可文本，需核对适用条件。"
@@ -3559,7 +3592,7 @@
       "2026-12-23": {
         "complete": true,
         "events": 12,
-        "stars": 1882
+        "stars": 2299
       }
     },
     "summary": "PycKamil/skyfall 是一个基于 Gemma 和 Apple Core AI 的本地 macOS 计算机使用代理，它能理解屏幕并提出操作，而无需将数据发送到云端。"
@@ -3791,7 +3824,7 @@
     "aliases": [
       "21ar/open-ui"
     ],
-    "digest": "79484b70450fb30908df4276b4058da2aa3b63ecf10e8c531a9b94ace71ac2e5",
+    "digest": "847e9d70a08b12aba882c7d6f27885bf4392f3257e8942eb2a28a99b366cb648",
     "history": {
       "2026-12-21": {
         "complete": true,
@@ -3805,7 +3838,7 @@
       "2026-12-23": {
         "complete": true,
         "events": 8,
-        "stars": 3608
+        "stars": 3870
       }
     },
     "summary": "21ar/open-ui 是一个精心整理的现实世界交互、运动模式和设计指南的集合，供设计师和开发者使用。"
@@ -3916,6 +3949,39 @@
       }
     }
   },
+  "1506266301": {
+    "aliases": [
+      "binkljinokef/dsh-purge"
+    ],
+    "history": {
+      "2026-12-23": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
+  "1506266957": {
+    "aliases": [
+      "vunokfertoas/codex-jailbreak"
+    ],
+    "history": {
+      "2026-12-23": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
+  "1506359328": {
+    "aliases": [
+      "khang99kl/ai-pentest"
+    ],
+    "history": {
+      "2026-12-23": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
   "1507245078": {
     "aliases": [
       "taylorotwell/tables"
@@ -3927,16 +3993,31 @@
       }
     }
   },
-  "1507809973": {
+  "1507757645": {
     "aliases": [
-      "context-dot-dev/slopsans"
+      "Reukix/Reloc2"
     ],
     "history": {
       "2026-12-23": {
         "complete": true,
-        "events": 3
+        "events": 1
       }
     }
+  },
+  "1507809973": {
+    "ai": true,
+    "aliases": [
+      "context-dot-dev/slopsans"
+    ],
+    "digest": "12e0fa152d47d143e48ec2efe81b99e5c6630fae6f37d92eb589c05e6b4694f0",
+    "history": {
+      "2026-12-23": {
+        "complete": true,
+        "events": 3,
+        "stars": 512
+      }
+    },
+    "summary": "context-dot-dev/slopsans 是一种开放类型字体，你在输入时会下划线显示AI陈词滥调。可在浏览器本地使用。"
   },
   "1507810102": {
     "aliases": [
@@ -3961,6 +4042,28 @@
       }
     }
   },
+  "1508202696": {
+    "aliases": [
+      "owencherry/ASPNET-CVE-2026-142748-Hardening"
+    ],
+    "history": {
+      "2026-12-23": {
+        "complete": true,
+        "events": 1
+      }
+    }
+  },
+  "1508212837": {
+    "aliases": [
+      "owencherry/CVE-2026-142748-Defender"
+    ],
+    "history": {
+      "2026-12-23": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
   "1508287736": {
     "ai": true,
     "aliases": [
@@ -3971,7 +4074,7 @@
       "2026-12-23": {
         "complete": true,
         "events": 5,
-        "stars": 462
+        "stars": 547
       }
     },
     "summary": "houlong-xiong/Harmonic-Reasoning 是一个用于实现同步思考和行动的异步连续时间滚动去噪算法，适用于反应式VLA策略。该算法的用途是为反应式VLA策略提供异步连续时间滚动去噪功能。"
@@ -3990,6 +4093,17 @@
       }
     },
     "summary": "主要语言为 HTML。项目自述：Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms"
+  },
+  "1509303712": {
+    "aliases": [
+      "zeeekh35k/deepseek-pojia"
+    ],
+    "history": {
+      "2026-12-23": {
+        "complete": true,
+        "events": 0
+      }
+    }
   },
   "21737465": {
     "aliases": [
