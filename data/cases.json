@@ -3699,5 +3699,277 @@
         "2024-05-11"
       ]
     }
+  },
+  {
+    "aliases": [
+      "labuladong/fucking-algorithm"
+    ],
+    "analysis": "当前路径下从首条到千次获星用时 190.6 小时。样本内 2020-02-26 的记录最多，共 526 次。千星前检索到 0 条 HN 帖。首尾两日可能不完整。",
+    "basis": "ClickHouse · labuladong/fucking-algorithm",
+    "created": "2020-02-19T09:01:23Z",
+    "id": "241576270",
+    "name": "labuladong/fucking-algorithm",
+    "posts": [
+      {
+        "author": "VitalyAnkh",
+        "metrics": {},
+        "source": "HN",
+        "time": 1597482664,
+        "title": "A guide to learning algorithms through LeetCode",
+        "url": "https://news.ycombinator.com/item?id=24167297"
+      },
+      {
+        "author": "philonoist",
+        "metrics": {},
+        "source": "HN",
+        "time": 1645869034,
+        "title": "Crack LeetCode, not only how, but also why",
+        "url": "https://news.ycombinator.com/item?id=30476414"
+      }
+    ],
+    "summary": "Crack LeetCode, not only how, but also why. ",
+    "timeline": {
+      "daily": {
+        "2020-02-19": 10,
+        "2020-02-20": 94,
+        "2020-02-21": 38,
+        "2020-02-22": 66,
+        "2020-02-23": 58,
+        "2020-02-24": 54,
+        "2020-02-25": 45,
+        "2020-02-26": 526,
+        "2020-02-27": 109
+      },
+      "milestones": {
+        "1": "2020-02-19 09:33:42",
+        "10": "2020-02-19 23:31:26",
+        "100": "2020-02-20 15:17:45",
+        "1000": "2020-02-27 08:09:51",
+        "50": "2020-02-20 06:17:19",
+        "500": "2020-02-26 02:30:46"
+      },
+      "records": 1000,
+      "spikes": [
+        "2020-02-20",
+        "2020-02-21",
+        "2020-02-22",
+        "2020-02-23",
+        "2020-02-26"
+      ]
+    }
+  },
+  {
+    "aliases": [
+      "mingrammer/diagrams"
+    ],
+    "analysis": "当前路径下从首条到千次获星用时 247.9 小时。样本内 2020-02-11 的记录最多，共 444 次。千星前检索到 1 条 HN 帖。首尾两日可能不完整。",
+    "basis": "ClickHouse · mingrammer/diagrams",
+    "created": "2020-02-02T15:23:24Z",
+    "id": "237791077",
+    "name": "mingrammer/diagrams",
+    "posts": [
+      {
+        "author": "mingrammer",
+        "metrics": {
+          "24": 4,
+          "6": 3,
+          "72": 7,
+          "before": 74
+        },
+        "source": "Release",
+        "time": 1581006804,
+        "title": "v0.2.0",
+        "url": "https://github.com/mingrammer/diagrams/releases/tag/v0.2.0"
+      },
+      {
+        "author": "mingrammer",
+        "metrics": {
+          "24": 351,
+          "6": 0,
+          "before": 83
+        },
+        "source": "Release",
+        "time": 1581341346,
+        "title": "v0.2.1",
+        "url": "https://github.com/mingrammer/diagrams/releases/tag/v0.2.1"
+      },
+      {
+        "author": "simplecto",
+        "metrics": {
+          "24": 433,
+          "6": 97,
+          "before": 83
+        },
+        "source": "HN",
+        "time": 1581369057,
+        "title": "Diagram as Code for prototyping cloud system architectures",
+        "url": "https://news.ycombinator.com/item?id=22293398"
+      },
+      {
+        "author": "mingrammer",
+        "metrics": {
+          "24": 341,
+          "6": 58,
+          "before": 479
+        },
+        "source": "Release",
+        "time": 1581440809,
+        "title": "v0.2.3",
+        "url": "https://github.com/mingrammer/diagrams/releases/tag/v0.2.3"
+      },
+      {
+        "author": "akagusu",
+        "metrics": {},
+        "source": "HN",
+        "time": 1625159751,
+        "title": "Diagram as Code for prototyping cloud system architectures",
+        "url": "https://news.ycombinator.com/item?id=27701583"
+      },
+      {
+        "author": "marinesebastian",
+        "metrics": {},
+        "source": "HN",
+        "time": 1650915000,
+        "title": "Diagrams as Code",
+        "url": "https://news.ycombinator.com/item?id=31159496"
+      },
+      {
+        "author": "sebg",
+        "metrics": {},
+        "source": "HN",
+        "time": 1655995413,
+        "title": "Diagram as Code",
+        "url": "https://news.ycombinator.com/item?id=31849787"
+      }
+    ],
+    "summary": ":art: Diagram as Code for prototyping cloud system architectures",
+    "timeline": {
+      "daily": {
+        "2020-02-03": 48,
+        "2020-02-04": 16,
+        "2020-02-05": 7,
+        "2020-02-06": 6,
+        "2020-02-07": 2,
+        "2020-02-09": 2,
+        "2020-02-10": 20,
+        "2020-02-11": 444,
+        "2020-02-12": 355,
+        "2020-02-13": 100
+      },
+      "milestones": {
+        "1": "2020-02-03 01:30:30",
+        "10": "2020-02-03 05:04:36",
+        "100": "2020-02-10 23:57:34",
+        "1000": "2020-02-13 09:27:25",
+        "50": "2020-02-04 04:31:46",
+        "500": "2020-02-11 19:57:18"
+      },
+      "records": 1000,
+      "spikes": [
+        "2020-02-03",
+        "2020-02-11",
+        "2020-02-12",
+        "2020-02-13"
+      ]
+    }
+  },
+  {
+    "aliases": [
+      "tailscale/tailscale"
+    ],
+    "analysis": "当前路径下从首条到千次获星用时 226.7 小时。样本内 2020-02-11 的记录最多，共 343 次。千星前检索到 0 条 HN 帖。首尾两日可能不完整。",
+    "basis": "ClickHouse · tailscale/tailscale",
+    "created": "2020-01-31T22:00:03Z",
+    "id": "237523442",
+    "name": "tailscale/tailscale",
+    "posts": [
+      {
+        "author": "craigkerstiens",
+        "metrics": {},
+        "source": "HN",
+        "time": 1664923849,
+        "title": "Pgproxy – Postgres Proxy for Tailscale",
+        "url": "https://news.ycombinator.com/item?id=33088216"
+      },
+      {
+        "author": "rhealitycheck",
+        "metrics": {},
+        "source": "Release",
+        "time": 1680721602,
+        "title": "1.38.4",
+        "url": "https://github.com/tailscale/tailscale/releases/tag/v1.38.4"
+      },
+      {
+        "author": "DentonGentry",
+        "metrics": {},
+        "source": "Release",
+        "time": 1682552047,
+        "title": "1.40.0",
+        "url": "https://github.com/tailscale/tailscale/releases/tag/v1.40.0"
+      },
+      {
+        "author": "rhealitycheck",
+        "metrics": {},
+        "source": "Release",
+        "time": 1683764448,
+        "title": "1.40.1",
+        "url": "https://github.com/tailscale/tailscale/releases/tag/v1.40.1"
+      },
+      {
+        "author": "apitman",
+        "metrics": {},
+        "source": "HN",
+        "time": 1699989125,
+        "title": "Proposal for Tailscale to Implement OpenID Connect Dynamic Client Registration",
+        "url": "https://news.ycombinator.com/item?id=38267998"
+      },
+      {
+        "author": "dennis-tra",
+        "metrics": {},
+        "source": "HN",
+        "time": 1723211952,
+        "title": "Tailscale: Move away from inet.af domain seized by Taliban",
+        "url": "https://news.ycombinator.com/item?id=41201905"
+      },
+      {
+        "author": "nimih",
+        "metrics": {},
+        "source": "HN",
+        "time": 1781030994,
+        "title": "Tailscale ships a non-reproducible crypto downgrade",
+        "url": "https://news.ycombinator.com/item?id=48465733"
+      }
+    ],
+    "summary": "The easiest, most secure way to use WireGuard and 2FA.",
+    "timeline": {
+      "daily": {
+        "2020-02-10": 155,
+        "2020-02-11": 343,
+        "2020-02-12": 237,
+        "2020-02-13": 136,
+        "2020-02-14": 34,
+        "2020-02-15": 12,
+        "2020-02-16": 26,
+        "2020-02-17": 16,
+        "2020-02-18": 31,
+        "2020-02-19": 9,
+        "2020-02-20": 1
+      },
+      "milestones": {
+        "1": "2020-02-10 19:59:29",
+        "10": "2020-02-10 20:04:50",
+        "100": "2020-02-10 22:11:09",
+        "1000": "2020-02-20 06:43:10",
+        "50": "2020-02-10 20:52:47",
+        "500": "2020-02-12 00:22:54"
+      },
+      "records": 1000,
+      "spikes": [
+        "2020-02-10",
+        "2020-02-11",
+        "2020-02-12",
+        "2020-02-13"
+      ]
+    }
   }
 ]
