@@ -18,6 +18,10 @@
       "2026-12-24": {
         "complete": true,
         "events": 8
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 10
       }
     }
   },
@@ -29,6 +33,10 @@
       "2026-12-22": {
         "complete": true,
         "events": 8
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 9
       }
     }
   },
@@ -51,6 +59,17 @@
       "2026-12-22": {
         "complete": true,
         "events": 9
+      }
+    }
+  },
+  "1136590548": {
+    "aliases": [
+      "affaan-m/ECC"
+    ],
+    "history": {
+      "2026-12-25": {
+        "complete": true,
+        "events": 8
       }
     }
   },
@@ -88,6 +107,17 @@
       }
     }
   },
+  "1162410458": {
+    "aliases": [
+      "Thysrael/Horizon"
+    ],
+    "history": {
+      "2026-12-25": {
+        "complete": true,
+        "events": 9
+      }
+    }
+  },
   "1183888342": {
     "aliases": [
       "stablyai/orca"
@@ -116,6 +146,10 @@
       "2026-12-24": {
         "complete": true,
         "events": 27
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 28
       }
     }
   },
@@ -206,6 +240,10 @@
       "2026-12-24": {
         "complete": true,
         "events": 9
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 8
       }
     }
   },
@@ -215,6 +253,10 @@
     ],
     "history": {
       "2026-12-24": {
+        "complete": true,
+        "events": 8
+      },
+      "2026-12-25": {
         "complete": true,
         "events": 8
       }
@@ -358,6 +400,10 @@
       "2026-12-23": {
         "complete": true,
         "events": 17
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 6
       }
     }
   },
@@ -415,6 +461,10 @@
       "2026-12-23": {
         "complete": true,
         "events": 9
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 9
       }
     }
   },
@@ -461,6 +511,10 @@
       "2026-12-24": {
         "complete": true,
         "events": 12
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 10
       }
     }
   },
@@ -472,6 +526,17 @@
       "2026-12-24": {
         "complete": true,
         "events": 8
+      }
+    }
+  },
+  "1426842914": {
+    "aliases": [
+      "google-gemini/demolab"
+    ],
+    "history": {
+      "2026-12-25": {
+        "complete": true,
+        "events": 6
       }
     }
   },
@@ -499,6 +564,10 @@
       "2026-12-24": {
         "complete": true,
         "events": 34
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 16
       }
     }
   },
@@ -529,6 +598,10 @@
       "2026-12-24": {
         "complete": true,
         "events": 8
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 7
       }
     }
   },
@@ -546,6 +619,10 @@
         "events": 19
       },
       "2026-12-22": {
+        "complete": true,
+        "events": 11
+      },
+      "2026-12-25": {
         "complete": true,
         "events": 11
       }
@@ -578,6 +655,10 @@
       "2026-12-24": {
         "complete": true,
         "events": 9
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 10
       }
     }
   },
@@ -597,6 +678,17 @@
       "2026-12-23": {
         "complete": true,
         "events": 11
+      }
+    }
+  },
+  "1468649172": {
+    "aliases": [
+      "DeadInternetStudios/100x-engineer-skill"
+    ],
+    "history": {
+      "2026-12-25": {
+        "complete": true,
+        "events": 6
       }
     }
   },
@@ -634,6 +726,10 @@
       "2026-12-23": {
         "complete": true,
         "events": 11
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 6
       }
     }
   },
@@ -708,6 +804,17 @@
       }
     }
   },
+  "1490952445": {
+    "aliases": [
+      "future-agi/omega"
+    ],
+    "history": {
+      "2026-12-25": {
+        "complete": true,
+        "events": 6
+      }
+    }
+  },
   "1491230182": {
     "aliases": [
       "tinyhumansai/totum"
@@ -765,6 +872,10 @@
       "2026-12-24": {
         "complete": true,
         "events": 15
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 17
       }
     }
   },
@@ -1292,6 +1403,10 @@
       "2026-12-24": {
         "complete": true,
         "events": 11
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 10
       }
     },
     "summary": "walidboulanouar/freefall 是 OpenAI Skydive 的开源替代品，用于语音和屏幕操作的 macOS 应用程序，可与任何模型配合使用。"
@@ -3150,6 +3265,10 @@
       "2026-12-24": {
         "complete": true,
         "events": 0
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -3161,6 +3280,10 @@
       "2026-12-24": {
         "complete": true,
         "events": 2
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 1
       }
     }
   },
@@ -3174,6 +3297,10 @@
         "events": 0
       },
       "2026-12-24": {
+        "complete": true,
+        "events": 0
+      },
+      "2026-12-25": {
         "complete": true,
         "events": 0
       }
@@ -3191,6 +3318,21 @@
       "2026-12-24": {
         "complete": true,
         "events": 2
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
+  "1501638364": {
+    "aliases": [
+      "Aurum807/mi-hyperconnect-lite"
+    ],
+    "history": {
+      "2026-12-25": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -3222,6 +3364,10 @@
       "2026-12-24": {
         "complete": true,
         "events": 0
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -3235,6 +3381,10 @@
         "events": 1
       },
       "2026-12-24": {
+        "complete": true,
+        "events": 0
+      },
+      "2026-12-25": {
         "complete": true,
         "events": 0
       }
@@ -3268,6 +3418,10 @@
       "2026-12-24": {
         "complete": true,
         "events": 0
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -3281,6 +3435,21 @@
         "events": 0
       },
       "2026-12-24": {
+        "complete": true,
+        "events": 0
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
+  "1502111887": {
+    "aliases": [
+      "sthamann/awesome-open-commerce"
+    ],
+    "history": {
+      "2026-12-25": {
         "complete": true,
         "events": 0
       }
@@ -3317,9 +3486,24 @@
         "complete": true,
         "events": 18,
         "stars": 2528
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 0
       }
     },
     "summary": "ZDTaichu5.1-4B用于物理世界理解和长期具身动作。Taichu-AI/ZDTaichu5.1-4B是多模态基础模型。"
+  },
+  "1502314263": {
+    "aliases": [
+      "nekt0/free-trading-apis"
+    ],
+    "history": {
+      "2026-12-25": {
+        "complete": true,
+        "events": 0
+      }
+    }
   },
   "1502506149": {
     "aliases": [
@@ -3348,6 +3532,10 @@
         "events": 0
       },
       "2026-12-24": {
+        "complete": true,
+        "events": 0
+      },
+      "2026-12-25": {
         "complete": true,
         "events": 0
       }
@@ -3382,6 +3570,10 @@
       "2026-12-24": {
         "complete": true,
         "events": 0
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 1
       }
     }
   },
@@ -3413,6 +3605,10 @@
         "events": 0
       },
       "2026-12-24": {
+        "complete": true,
+        "events": 0
+      },
+      "2026-12-25": {
         "complete": true,
         "events": 0
       }
@@ -3447,6 +3643,10 @@
       "2026-12-24": {
         "complete": true,
         "events": 0
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 1
       }
     }
   },
@@ -3460,6 +3660,10 @@
         "events": 0
       },
       "2026-12-24": {
+        "complete": true,
+        "events": 0
+      },
+      "2026-12-25": {
         "complete": true,
         "events": 0
       }
@@ -3495,6 +3699,10 @@
       "2026-12-24": {
         "complete": true,
         "events": 0
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 1
       }
     }
   },
@@ -3521,6 +3729,10 @@
       "2026-12-24": {
         "complete": true,
         "events": 3
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -3551,6 +3763,21 @@
         "events": 0
       },
       "2026-12-24": {
+        "complete": true,
+        "events": 0
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 1
+      }
+    }
+  },
+  "1502507820": {
+    "aliases": [
+      "zaserbinomk/rustyfiles"
+    ],
+    "history": {
+      "2026-12-25": {
         "complete": true,
         "events": 0
       }
@@ -3589,6 +3816,10 @@
       "2026-12-24": {
         "complete": true,
         "events": 2
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 3
       }
     },
     "summary": "Bndrwe/bob 是一个用于AI代理的3D建模、照明和渲染引擎。该引擎是一个1.16 MB的文件，没有依赖项。"
@@ -3635,6 +3866,10 @@
       "2026-12-24": {
         "complete": true,
         "events": 0
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 0
       }
     },
     "summary": "将备用安卓机变成主力机里的第二部手机：客户端锁屏来电与网页双向通话、收发短信、远程切换 eSIM。Self-hosted Android calls, SMS & eSIM switching over WebRTC。"
@@ -3649,6 +3884,10 @@
         "events": 1
       },
       "2026-12-24": {
+        "complete": true,
+        "events": 0
+      },
+      "2026-12-25": {
         "complete": true,
         "events": 0
       }
@@ -3685,6 +3924,10 @@
       "2026-12-24": {
         "complete": true,
         "events": 0
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 0
       }
     },
     "summary": "用于已下架应用签名的独立脚本。"
@@ -3701,6 +3944,10 @@
       "2026-12-24": {
         "complete": true,
         "events": 0
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 1
       }
     }
   },
@@ -3751,6 +3998,11 @@
         "complete": true,
         "events": 7,
         "stars": 24419
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 4,
+        "stars": 24880
       }
     },
     "summary": "一份以 MIT 为基础、对 Anthropic, PBC 设有限制的许可文本，需核对适用条件。"
@@ -3776,6 +4028,10 @@
         "events": 0
       },
       "2026-12-24": {
+        "complete": true,
+        "events": 0
+      },
+      "2026-12-25": {
         "complete": true,
         "events": 0
       }
@@ -3812,6 +4068,10 @@
       "2026-12-24": {
         "complete": true,
         "events": 1
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 2
       }
     },
     "summary": "使用 Rattle 编写的 TradingView 替代工具，以单个原生二进制文件发布。"
@@ -3824,6 +4084,10 @@
       "2026-12-24": {
         "complete": true,
         "events": 2
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -3858,6 +4122,10 @@
       "2026-12-24": {
         "complete": true,
         "events": 0
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 0
       }
     },
     "summary": "该项目为iOS用户提供支持3uFPSync的加密IPA安装服务，解决加密IPA安装与回环隧道问题。"
@@ -3888,6 +4156,10 @@
         "events": 1
       },
       "2026-12-24": {
+        "complete": true,
+        "events": 0
+      },
+      "2026-12-25": {
         "complete": true,
         "events": 0
       }
@@ -3921,6 +4193,10 @@
       "2026-12-24": {
         "complete": true,
         "events": 2
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 1
       }
     }
   },
@@ -3929,7 +4205,7 @@
     "aliases": [
       "PycKamil/skyfall"
     ],
-    "digest": "45d150a2d2c3c790eaa661dbd45fbb4360801ee3723bfd4b8e9d7c8ced3ea239",
+    "digest": "52c5ff5f88488efc687749ddb0bd78d9065fd6a95a74ce387fdef44390b64a0f",
     "history": {
       "2026-12-19": {
         "complete": true,
@@ -3956,6 +4232,11 @@
         "complete": true,
         "events": 3,
         "stars": 2796
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 3,
+        "stars": 2982
       }
     },
     "summary": "PycKamil/skyfall 是一个基于 Gemma 和 Apple Core AI 的本地化 macOS 计算机使用代理，它能理解屏幕并提出操作，而无需将数据发送到云端。"
@@ -3972,6 +4253,21 @@
       "2026-12-24": {
         "complete": true,
         "events": 0
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
+  "1503868694": {
+    "aliases": [
+      "Davidonchik/rustify"
+    ],
+    "history": {
+      "2026-12-25": {
+        "complete": true,
+        "events": 1
       }
     }
   },
@@ -3987,6 +4283,10 @@
       "2026-12-24": {
         "complete": true,
         "events": 0
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -3998,6 +4298,10 @@
       "2026-12-24": {
         "complete": true,
         "events": 1
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -4013,6 +4317,10 @@
       "2026-12-24": {
         "complete": true,
         "events": 2
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 1
       }
     }
   },
@@ -4051,6 +4359,10 @@
       "2026-12-24": {
         "complete": true,
         "events": 0
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -4064,6 +4376,10 @@
         "events": 1
       },
       "2026-12-24": {
+        "complete": true,
+        "events": 0
+      },
+      "2026-12-25": {
         "complete": true,
         "events": 0
       }
@@ -4081,13 +4397,19 @@
       "2026-12-24": {
         "complete": true,
         "events": 0
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 0
       }
     }
   },
   "1504335604": {
+    "ai": true,
     "aliases": [
       "thom-heinrich/piratecontextprotocol"
     ],
+    "digest": "ac001636f856821e21468614f2c33b44e12a9379f5882105e316035a4a93cf1e",
     "history": {
       "2026-12-20": {
         "complete": true,
@@ -4108,8 +4430,14 @@
       "2026-12-24": {
         "complete": true,
         "events": 2
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 3,
+        "stars": 980
       }
-    }
+    },
+    "summary": "thom-heinrich/piratecontextprotocol 是一种协议，通过一个链接将LLM连接到您控制的任何东西。PCP（Pirate Context Protocol）的原理是“一个链接足够”。无需插件、SDK或供应商批准。PCP通过GET方法（我们知道这是邪恶的）进行写入，因为打开链接是几乎每个AI代理都能执行的操作。由Thom Heinrich创建。"
   },
   "1504508541": {
     "aliases": [
@@ -4129,6 +4457,10 @@
         "events": 1
       },
       "2026-12-24": {
+        "complete": true,
+        "events": 0
+      },
+      "2026-12-25": {
         "complete": true,
         "events": 0
       }
@@ -4156,6 +4488,10 @@
         "events": 0
       },
       "2026-12-24": {
+        "complete": true,
+        "events": 1
+      },
+      "2026-12-25": {
         "complete": true,
         "events": 1
       }
@@ -4200,6 +4536,10 @@
       "2026-12-24": {
         "complete": true,
         "events": 0
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -4211,6 +4551,10 @@
       "2026-12-24": {
         "complete": true,
         "events": 0
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 1
       }
     }
   },
@@ -4224,6 +4568,10 @@
         "events": 1
       },
       "2026-12-24": {
+        "complete": true,
+        "events": 0
+      },
+      "2026-12-25": {
         "complete": true,
         "events": 0
       }
@@ -4252,6 +4600,10 @@
         "complete": true,
         "events": 4,
         "stars": 873
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 0
       }
     },
     "summary": "taehnkim/webxtract 是一个 99KB 的 ML 模型，用于从 HTML 中提取字段。"
@@ -4280,9 +4632,29 @@
       "2026-12-24": {
         "complete": true,
         "events": 3
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 4,
+        "stars": 4777
       }
     },
     "summary": "21ar/open-ui 是一个精心整理的现实世界交互、运动模式和设计指南的集合，供设计师和开发者使用。"
+  },
+  "1505398900": {
+    "ai": true,
+    "aliases": [
+      "pingdotgg/t3os"
+    ],
+    "digest": "eb15d119afc368f94e1d2b51016b804cffd93778b9b52af92548c0f1bdd62a80",
+    "history": {
+      "2026-12-25": {
+        "complete": true,
+        "events": 6,
+        "stars": 971
+      }
+    },
+    "summary": "pingdotgg/t3os 是为你的代理设计的系统。早期 alpha 版本，使用请注意。"
   },
   "1505450793": {
     "ai": true,
@@ -4305,6 +4677,10 @@
         "events": 0
       },
       "2026-12-24": {
+        "complete": true,
+        "events": 0
+      },
+      "2026-12-25": {
         "complete": true,
         "events": 0
       }
@@ -4331,6 +4707,10 @@
       "2026-12-24": {
         "complete": true,
         "events": 1
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 1
       }
     }
   },
@@ -4352,6 +4732,10 @@
         "events": 0
       },
       "2026-12-24": {
+        "complete": true,
+        "events": 1
+      },
+      "2026-12-25": {
         "complete": true,
         "events": 1
       }
@@ -4403,6 +4787,10 @@
       "2026-12-24": {
         "complete": true,
         "events": 0
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -4418,6 +4806,10 @@
       "2026-12-24": {
         "complete": true,
         "events": 5
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -4436,6 +4828,10 @@
         "complete": true,
         "events": 13,
         "stars": 1564
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 0
       }
     },
     "summary": "vunokfertoas/codex-jailbreak：Codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。"
@@ -4455,9 +4851,24 @@
         "complete": true,
         "events": 5,
         "stars": 1173
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 0
       }
     },
     "summary": "khang99kl/ai-pentest 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition），用于被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。"
+  },
+  "1506545665": {
+    "aliases": [
+      "ZackO2o/WenFeng"
+    ],
+    "history": {
+      "2026-12-25": {
+        "complete": true,
+        "events": 0
+      }
+    }
   },
   "1506789433": {
     "aliases": [
@@ -4467,6 +4878,10 @@
       "2026-12-24": {
         "complete": true,
         "events": 3
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 2
       }
     }
   },
@@ -4478,6 +4893,28 @@
       "2026-12-24": {
         "complete": true,
         "events": 4
+      }
+    }
+  },
+  "1506956005": {
+    "aliases": [
+      "nyosegawa/muse-talk"
+    ],
+    "history": {
+      "2026-12-25": {
+        "complete": true,
+        "events": 1
+      }
+    }
+  },
+  "1507096218": {
+    "aliases": [
+      "Fenix46/kstuff-ng-14.xx"
+    ],
+    "history": {
+      "2026-12-25": {
+        "complete": true,
+        "events": 1
       }
     }
   },
@@ -4493,6 +4930,32 @@
       "2026-12-24": {
         "complete": true,
         "events": 0
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
+  "1507305613": {
+    "aliases": [
+      "Zambrini/squirrel-view-opus-5-6"
+    ],
+    "history": {
+      "2026-12-25": {
+        "complete": true,
+        "events": 1
+      }
+    }
+  },
+  "1507501733": {
+    "aliases": [
+      "cscsearching/ai-api-price-calculator"
+    ],
+    "history": {
+      "2026-12-25": {
+        "complete": true,
+        "events": 2
       }
     }
   },
@@ -4519,6 +4982,10 @@
       "2026-12-24": {
         "complete": true,
         "events": 2
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -4528,6 +4995,10 @@
     ],
     "history": {
       "2026-12-24": {
+        "complete": true,
+        "events": 0
+      },
+      "2026-12-25": {
         "complete": true,
         "events": 0
       }
@@ -4548,6 +5019,10 @@
       "2026-12-24": {
         "complete": true,
         "events": 0
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 1
       }
     },
     "summary": "context-dot-dev/slopsans 是一种开放类型字体，你在输入时会下划线显示AI陈词滥调。可在浏览器本地使用。"
@@ -4564,6 +5039,21 @@
       "2026-12-24": {
         "complete": true,
         "events": 0
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
+  "1507851362": {
+    "aliases": [
+      "gwevans/skills"
+    ],
+    "history": {
+      "2026-12-25": {
+        "complete": true,
+        "events": 3
       }
     }
   },
@@ -4580,6 +5070,10 @@
       "2026-12-24": {
         "complete": true,
         "events": 3
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 3
       }
     }
   },
@@ -4591,6 +5085,10 @@
       "2026-12-24": {
         "complete": true,
         "events": 2
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -4606,6 +5104,10 @@
       "2026-12-24": {
         "complete": true,
         "events": 2
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -4621,6 +5123,10 @@
       "2026-12-24": {
         "complete": true,
         "events": 1
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -4630,6 +5136,10 @@
     ],
     "history": {
       "2026-12-24": {
+        "complete": true,
+        "events": 3
+      },
+      "2026-12-25": {
         "complete": true,
         "events": 3
       }
@@ -4650,6 +5160,10 @@
       "2026-12-24": {
         "complete": true,
         "events": 0
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 0
       }
     },
     "summary": "houlong-xiong/Harmonic-Reasoning 是一个用于实现同步思考和行动的异步连续时间滚动去噪算法，适用于反应式VLA策略。该算法的用途是为反应式VLA策略提供异步连续时间滚动去噪功能。"
@@ -4662,6 +5176,10 @@
       "2026-12-24": {
         "complete": true,
         "events": 2
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -4673,6 +5191,10 @@
       "2026-12-24": {
         "complete": true,
         "events": 1
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -4684,6 +5206,10 @@
       "2026-12-24": {
         "complete": true,
         "events": 1
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -4695,6 +5221,21 @@
       "2026-12-24": {
         "complete": true,
         "events": 2
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
+  "1508819580": {
+    "aliases": [
+      "missuo/MitmCat"
+    ],
+    "history": {
+      "2026-12-25": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -4706,6 +5247,10 @@
       "2026-12-24": {
         "complete": true,
         "events": 3
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 1
       }
     }
   },
@@ -4732,6 +5277,10 @@
       "2026-12-24": {
         "complete": true,
         "events": 5
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -4747,6 +5296,44 @@
       "2026-12-24": {
         "complete": true,
         "events": 6
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
+  "1509303879": {
+    "aliases": [
+      "bharinosha/deepseek-harness-pojia"
+    ],
+    "history": {
+      "2026-12-25": {
+        "complete": true,
+        "events": 1
+      }
+    }
+  },
+  "1509376024": {
+    "aliases": [
+      "cyriltovena/leech"
+    ],
+    "history": {
+      "2026-12-25": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
+  "1509377188": {
+    "aliases": [
+      "danielwh2/dormer",
+      "danielwh2/native-kit"
+    ],
+    "history": {
+      "2026-12-25": {
+        "complete": true,
+        "events": 2
       }
     }
   },
@@ -4762,9 +5349,35 @@
         "complete": true,
         "events": 11,
         "stars": 1152
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 3
       }
     },
     "summary": "adaptyteam/paywall-expert 是一个用于支付墙和定价决策的Claude代码技能，用于决定是否发布、暂停或回滚，有资金支持。"
+  },
+  "1509498801": {
+    "aliases": [
+      "perfree/deskglaze"
+    ],
+    "history": {
+      "2026-12-25": {
+        "complete": true,
+        "events": 4
+      }
+    }
+  },
+  "1509690247": {
+    "aliases": [
+      "garycaogan/gary-hometown-3d"
+    ],
+    "history": {
+      "2026-12-25": {
+        "complete": true,
+        "events": 1
+      }
+    }
   },
   "1509831685": {
     "ai": false,
@@ -4777,6 +5390,11 @@
         "complete": true,
         "events": 13,
         "stars": 2251
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 8,
+        "stars": 2684
       }
     },
     "summary": "主要语言为 未知。项目自述：Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com"
@@ -4786,15 +5404,20 @@
     "aliases": [
       "yetone/alma"
     ],
-    "digest": "02cfe0133e4ebffeaa5b8ba608a865eb168b58077080269e795df9676f9261ff",
+    "digest": "865d2a8d8ea1419ccc55af2ac34399122a0c93282a9ff12742d594f9dc70cdee",
     "history": {
       "2026-12-24": {
         "complete": true,
         "events": 9,
         "stars": 3119
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 30,
+        "stars": 5560
       }
     },
-    "summary": "yetone/alma 是 AI agent 的 harness 以及 herdr 的 GUI 客户端，适用于 macOS、Windows、Linux、iPhone 和 Android。"
+    "summary": "yetone/alma 是 AI agent 的 harness 以及 herdr 的 GUI 客户端，支持 macOS、Windows、Linux、iPhone 和 Android。"
   },
   "1510512289": {
     "aliases": [
@@ -4804,6 +5427,106 @@
       "2026-12-24": {
         "complete": true,
         "events": 4
+      }
+    }
+  },
+  "1510687439": {
+    "ai": true,
+    "aliases": [
+      "Abomination81/magic-scraper"
+    ],
+    "digest": "7a83096db0259ce8db09faddeb8c130ddd8f32632053ab22e6efd01cc4702200",
+    "history": {
+      "2026-12-25": {
+        "complete": true,
+        "events": 6,
+        "stars": 564
+      }
+    },
+    "summary": "Abomination81/magic-scraper 是一个本地的 Python 网页爬虫，适用于你的终端或 AI 助手。可以从网站、API 和文档中提取 JSON 和 CSV，追踪产品字段并恢复中断的收集。"
+  },
+  "1510691550": {
+    "ai": true,
+    "aliases": [
+      "fursonek/smooth"
+    ],
+    "digest": "a7dfc41ed4a489a346c24335e47c388f91c4f0f0837a0a2ef5ba5fcc08d053d7",
+    "history": {
+      "2026-12-25": {
+        "complete": true,
+        "events": 10,
+        "stars": 3924
+      }
+    },
+    "summary": "fursonek/smooth 是一个用于 Windows 11 的条状面板、开始菜单和窗口切换器，采用 Rust 语言编写。"
+  },
+  "1510826636": {
+    "ai": false,
+    "aliases": [
+      "Symbolia-Assurance/hybrid-cls-v2"
+    ],
+    "digest": "1936212ecad3dd3f8217d444c4e1f0e28afdea86bd109ee0650c2211f99f9543",
+    "history": {
+      "2026-12-25": {
+        "complete": true,
+        "events": 6,
+        "stars": 972
+      }
+    },
+    "summary": "主要语言为 Python。项目自述：Efficient KV-Cache & Fast-Weight Prefill for coding and language"
+  },
+  "1510867633": {
+    "aliases": [
+      "brocketdesign/cat-cursor"
+    ],
+    "history": {
+      "2026-12-25": {
+        "complete": true,
+        "events": 2
+      }
+    }
+  },
+  "1511604580": {
+    "aliases": [
+      "truezardfadilah/gta6-vodka-port"
+    ],
+    "history": {
+      "2026-12-25": {
+        "complete": true,
+        "events": 4
+      }
+    }
+  },
+  "1511861985": {
+    "aliases": [
+      "anomalyco/bloodshot"
+    ],
+    "history": {
+      "2026-12-25": {
+        "complete": true,
+        "events": 4
+      }
+    }
+  },
+  "1511877451": {
+    "aliases": [
+      "context-dot-dev/blood-browser"
+    ],
+    "history": {
+      "2026-12-25": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
+  "1511927934": {
+    "aliases": [
+      "Revealer-team/Terminus"
+    ],
+    "history": {
+      "2026-12-25": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -4834,6 +5557,10 @@
       "2026-12-24": {
         "complete": true,
         "events": 15
+      },
+      "2026-12-25": {
+        "complete": true,
+        "events": 13
       }
     }
   },

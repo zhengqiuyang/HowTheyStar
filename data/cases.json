@@ -3971,5 +3971,320 @@
         "2020-02-13"
       ]
     }
+  },
+  {
+    "aliases": [
+      "PaddlePaddle/PaddleOCR"
+    ],
+    "analysis": "当前路径下从首条到千次获星用时 1656.7 小时。样本内 2020-07-16 的记录最多，共 199 次。千星前检索到 0 条 HN 帖。首尾两日可能不完整。",
+    "basis": "ClickHouse · PaddlePaddle/PaddleOCR",
+    "created": "2020-05-08T10:38:16Z",
+    "id": "262296122",
+    "name": "PaddlePaddle/PaddleOCR",
+    "posts": [
+      {
+        "author": "dyning",
+        "metrics": {},
+        "source": "Release",
+        "time": 1601177764,
+        "title": "PaddleOCRv1.1",
+        "url": "https://github.com/PaddlePaddle/PaddleOCR/releases/tag/v1.1.0"
+      },
+      {
+        "author": "bane",
+        "metrics": {},
+        "source": "HN",
+        "time": 1609690554,
+        "title": "PaddleOCR, Multilingual OCR Tools",
+        "url": "https://news.ycombinator.com/item?id=25622609"
+      },
+      {
+        "author": "MissPenguin",
+        "metrics": {},
+        "source": "Release",
+        "time": 1612798619,
+        "title": "PaddleOCRv2.0",
+        "url": "https://github.com/PaddlePaddle/PaddleOCR/releases/tag/v2.0.0"
+      },
+      {
+        "author": "MissPenguin",
+        "metrics": {},
+        "source": "Release",
+        "time": 1618814777,
+        "title": "PaddleOCRv2.1.0",
+        "url": "https://github.com/PaddlePaddle/PaddleOCR/releases/tag/v2.1.0"
+      },
+      {
+        "author": "thunderbong",
+        "metrics": {},
+        "source": "HN",
+        "time": 1717927540,
+        "title": "PaddleOCR: Multilingual OCR toolkits based on PaddlePaddle",
+        "url": "https://news.ycombinator.com/item?id=40623307"
+      }
+    ],
+    "summary": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.",
+    "timeline": {
+      "daily": {
+        "2020-05-08": 4,
+        "2020-05-09": 1,
+        "2020-05-11": 1,
+        "2020-05-12": 8,
+        "2020-05-13": 3,
+        "2020-05-14": 92,
+        "2020-05-15": 63,
+        "2020-05-16": 5,
+        "2020-05-17": 8,
+        "2020-05-18": 11,
+        "2020-05-19": 12,
+        "2020-05-20": 11,
+        "2020-05-21": 6,
+        "2020-05-22": 12,
+        "2020-05-23": 4,
+        "2020-05-25": 5,
+        "2020-05-26": 5,
+        "2020-05-27": 7,
+        "2020-05-28": 8,
+        "2020-05-29": 6,
+        "2020-05-31": 3,
+        "2020-06-01": 5,
+        "2020-06-02": 20,
+        "2020-06-03": 63,
+        "2020-06-04": 30,
+        "2020-06-05": 39,
+        "2020-06-06": 6,
+        "2020-06-07": 9,
+        "2020-06-08": 19,
+        "2020-06-09": 16,
+        "2020-06-10": 13,
+        "2020-06-11": 11,
+        "2020-06-12": 20,
+        "2020-06-13": 8,
+        "2020-06-14": 4,
+        "2020-06-15": 13,
+        "2020-06-16": 17,
+        "2020-06-17": 21,
+        "2020-06-18": 16,
+        "2020-06-19": 12,
+        "2020-06-20": 3,
+        "2020-06-21": 4,
+        "2020-06-22": 7,
+        "2020-06-23": 11,
+        "2020-06-24": 11,
+        "2020-06-25": 3,
+        "2020-06-26": 5,
+        "2020-06-27": 10,
+        "2020-06-28": 9,
+        "2020-06-29": 11,
+        "2020-06-30": 12,
+        "2020-07-01": 10,
+        "2020-07-02": 9,
+        "2020-07-03": 4,
+        "2020-07-04": 3,
+        "2020-07-05": 7,
+        "2020-07-06": 10,
+        "2020-07-07": 8,
+        "2020-07-08": 8,
+        "2020-07-09": 7,
+        "2020-07-10": 6,
+        "2020-07-11": 5,
+        "2020-07-12": 2,
+        "2020-07-13": 10,
+        "2020-07-14": 6,
+        "2020-07-15": 3,
+        "2020-07-16": 199
+      },
+      "milestones": {
+        "1": "2020-05-08 10:56:13",
+        "10": "2020-05-12 02:12:50",
+        "100": "2020-05-14 14:57:55",
+        "1000": "2020-07-16 11:40:40",
+        "50": "2020-05-14 11:17:07",
+        "500": "2020-06-11 06:51:19"
+      },
+      "records": 1000,
+      "spikes": [
+        "2020-05-14",
+        "2020-05-15",
+        "2020-06-03",
+        "2020-06-04",
+        "2020-06-05",
+        "2020-07-16"
+      ]
+    }
+  },
+  {
+    "aliases": [
+      "bradtraversy/design-resources-for-developers"
+    ],
+    "analysis": "当前路径下从首条到千次获星用时 3.8 小时。样本内 2020-05-06 的记录最多，共 1000 次。千星前检索到 1 条 HN 帖。首尾两日可能不完整。",
+    "basis": "ClickHouse · bradtraversy/design-resources-for-developers",
+    "created": "2020-05-06T14:40:35Z",
+    "id": "261787758",
+    "name": "bradtraversy/design-resources-for-developers",
+    "posts": [
+      {
+        "author": "surfer77",
+        "metrics": {
+          "before": 93
+        },
+        "source": "HN",
+        "time": 1588784737,
+        "title": "Design Resources for Developers",
+        "url": "https://news.ycombinator.com/item?id=23093498"
+      },
+      {
+        "author": "sagunsh",
+        "metrics": {},
+        "source": "HN",
+        "time": 1588931114,
+        "title": "Design Resources for Developers by Brad Traversy",
+        "url": "https://news.ycombinator.com/item?id=23112994"
+      },
+      {
+        "author": "junwang03",
+        "metrics": {},
+        "source": "HN",
+        "time": 1590320995,
+        "title": "Design and UI Resources for Developers",
+        "url": "https://news.ycombinator.com/item?id=23290865"
+      },
+      {
+        "author": "pretext",
+        "metrics": {},
+        "source": "HN",
+        "time": 1658170922,
+        "title": "Design Resources for Developers",
+        "url": "https://news.ycombinator.com/item?id=32142111"
+      }
+    ],
+    "summary": "Curated list of design and UI resources from stock photos, web templates, CSS frameworks, UI libraries, tools and much more",
+    "timeline": {
+      "daily": {
+        "2020-05-06": 1000
+      },
+      "milestones": {
+        "1": "2020-05-06 14:50:24",
+        "10": "2020-05-06 15:18:27",
+        "100": "2020-05-06 17:06:07",
+        "1000": "2020-05-06 18:41:03",
+        "50": "2020-05-06 17:01:30",
+        "500": "2020-05-06 17:39:08"
+      },
+      "records": 1000,
+      "spikes": [
+        "2020-05-06"
+      ]
+    }
+  },
+  {
+    "aliases": [
+      "bigskysoftware/htmx"
+    ],
+    "analysis": "当前路径下从首条到千次获星用时 696.0 小时。样本内 2020-05-28 的记录最多，共 582 次。千星前检索到 0 条 HN 帖。首尾两日可能不完整。",
+    "basis": "ClickHouse · bigskysoftware/htmx",
+    "created": "2020-04-13T16:17:51Z",
+    "id": "255378816",
+    "name": "bigskysoftware/htmx",
+    "posts": [
+      {
+        "author": "sandebert",
+        "metrics": {},
+        "source": "HN",
+        "time": 1606226983,
+        "title": "htmx – high power tools for HTML - v1.0.0 Release",
+        "url": "https://news.ycombinator.com/item?id=25198529"
+      },
+      {
+        "author": "gilad",
+        "metrics": {},
+        "source": "HN",
+        "time": 1612399265,
+        "title": "htmx – high power tools for HTML",
+        "url": "https://news.ycombinator.com/item?id=26021184"
+      },
+      {
+        "author": "yewenjie",
+        "metrics": {},
+        "source": "HN",
+        "time": 1622099241,
+        "title": "Htmx – high power tools for HTML",
+        "url": "https://news.ycombinator.com/item?id=27300241"
+      },
+      {
+        "author": "1cg",
+        "metrics": {},
+        "source": "Release",
+        "time": 1660155665,
+        "title": "v1.8.0",
+        "url": "https://github.com/bigskysoftware/htmx/releases/tag/v1.8.0"
+      },
+      {
+        "author": "1cg",
+        "metrics": {},
+        "source": "Release",
+        "time": 1665582908,
+        "title": "v1.8.1",
+        "url": "https://github.com/bigskysoftware/htmx/releases/tag/v1.8.1"
+      },
+      {
+        "author": "1cg",
+        "metrics": {},
+        "source": "Release",
+        "time": 1665636588,
+        "title": "v1.8.2",
+        "url": "https://github.com/bigskysoftware/htmx/releases/tag/v1.8.2"
+      },
+      {
+        "author": "luispa",
+        "metrics": {},
+        "source": "HN",
+        "time": 1693233508,
+        "title": "The first line of the full Htmx source",
+        "url": "https://news.ycombinator.com/item?id=37294745"
+      },
+      {
+        "author": "jicea",
+        "metrics": {},
+        "source": "HN",
+        "time": 1705338867,
+        "title": "Htmx changes license to Zero-Clause BSD",
+        "url": "https://news.ycombinator.com/item?id=39003292"
+      }
+    ],
+    "summary": "</> htmx - high power tools for HTML",
+    "timeline": {
+      "daily": {
+        "2020-05-01": 1,
+        "2020-05-17": 8,
+        "2020-05-18": 13,
+        "2020-05-19": 4,
+        "2020-05-20": 3,
+        "2020-05-21": 3,
+        "2020-05-22": 10,
+        "2020-05-23": 8,
+        "2020-05-24": 7,
+        "2020-05-25": 2,
+        "2020-05-26": 3,
+        "2020-05-27": 24,
+        "2020-05-28": 582,
+        "2020-05-29": 206,
+        "2020-05-30": 126
+      },
+      "milestones": {
+        "1": "2020-05-01 20:20:57",
+        "10": "2020-05-18 01:51:43",
+        "100": "2020-05-28 00:27:51",
+        "1000": "2020-05-30 20:18:18",
+        "50": "2020-05-23 21:36:42",
+        "500": "2020-05-28 13:00:04"
+      },
+      "records": 1000,
+      "spikes": [
+        "2020-05-28",
+        "2020-05-29",
+        "2020-05-30"
+      ]
+    }
   }
 ]
