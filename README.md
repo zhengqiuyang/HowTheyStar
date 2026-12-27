@@ -8,6 +8,8 @@
 
 在星图中切换建仓、千星和早期传播时间。点星读项目复盘，选择星宿查看同季度的项目，或按月回放一整年。
 
+[![2025 千星星图](preview/atlas-zh.jpg)](https://zhengqiuyang.github.io/HowTheyStar/index.html?year=2025&sky=stars&lang=zh)
+
 **590 个项目档案 · 543 个千星案例 · 447 条传播文案**
 
 ## 最新日报 · 2026-12-26 UTC

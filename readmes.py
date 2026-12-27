@@ -39,6 +39,8 @@ def render(doc, stats, locales, experiment, language):
         " · ".join(nav),
         tr("在星图中切换建仓、千星和早期传播时间。点星读项目复盘，选择星宿查看同季度的项目，或按月回放一整年。",
            "Explore the sky by creation date, the 1,000th star or early coverage. Pick a star for its story, open a constellation for the quarter, or replay a year month by month."),
+        f"[![{tr('2025 千星星图', '2025 star atlas')}](preview/atlas-{language}.jpg)]"
+        f"({SITE}index.html?year=2025&sky=stars&lang={language})",
         "**" + " · ".join(counts) + "**",
         "## " + tr("最新日报", "Latest digest") + f" · {day} UTC",
         tr(f"已读取 GH Archive 的 {hours}/24 个小时文件。", f"Read {hours}/24 hourly files from GH Archive.") +

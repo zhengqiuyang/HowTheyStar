@@ -8,6 +8,8 @@ An open-source observatory for GitHub projects. Compare early star milestones wi
 
 Explore the sky by creation date, the 1,000th star or early coverage. Pick a star for its story, open a constellation for the quarter, or replay a year month by month.
 
+[![2025 star atlas](preview/atlas-en.jpg)](https://zhengqiuyang.github.io/HowTheyStar/index.html?year=2025&sky=stars&lang=en)
+
 **590 project profiles · 543 first-1,000 cases · 447 launch posts**
 
 ## Latest digest · 2026-12-26 UTC
