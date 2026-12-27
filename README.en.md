@@ -12,7 +12,7 @@ Drag to orbit, then scroll or pinch to zoom. Select a star to follow its path to
 
 [![2025 star atlas](preview/atlas-en.jpg)](https://zhengqiuyang.github.io/HowTheyStar/index.html?year=2025&sky=stars&lang=en)
 
-**790 project profiles · 743 first-1,000 cases · 492 launch posts**
+**790 project profiles · 743 first-1,000 cases · 493 launch posts**
 
 ## Latest digest · 2026-12-26 UTC
 

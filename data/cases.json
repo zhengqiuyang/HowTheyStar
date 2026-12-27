@@ -459,12 +459,25 @@
     "aliases": [
       "openai/whisper"
     ],
-    "analysis": "当前路径下从首条到千次获星用时 119.7 小时。样本内 2022-09-21 的记录最多，共 980 次。千星前检索到 0 条 HN 帖。首尾两日可能不完整。",
+    "analysis": "当前路径下从首条到千次获星用时 119.7 小时。样本内 2022-09-21 的记录最多，共 980 次。千星前收录到一条指向官方公告的 HN 帖。发帖前已有 21 次获星，此后约 3 小时 49 分钟内样本达到千次，无法确定访问来源。首尾两日可能不完整。",
     "basis": "ClickHouse · openai/whisper",
     "created": "2022-09-16T20:02:54Z",
     "id": "537603333",
     "name": "openai/whisper",
     "posts": [
+      {
+        "announcement": "https://openai.com/index/whisper/",
+        "author": "_just7_",
+        "linked_url": "https://openai.com/blog/whisper/",
+        "metrics": {
+          "before": 21,
+          "before_6": 1
+        },
+        "source": "HN",
+        "time": 1663776976,
+        "title": "Whisper – open source speech recognition by OpenAI",
+        "url": "https://news.ycombinator.com/item?id=32927360"
+      },
       {
         "author": "fudged71",
         "metrics": {},

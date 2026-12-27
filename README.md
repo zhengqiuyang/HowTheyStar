@@ -12,7 +12,7 @@
 
 [![2025 千星星图](preview/atlas-zh.jpg)](https://zhengqiuyang.github.io/HowTheyStar/index.html?year=2025&sky=stars&lang=zh)
 
-**790 个项目档案 · 743 个千星案例 · 492 条传播文案**
+**790 个项目档案 · 743 个千星案例 · 493 条传播文案**
 
 ## 最新日报 · 2026-12-26 UTC
 

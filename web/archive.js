@@ -1,4 +1,4 @@
-const safe=u=>/^https:\/\/(github\.com|news\.ycombinator\.com|www\.linkedin\.com|x\.com|www\.reddit\.com|bsky\.app)\//.test(u)?esc(u):'#'
+const safe=u=>/^https:\/\/(github\.com|openai\.com|news\.ycombinator\.com|www\.linkedin\.com|x\.com|www\.reddit\.com|bsky\.app)\//.test(u)?esc(u):'#'
 function frame(label,title,desc){
  page.innerHTML=`<section class="mast"><div class="eyebrow">${label}</div><h1>${title}</h1><p>${desc}</p></section><section class="library" id="library"></section>`
  return $('library')
@@ -9,6 +9,7 @@ function postCard(p){
  return `<article class="paper post"><div class="line"><b class="tag">${esc(p.source)}</b><small>${p.excerpt?L('节选 · ID 推算 ','Excerpt · estimated '):''}${stamp(p.time)} UTC</small></div>
  <h3><a href="${safe(p.url)}" target="_blank" rel="noopener">${esc(p.title)} ↗</a></h3>
  <small>${esc(p.author||L('未标明作者','Unknown author'))}${p.id?' · <a href="'+jump(p)+'">'+esc(p.name)+'</a>':''}</small>
+ ${p.announcement?`<small><a href="${safe(p.announcement)}" target="_blank" rel="noopener">${L('原帖引用的官方公告','Official announcement linked in the post')} ↗</a></small>`:''}
  <div class="line"><span class="muted">${m.before!=null?L('帖前 ','Before ')+m.before+' ★　':''}${facts.join('　')}</span>
  ${p.excerpt||['HN','Bluesky'].includes(p.source)?'<button class="copy" data-text="'+esc(p.title)+'">'+L('复制文案','Copy text')+'</button>':''}</div></article>`
 }
