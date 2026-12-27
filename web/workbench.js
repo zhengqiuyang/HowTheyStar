@@ -35,7 +35,7 @@ if(view==='match'){
  function useProject(row){
   sourceName=row.name
   input.value=row.name
-  description.value=(row.i18n?.[en?'en':'zh']||row.description||row.summary||'').slice(0,350)
+  description.value=(row.description||row.i18n?.[en?'en':'zh']||row.summary||'').slice(0,350)
   initialDescription=description.value
   langField.value=languages.includes(row.language)?row.language:''
  }
@@ -86,9 +86,13 @@ if(view==='match'){
    const data=await res.json()
    if(changed())return
    if(data.private!==false||data.full_name?.toLowerCase()!==key.toLowerCase())throw Error()
+   const known=catalog.get(key.toLowerCase())
+   const custom=description.value!==initialDescription?description.value.trim():''
    fetched={name:data.full_name,id:String(data.id),description:data.description||'',language:data.language,
+     i18n:known?.id&&String(known.id)!==String(data.id)?undefined:known?.i18n,
      topics:Array.isArray(data.topics)?data.topics:[]}
    useProject(fetched)
+   if(custom)description.value=custom
    match()
   }catch(err){
    if(!changed())status.textContent=(['403','429'].includes(err.message)?L('GitHub 暂时限流。','GitHub rate limited this request. '):L('没有读到公开仓库。','Could not load this public repository. '))+L('可直接填写简介在本地匹配。','You can still match locally using a description.')
@@ -126,8 +130,12 @@ if(view==='match'){
   ]
   tasks[3][1]+=L('提前安排四次记录，分别在改动前 6 小时、改动时、改动后 6 小时和 24 小时。',' Schedule observations for 6h before the change, at the change, and 6h and 24h later.')
   const title=L('30 天发布计划','30-day launch plan'),who=target.name||target.description.slice(0,80)
-  const note=L('基于相似案例的行动建议。需要自行执行和记录，不预测获星数量。','Suggestions from similar projects. Run and log these steps yourself. No star forecasts.')
-  const references=refs.map(r=>[r.name,elapsed(r.milestones),repo(r),early(r)?.url].filter(Boolean).join(' · '))
+  const note=L('以上是基于相似案例的建议，需要自行执行和记录。前后变化不能证明因果，也不能预测获星数量。','These are suggestions based on peers. Run and log the steps yourself. Timing does not establish causation or predict future stars.')
+  const references=refs.map(r=>{
+   const p=early(r),m=p?.metrics||{}
+   const pair=m.before_6!=null&&m[6]!=null?L('前后各 6h 新增 ','Stars in 6h before / after ')+`+${m.before_6} → +${m[6]}`:''
+   return [r.name,elapsed(r.milestones),repo(r),p?.url,pair].filter(Boolean).join(' · ')
+  })
   if(source&&!refs.some(r=>early(r)===source))references.push(source.url)
   planText=[`HowTheyStar  /  ${title}`,who,stages[stage],target.description, ...tasks.map(([day,text])=>`\n${day}   ${text}`),
     '\n'+L('记录表 · 自行填写','Log · fill in manually'),'UTC  |  URL  |  -6h ★  |  0h ★  |  +6h ★  |  +24h ★','',L('参考项目 · 首星到千星用时 · 原帖','References · Time to 1k · Posts'),...references,'',note].join('\n')
@@ -165,7 +173,7 @@ if(view==='match'){
   const planLink=document.createElement('a')
   planLink.href='#launchPlan'
   planLink.textContent=L('跳到 30 天计划 ↓','Jump to plan ↓')
-  status.append(planLink)
+  status.append(' ',planLink)
   $('savePlan').onclick=()=>{
    const link=document.createElement('a')
    link.href=URL.createObjectURL(new Blob([planText],{type:'text/plain;charset=utf-8'}))
