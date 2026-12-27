@@ -4286,5 +4286,57 @@
         "2020-05-30"
       ]
     }
+  },
+  {
+    "aliases": [
+      "anuraghazra/github-readme-stats"
+    ],
+    "analysis": "当前路径下从首条到千次获星用时 173.9 小时。样本内 2020-07-15 的记录最多，共 268 次。千星前检索到 1 条 HN 帖。首尾两日可能不完整。",
+    "basis": "ClickHouse · anuraghazra/github-readme-stats",
+    "created": "2020-07-09T10:34:22Z",
+    "id": "278335273",
+    "name": "anuraghazra/github-readme-stats",
+    "posts": [
+      {
+        "author": "sidharthv",
+        "metrics": {
+          "24": 273,
+          "6": 78,
+          "before": 636
+        },
+        "source": "HN",
+        "time": 1594793453,
+        "title": "Dynamically Generated GitHub Readme Stats",
+        "url": "https://news.ycombinator.com/item?id=23841894"
+      }
+    ],
+    "summary": ":zap: Dynamically generated stats for your github readmes",
+    "timeline": {
+      "daily": {
+        "2020-07-09": 34,
+        "2020-07-10": 106,
+        "2020-07-11": 65,
+        "2020-07-12": 80,
+        "2020-07-13": 113,
+        "2020-07-14": 171,
+        "2020-07-15": 268,
+        "2020-07-16": 163
+      },
+      "milestones": {
+        "1": "2020-07-09 10:52:14",
+        "10": "2020-07-09 14:51:43",
+        "100": "2020-07-10 11:12:31",
+        "1000": "2020-07-16 16:48:43",
+        "50": "2020-07-10 04:40:07",
+        "500": "2020-07-14 15:35:47"
+      },
+      "records": 1000,
+      "spikes": [
+        "2020-07-09",
+        "2020-07-10",
+        "2020-07-11",
+        "2020-07-12"
+      ]
+    }
   }
 ]
