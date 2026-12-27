@@ -6,7 +6,9 @@
 
 [开源星图](https://zhengqiuyang.github.io/HowTheyStar/index.html?lang=zh) · [千星复盘](https://zhengqiuyang.github.io/HowTheyStar/growth.html?lang=zh) · [曲线对比](https://zhengqiuyang.github.io/HowTheyStar/compare.html?lang=zh) · [文案库](https://zhengqiuyang.github.io/HowTheyStar/posts.html?lang=zh) · [渠道统计](https://zhengqiuyang.github.io/HowTheyStar/channels.html?lang=zh) · [周榜](https://zhengqiuyang.github.io/HowTheyStar/weekly.html?lang=zh) · [潜力预警](https://zhengqiuyang.github.io/HowTheyStar/alerts.html?lang=zh)
 
-在星图中切换建仓、千星和早期传播时间。点星读项目复盘，选择星宿查看同季度的项目，或按月回放一整年。
+按建仓、千星或早期传播时间浏览星图。点星读复盘，点底部项目数查看所选年份已显示的项目，清单按 UTC 季度分组。
+
+星点独立漂移，连线随动，指针移动时有轻微视差。星位和明暗与热度无关。可暂停动效，也可使用系统的减少动态效果设置。
 
 [![2025 千星星图](preview/atlas-zh.jpg)](https://zhengqiuyang.github.io/HowTheyStar/index.html?year=2025&sky=stars&lang=zh)
 

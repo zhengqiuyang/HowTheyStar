@@ -37,8 +37,10 @@ def render(doc, stats, locales, experiment, language):
         tr("一个开源的 GitHub 增长观察站。对照项目早期获星记录与公开发布帖，看看增长从什么时候开始，哪些解释有证据支持。",
            "An open-source observatory for GitHub projects. Compare early star milestones with public posts to see when growth began and which explanations the evidence supports."),
         " · ".join(nav),
-        tr("在星图中切换建仓、千星和早期传播时间。点星读项目复盘，选择星宿查看同季度的项目，或按月回放一整年。",
-           "Explore the sky by creation date, the 1,000th star or early coverage. Pick a star for its story, open a constellation for the quarter, or replay a year month by month."),
+        tr("按建仓、千星或早期传播时间浏览星图。点星读复盘，点底部项目数查看所选年份已显示的项目，清单按 UTC 季度分组。",
+           "Explore the atlas by repository creation, 1,000th star or early coverage. Pick a star for its story. Click the count below the map to browse the selected year’s visible projects by quarter (UTC)."),
+        tr("星点独立漂移，连线随动，指针移动时有轻微视差。星位和明暗与热度无关。可暂停动效，也可使用系统的减少动态效果设置。",
+           "Stars drift independently. Lines follow them, and the view shifts slightly with your pointer. Position and brightness don’t indicate popularity. Pause the animation or use your device’s reduced motion setting."),
         f"[![{tr('2025 千星星图', '2025 star atlas')}](preview/atlas-{language}.jpg)]"
         f"({SITE}index.html?year=2025&sky=stars&lang={language})",
         "**" + " · ".join(counts) + "**",
