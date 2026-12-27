@@ -32,7 +32,7 @@ main{padding-top:46px}
 .home main{padding-top:0}
 #atlas{position:relative;isolation:isolate;color:#fff;width:100vw;left:50%;transform:translateX(-50%);margin-top:-79px;min-height:800px;height:98svh;max-height:1150px;display:flex;flex-direction:column;align-items:center;overflow:clip;padding-top:clamp(107px,13svh,174px);background:#060813}
 html{overflow-x:clip}
-.space{position:absolute;inset:-5px;z-index:-2;pointer-events:none;background:linear-gradient(180deg,#04051236 0%,transparent 48%,transparent 86%,#060813 99%),url(horizon.webp?v=2) center / 100% 100% no-repeat}
+.space{position:absolute;inset:-8px;z-index:-2;pointer-events:none;transform-origin:50% 80%;background:linear-gradient(180deg,#04051236 0%,transparent 48%,transparent 86%,#060813 99%),url(horizon.webp?v=2) center / 100% 100% no-repeat}
 .atlasTitle{text-align:center}
 .atlasKicker{display:flex;align-items:center;justify-content:center;gap:14px;color:var(--gold);font:11px/1.3 Georgia,serif;letter-spacing:.32em}
 .atlasKicker i{height:1px;width:44px;background:linear-gradient(90deg,transparent,#ffdca6aa)}
@@ -131,3 +131,99 @@ dialog .moment{overflow-wrap:anywhere}
  dialog{padding:20px}
 }
 @media(max-width:400px){.utility{gap:13px}.utility .github{display:none}.atlasTitle p{font-size:12px}#years{font-size:11px}.phase{font-size:11px;gap:4px}.brand{font-size:17px}}
+/* Camera controls live outside the draggable surface. */
+#constellations{position:relative;isolation:isolate;overflow:clip;overflow-clip-margin:12px;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
+#constellations .starpoint{touch-action:none;z-index:var(--layer,100)}
+#constellations .starpoint:is(:hover,:focus-visible){z-index:400}
+#constellations.grabbing,#constellations.grabbing *{cursor:grabbing}
+#constellations.distant .starpoint:not(:hover,:focus-visible) span,
+#constellations.grabbing .starpoint:not(.major) span{display:none}
+#constellations.near .middle:not(:hover,:focus-visible) span{display:block;font-size:10px;color:#d7e4ff;max-width:min(120px,22vw)}
+#constellations .starpoint.edgeLeft span{left:0;right:auto}
+#constellations .starpoint.edgeRight span{right:0;left:auto}
+#constellations .starpoint.above span{top:auto;bottom:114%}
+#constellations .starpoint.belowLabel span{top:114%;bottom:auto}
+.lensBar{display:flex;align-items:center;position:absolute;bottom:13%;right:max(4%,calc((100vw - 1620px)/2));border-radius:22px;border:1px solid #bacdff30;color:#e9ebf8;background:#0c122788;padding:3px 5px;backdrop-filter:blur(10px);z-index:1}
+.lensBar button{height:32px;width:33px;display:grid;place-items:center;font:18px Arial}
+.lensBar output{font:12px var(--mono);text-align:center;min-width:43px}
+#resetView{width:39px;border-left:1px solid #ccd0eb29;margin-left:3px}
+#resetView svg{width:16px;height:16px}
+.touchHint{display:none}
+@media(pointer:coarse){.touchHint{display:inline}.desktopHint{display:none}}
+@media(max-width:1070px){
+ .lensBar{right:3%;bottom:2%;padding:1px 2px}
+ .lensBar button{height:30px;width:26px}
+ #resetView{width:30px}
+}
+@media(max-width:760px){
+ .lensBar{right:auto;left:50%;transform:translateX(-50%);bottom:16.6%;border:1px solid #b3c7ff45;backdrop-filter:blur(12px);background:#0b0f24d9}
+ .lensBar button{width:37px;height:33px}
+ #resetView{width:39px}
+ .telescope{height:23%;gap:8px;padding-bottom:1.3vh}
+ #constellations .starpoint span{max-width:30vw}
+ .atlasTitle p{padding-inline:12px;font-size:12px}
+ #constellations.near .middle:not(:hover,:focus-visible) span{display:none}
+}
+@media(max-width:400px){.atlasTitle p{font-size:11px}}
+
+/* The selected star becomes the first point on the timeline. */
+html:has(#journey[open]){overflow:hidden}
+#journey{width:100vw;max-width:none;height:100dvh;max-height:none;margin:0;padding:0;border:0;border-radius:0;background:transparent;overscroll-behavior:contain;color:var(--ink)}
+#journey::backdrop{background:transparent;backdrop-filter:none}
+body:has(#journey[open]) main>:not(#atlas),body:has(#journey[open]) #end{visibility:hidden}
+#journey:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:linear-gradient(180deg,#040713e0,#0609287a 50%,#050816dc),radial-gradient(ellipse at 52% 95%,#3f3580ad,transparent 68%);opacity:var(--approach,0)}
+#atlas.flying #constellations{overflow:visible}
+.atlasTitle,#modes,.lensBar,.telescope,.home #top,.connect,.starpoint span{transition:opacity .35s}
+.flying :is(.atlasTitle,#modes,.lensBar,.telescope,.connect,.starpoint span),body:has(.flying) #top{opacity:0}
+.flying .starpoint:before{display:none}
+.flightPage{position:relative;max-width:1160px;min-height:100%;margin:auto;padding:58px 32px 24px;display:grid;place-items:center}
+#backToSky{position:absolute;top:23px;left:32px;display:flex;align-items:center;gap:11px;font-size:14px;z-index:1;color:var(--gold)}
+#backToSky span{font-size:21px}
+.route{width:100%;text-align:center;opacity:0;transition:opacity .34s ease;visibility:hidden}
+#journey.arrived .route{opacity:1;visibility:visible}
+#journey .plot .pulse{transform-box:view-box}
+#journey .plot text{font-weight:500}
+#journey .plot .pulse path{opacity:.78}
+.journeyTitle{max-width:760px;margin:auto}
+.journeyTitle h2{font:550 clamp(32px,4.1vw,62px)/1.15 var(--serif);letter-spacing:-.025em;color:#fff4dd;margin:10px 0}
+.journeyTitle p{color:#c7cce2;margin:0;font-size:15px;line-height:1.65}
+.orbitPlot{margin:12px auto 2px;width:min(100%,880px)}
+.orbitPlot .plot{max-height:39svh;min-height:140px;overflow:visible}
+.orbitPlot path.star{stroke-dasharray:1;stroke-dashoffset:1}
+@media(prefers-reduced-motion:no-preference){
+ .arrived .orbitPlot .plot circle.star,.arrived .orbitPlot .plot path[fill="url(#fill)"],.arrived .orbitPlot .plot .pulse,.arrived .milestoneStrip button{animation:reveal .34s both;animation-delay:var(--when,1.14s)}
+ .arrived .orbitPlot .plot .pulse{animation:reveal .5s 1.30s both,pulse 4s 1.8s infinite alternate ease-in-out}
+}
+@keyframes reveal{from{opacity:0}to{opacity:1}}
+.arrived .orbitPlot path.star{animation:trace 1.35s linear forwards}
+@keyframes trace{to{stroke-dashoffset:0}}
+.orbitPlot .plot circle.star{cursor:pointer}
+.orbitPlot .plot circle.star.lit{stroke:#fff6c3;fill:#fff;stroke-width:3;filter:drop-shadow(0 0 5px gold)}
+.orbitPlot .plot .pulse{pointer-events:none}
+.milestoneStrip{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));max-width:815px;margin:14px auto 0;border-top:1px solid #c9caf83b}
+.milestoneStrip button{padding:13px 0 6px;border-top:2px solid transparent}
+.milestoneStrip b{font-size:17px;font-weight:600}
+.milestoneStrip span{color:#ffd491;font-size:12px}
+.milestoneStrip small{display:block;color:#bbc1dc;font-size:13px}
+.milestoneStrip [aria-pressed=true]{color:var(--gold);border-color:var(--gold);background:linear-gradient(#e7b9651f,transparent)}
+.stepDate{font:14px var(--mono);color:#ffe1a8;margin:15px auto}
+.sourceLink{font-size:13px;color:#afbad3;display:inline-block}
+.sourceLink span{color:#bdeaff;margin-right:12px}
+.route .detailActions{justify-content:center;gap:24px}
+@media(max-width:760px){
+ .flightPage{padding:64px 5vw 24px;grid-template-columns:minmax(0,1fr)}
+ #backToSky{left:5vw;top:16px}
+ .journeyTitle .eyebrow{font-size:11px}
+ .journeyTitle p{font-size:13px}
+ .orbitPlot .plot{max-height:none}
+ .milestoneStrip{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:12px}
+ .milestoneStrip button{padding:9px 2px}
+ .milestoneStrip b{font-size:15px}
+ .milestoneStrip small{font-size:12px}
+ .stepDate{font-size:12px;margin:13px auto}
+ .sourceLink{font-size:12px}
+ .route .detailActions{gap:17px}
+}
+@media(prefers-reduced-motion:reduce){
+ .orbitPlot path.star{stroke-dashoffset:0}
+}

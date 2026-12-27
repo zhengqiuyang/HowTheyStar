@@ -39,8 +39,8 @@ def render(doc, stats, locales, experiment, language):
         " · ".join(nav),
         tr("按建仓、千星或早期传播时间浏览星图。点星读复盘，点底部项目数查看所选年份已显示的项目，清单按 UTC 季度分组。",
            "Explore the atlas by repository creation, 1,000th star or early coverage. Pick a star for its story. Click the count below the map to browse the selected year’s visible projects by quarter (UTC)."),
-        tr("星点独立漂移，连线随动，指针移动时有轻微视差。星位和明暗与热度无关。可暂停动效，也可使用系统的减少动态效果设置。",
-           "Stars drift independently. Lines follow them, and the view shifts slightly with your pointer. Position and brightness don’t indicate popularity. Pause the animation or use your device’s reduced motion setting."),
+        tr("拖动旋转星图，用滚轮或双指缩放。点击项目星，跟随镜头查看从首星到千星的增长轨迹。按 Esc 或点击「返回星图」回到刚才的视角。星位和明暗与热度无关。",
+           "Drag to orbit, then scroll or pinch to zoom. Select a star to follow its path to 1,000. Press Esc or choose “Back to sky” to return to your previous view. Position and brightness do not indicate popularity."),
         f"[![{tr('2025 千星星图', '2025 star atlas')}](preview/atlas-{language}.jpg)]"
         f"({SITE}index.html?year=2025&sky=stars&lang={language})",
         "**" + " · ".join(counts) + "**",

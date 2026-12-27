@@ -89,7 +89,7 @@ $('search').onclick=()=>{
 }
 document.addEventListener('keydown',e=>{
  if(e.key==='Escape'){toggleMenu(false);document.querySelectorAll('.subnav').forEach(d=>d.open=false)}
- if(e.key==='/'&&!e.target.closest('input,select,textarea')&&!$('dialog').open){e.preventDefault();$('search').click()}
+ if(e.key==='/'&&!$('journey')?.open&&!e.target.closest('input,select,textarea')&&!$('dialog').open){e.preventDefault();$('search').click()}
 })
 function plot(r,hero=false){
  const pts=series(r)

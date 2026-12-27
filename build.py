@@ -61,7 +61,7 @@ def build():
     for filename in ["mark.svg","sky.svg","galaxy.webp","horizon.webp"]:
         (out/filename).write_bytes(Path("web",filename).read_bytes())
     template = Path("web/index.html").read_text(encoding="utf8")
-    for asset in ["style.css","atlas.css","app.js","archive.js","insights.js","atlas.js"]:
+    for asset in ["style.css","atlas.css","app.js","archive.js","insights.js","atlas.js","camera.js"]:
         contents = Path("web",asset).read_bytes()
         (out/asset).write_bytes(contents)
         template = template.replace(asset,asset+"?v="+sha256(contents).hexdigest()[:10])

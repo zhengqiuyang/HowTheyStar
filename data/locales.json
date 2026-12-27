@@ -1,4 +1,8 @@
 {
+  "1000235209": {
+    "en": "An open-source fitness platform for planning workouts, tracking progress and browsing exercises.",
+    "zh": "可制定训练计划、跟踪健身进展和查阅动作库的开源平台。"
+  },
   "1000362065": {
     "en": "Community instructions, agents, skills and settings for GitHub Copilot.",
     "zh": "GitHub Copilot 社区贡献的指令、智能体、技能与配置合集。"
@@ -6,6 +10,14 @@
   "1000524955": {
     "en": "A file listing tool forked from AList.",
     "zh": "从 AList 分支发展而来的文件列表工具。"
+  },
+  "1001452682": {
+    "en": "A language model agent for general software engineering tasks.",
+    "zh": "使用大语言模型处理通用软件工程任务的智能体。"
+  },
+  "1001684671": {
+    "en": "A GPU-accelerated RAW image editor that preserves the original image data.",
+    "zh": "支持 GPU 加速和非破坏性编辑的 RAW 图像编辑器。"
   },
   "1002125012": {
     "en": "A Kanban board for managing coding agents such as Claude Code and Codex.",
@@ -15,6 +27,14 @@
     "en": "Code-first tutorials for taking generative AI agents from prototype to deployment.",
     "zh": "从原型到部署讲解如何用代码构建生成式 AI 智能体。"
   },
+  "1004140701": {
+    "en": "A training framework for scaling reinforcement learning with large language models.",
+    "zh": "面向大规模强化学习的大语言模型训练框架。"
+  },
+  "1004631442": {
+    "en": "A real-time Claude Code usage monitor with forecasts and alerts.",
+    "zh": "实时监测 Claude Code 用量，提供趋势预测和预警。"
+  },
   "1006414368": {
     "en": "An open-source video editor and alternative to CapCut.",
     "zh": "面向视频创作者的开源剪辑工具。"
@@ -22,6 +42,10 @@
   "1006496207": {
     "en": "A framework for configuring Claude Code commands, roles and workflows.",
     "zh": "用专用命令、角色和开发流程扩展 Claude Code 的配置框架。"
+  },
+  "1008373485": {
+    "en": "An open-source web and mobile interface for Claude Code, OpenCode, Cursor CLI and Codex.",
+    "zh": "在手机和浏览器上使用 Claude Code、OpenCode、Cursor CLI 和 Codex 的开源界面。"
   },
   "1008713177": {
     "en": "An open-source coding agent for terminals, IDEs and browsers.",
@@ -35,9 +59,17 @@
     "en": "A Chinese adaptation of the TradingAgents framework for multi-agent trading research.",
     "zh": "面向中文场景的多智能体金融交易研究框架。"
   },
+  "1010318950": {
+    "en": "A compact AI agent written in about 100 lines of code for resolving GitHub issues and assisting in the terminal.",
+    "zh": "用约百行代码实现的智能体，可处理 GitHub 议题并协助命令行操作。"
+  },
   "1011567289": {
     "en": "A foundation model for financial market data.",
     "zh": "面向金融市场数据建模的基础模型。"
+  },
+  "1012480482": {
+    "en": "An introduction to context engineering for AI coding assistants using Claude Code.",
+    "zh": "以 Claude Code 为例介绍如何为 AI 编程助手准备上下文的入门教程。"
   },
   "1013480284": {
     "en": "A registry and CLI for managing Claude Code agents, skills, hooks and settings.",
@@ -47,9 +79,17 @@
     "en": "A chat app that communicates over a Bluetooth mesh.",
     "zh": "通过蓝牙网状网络聊天的应用。"
   },
+  "1016267036": {
+    "en": "An Android chat app that uses a decentralized mesh network.",
+    "zh": "通过去中心化网状网络通信的 Android 聊天应用。"
+  },
   "1016323751": {
     "en": "Extract structured information from free-form text using examples.",
     "zh": "通过示例从非结构化文本中提取结构化信息。"
+  },
+  "1016423859": {
+    "en": "The official release of the Hierarchical Reasoning Model.",
+    "zh": "分层推理模型 HRM 的官方发布版本。"
   },
   "1017201879": {
     "en": "An API for searching cloud storage links across sources and organizing results.",
@@ -59,9 +99,21 @@
     "en": "An MCP server connecting AI agents to security assessment tools.",
     "zh": "通过 MCP 连接智能体和安全评估工具的服务。"
   },
+  "1020533866": {
+    "en": "An open-source general-purpose agent designed for end-to-end tasks.",
+    "zh": "面向实际应用的端到端开源通用智能体。"
+  },
   "1021895365": {
     "en": "Coordinate Claude, Codex and Grok in one app.",
     "zh": "在同一应用中调度 Claude、Codex 与 Grok。"
+  },
+  "1022907328": {
+    "en": "A foundation model for text and audio from Boson AI.",
+    "zh": "Boson AI 开发的文本与音频基础模型。"
+  },
+  "1023406764": {
+    "en": "A tool that turns a Mac trackpad into a weighing scale.",
+    "zh": "将 Mac 触控板用作电子秤的工具。"
   },
   "1024118326": {
     "en": "A platform for building searchable knowledge bases and reasoning agents from documents.",
@@ -71,6 +123,10 @@
     "en": "A community-built personal finance app.",
     "zh": "社区共同开发的个人财务管理应用。"
   },
+  "1025302827": {
+    "en": "A Python and FastAPI customer service system for Xianyu that automates replies, order delivery and reviews.",
+    "zh": "基于 Python 和 FastAPI 的闲鱼客服系统，支持自动回复、发货和评价。"
+  },
   "1025856648": {
     "en": "A marketplace of plugins, agents, skills and commands for coding assistants.",
     "zh": "适用于多种编程助手的插件、智能体、技能与命令目录。"
@@ -78,6 +134,10 @@
   "1027384981": {
     "en": "An agent framework with built-in tools for common tasks.",
     "zh": "为开发智能体提供常用内置功能的运行框架。"
+  },
+  "1027461827": {
+    "en": "An extensible native application launcher for the desktop.",
+    "zh": "可扩展的原生桌面应用启动器。"
   },
   "1027579552": {
     "en": "A family of open models for video generation.",
@@ -99,6 +159,10 @@
     "en": "An MCP connector for Xiaohongshu.",
     "zh": "为小红书提供 MCP 接口的工具。"
   },
+  "1031256025": {
+    "en": "An image generation model that supports complex text rendering and precise image editing.",
+    "zh": "支持复杂文字渲染和精细图像编辑的图像生成基础模型。"
+  },
   "1031912724": {
     "en": "A cross-platform desktop app for managing coding agent settings.",
     "zh": "统一管理多种编程智能体配置的跨平台桌面工具。"
@@ -115,9 +179,25 @@
     "en": "A collaborative workspace for multiple command-line agents.",
     "zh": "集成多种命令行智能体的协作工作台。"
   },
+  "1033873680": {
+    "en": "A research agent designed for complex investigations and forecasting tasks.",
+    "zh": "面向复杂研究和预测任务的深度研究智能体。"
+  },
+  "1034425196": {
+    "en": "A customizable status bar for the Claude Code CLI with themes and Powerline support.",
+    "zh": "可为 Claude Code 命令行自定义状态栏，支持主题和 Powerline 样式。"
+  },
   "1034478597": {
     "en": "A tool for rebuilding websites as React apps.",
     "zh": "将网页重建为 React 应用的工具。"
+  },
+  "1037687477": {
+    "en": "A model for generating long talking videos from still images or existing footage.",
+    "zh": "从图片或视频生成长时间连续说话的人物视频。"
+  },
+  "1040397982": {
+    "en": "Project management skills that coordinate parallel agent work using GitHub Issues and Git worktrees.",
+    "zh": "利用 GitHub Issues 与 Git 工作树安排多个智能体并行开发的项目管理技能。"
   },
   "1042367133": {
     "en": "A toolkit for building software from specifications.",
@@ -135,9 +215,17 @@
     "en": "Capture and compress agent activity to carry context across sessions.",
     "zh": "记录并压缩智能体操作，为后续会话保留上下文。"
   },
+  "1048320382": {
+    "en": "A community-driven platform for building financial applications with multiple agents.",
+    "zh": "由社区推动的金融应用多智能体平台。"
+  },
   "1051763468": {
     "en": "The repository does not describe its purpose.",
     "zh": "仓库未提供用途说明。"
+  },
+  "1051928239": {
+    "en": "A tool for running graphical apps in the terminal.",
+    "zh": "在终端中运行图形界面应用的工具。"
   },
   "1052050442": {
     "en": "A Chinese introduction to the principles and practice of building AI agents.",
@@ -150,6 +238,14 @@
   "1057664813": {
     "en": "A model for multilingual speech synthesis, voice design and voice cloning.",
     "zh": "支持多语言语音合成、音色设计与声音复刻的模型。"
+  },
+  "1060001762": {
+    "en": "An enterprise workflow platform for building AI agents.",
+    "zh": "面向企业的智能体工作流平台，用于构建复杂的 AI 助手。"
+  },
+  "1061458721": {
+    "en": "A curated directory of OpenCode plugins, themes, agents and related projects.",
+    "zh": "精选 OpenCode 插件、主题、智能体和相关项目的资源清单。"
   },
   "1061953414": {
     "en": "A collection of example agent skills from Anthropic.",
@@ -171,6 +267,10 @@
     "en": "An open-source market tracker with live prices and custom alerts.",
     "zh": "跟踪实时行情并设置自定义提醒的开源市场工具。"
   },
+  "1072539730": {
+    "en": "An OCR model that preserves page layouts when reading complex tables, forms and handwriting.",
+    "zh": "可识别复杂表格、表单和手写内容并保留版面结构的 OCR 模型。"
+  },
   "1073224795": {
     "en": "An agent skills framework paired with a software development methodology.",
     "zh": "结合智能体技能框架与软件开发方法的工具集。"
@@ -186,6 +286,10 @@
   "1075431749": {
     "en": "A hands-on guide to building a chat model from scratch.",
     "zh": "演示如何从头构建对话模型的教学项目。"
+  },
+  "1075623312": {
+    "en": "A cross-platform proxy client for application TCP and UDP traffic on desktop and mobile devices.",
+    "zh": "支持在桌面和移动设备上代理应用 TCP 与 UDP 流量的跨平台客户端。"
   },
   "1076426995": {
     "en": "An autonomous agent for financial research.",
@@ -206,6 +310,10 @@
   "1078079172": {
     "en": "A curated collection of Claude skills, tools and workflow resources.",
     "zh": "为 Claude 工作流精选的技能、工具与参考资料。"
+  },
+  "1078319457": {
+    "en": "A tool that converts documentation sites, GitHub repositories and PDFs into Claude skills with conflict detection.",
+    "zh": "将文档网站、GitHub 仓库和 PDF 转换为 Claude 技能，并自动检测内容冲突。"
   },
   "1079084637": {
     "en": "A library of Claude Code skills, agents, plugins and custom commands.",
@@ -315,9 +423,25 @@
     "en": "A coding agent with built-in IDE features.",
     "zh": "集成 IDE 功能的编程智能体。"
   },
+  "1126473386": {
+    "en": "A Claude Code plugin that displays context usage, active tools, running agents and task progress.",
+    "zh": "在 Claude Code 中显示上下文用量、正在运行的工具与智能体和任务进度。"
+  },
+  "1127110039": {
+    "en": "A skill that helps coding agents plan in Markdown files and resume after a context reset.",
+    "zh": "让编程智能体用 Markdown 文件记录计划，在上下文重置后继续任务。"
+  },
   "1128123594": {
     "en": "A context database for agent memory, retrieval and skills.",
     "zh": "统一管理智能体记忆、知识检索与技能的上下文数据库。"
+  },
+  "1129759677": {
+    "en": "An agent loop that works through the items in a product requirements document until all are complete.",
+    "zh": "让智能体循环执行任务，直到完成产品需求文档中的全部条目。"
+  },
+  "1129786550": {
+    "en": "An unofficial Python API and agent skill for Google’s AI notebook.",
+    "zh": "为 Google 的 AI 笔记本提供非官方 Python 接口和智能体技能。"
   },
   "1130564872": {
     "en": "A live dashboard for global events, shipping and geopolitics.",
@@ -335,9 +459,17 @@
     "en": "A browser automation CLI for AI agents.",
     "zh": "面向 AI 智能体的浏览器自动化命令行工具。"
   },
+  "1133207146": {
+    "en": "A collection of agent skills maintained by Jim Liu.",
+    "zh": "宝玉整理的智能体技能合集。"
+  },
   "1133707766": {
     "en": "A shared board for teams managing coding agents.",
     "zh": "在共享看板上协调编程智能体的团队工作台。"
+  },
+  "1134411737": {
+    "en": "A framework for describing and rendering generated user interfaces with JSON.",
+    "zh": "通过 JSON 描述并渲染动态生成的用户界面。"
   },
   "1134543109": {
     "en": "A CLI from Vercel Labs for managing agent skills.",
@@ -347,6 +479,10 @@
     "en": "Marketing skills for copywriting, SEO and conversion analysis.",
     "zh": "覆盖文案、搜索优化和转化分析的营销技能集。"
   },
+  "1135847870": {
+    "en": "A library of agent skills for use with the Stitch MCP server.",
+    "zh": "与 Stitch MCP 服务器配合使用的标准化智能体技能库。"
+  },
   "1136666433": {
     "en": "An editing skill for reducing signs of AI-generated writing.",
     "zh": "帮助改写文本、减少 AI 写作痕迹的技能。"
@@ -354,6 +490,10 @@
   "1137078255": {
     "en": "A knowledge graph that stays in sync with code changes.",
     "zh": "随代码变化自动更新的代码知识图谱。"
+  },
+  "1137212306": {
+    "en": "A Chinese adaptation of Humanizer that helps Claude Code make AI-generated writing sound more natural.",
+    "zh": "中文版 Humanizer 技能，帮助 Claude Code 把生硬的 AI 文案改得更自然。"
   },
   "1137846174": {
     "en": "The recommendation algorithm for the For You feed on X.",
@@ -387,6 +527,10 @@
     "en": "A connector for using free models in coding tools.",
     "zh": "在多种编程工具中接入免费模型的工具。"
   },
+  "1145022970": {
+    "en": "An AI production suite for short dramas and motion comics covering scripts, storyboards, asset management and video generation.",
+    "zh": "用 AI 制作短剧和漫剧，涵盖编剧、分镜、素材管理与视频生成。"
+  },
   "1145786318": {
     "en": "Writing and editing resources for AI research papers.",
     "zh": "面向 AI 研究论文的写作与润色资料。"
@@ -403,6 +547,10 @@
     "en": "Agent skills for software engineering.",
     "zh": "面向软件工程实践的智能体技能集。"
   },
+  "1149707767": {
+    "en": "A lightweight AI assistant for automating routine tasks across a range of devices.",
+    "zh": "可在多种设备上部署的轻量级 AI 助手，用于自动处理日常任务。"
+  },
   "1152014594": {
     "en": "Claude Code skills for technical SEO and structured data checks.",
     "zh": "供 Claude Code 执行技术 SEO 和结构化数据检查的技能。"
@@ -418,6 +566,10 @@
   "1156956890": {
     "en": "Cross-platform infrastructure for personal AI assistants.",
     "zh": "可跨平台部署的个人 AI 助手基础设施。"
+  },
+  "1157171418": {
+    "en": "A language model server for Apple silicon with menu bar controls, continuous batching and SSD caching.",
+    "zh": "从 macOS 菜单栏管理 Apple 芯片上的模型推理服务，支持连续批处理和 SSD 缓存。"
   },
   "1158588224": {
     "en": "Find AI models that fit your hardware.",
@@ -443,6 +595,10 @@
     "en": "Keep tool output locally to conserve agent context space.",
     "zh": "将工具输出保存在本地以节省智能体上下文空间。"
   },
+  "1164832776": {
+    "en": "An OpenClaw orchestration system inspired by imperial China’s administrative structure, with live dashboards and audit logs.",
+    "zh": "借鉴三省六部制来组织 OpenClaw 智能体分工，提供实时面板和审计记录。"
+  },
   "1165277268": {
     "en": "Tools for agents to search and read public social content.",
     "zh": "让智能体搜索和阅读多个社交平台的公开内容。"
@@ -450,6 +606,10 @@
   "1166102148": {
     "en": "A local graph connecting code, documentation and infrastructure.",
     "zh": "在本地用图谱关联代码、文档和基础设施。"
+  },
+  "1166408297": {
+    "en": "A persistent memory layer for AI coding agents across sessions.",
+    "zh": "为 AI 编程智能体提供跨会话持久记忆。"
   },
   "1166506614": {
     "en": "A catalog of agent skills organized by cybersecurity framework.",
@@ -459,13 +619,29 @@
     "en": "Claude Code skills for academic research, writing and revision.",
     "zh": "覆盖学术调研、写作、审阅与修订的 Claude Code 技能。"
   },
+  "1167515091": {
+    "en": "A tool for running a virtual iPhone on a Mac with Apple silicon.",
+    "zh": "在搭载 Apple 芯片的 Mac 上运行虚拟 iPhone。"
+  },
   "1167788341": {
     "en": "Use a dependency graph to select relevant context for code reviews.",
     "zh": "通过代码依赖图筛选代码审查所需的上下文。"
   },
+  "1167965563": {
+    "en": "A system that turns project tasks into autonomous coding jobs running in isolated environments.",
+    "zh": "把项目任务交给编程智能体，在相互隔离的环境中自动完成开发工作。"
+  },
   "1170821064": {
     "en": "An app for managing AI agents at work.",
     "zh": "管理团队工作中所用智能体的应用。"
+  },
+  "1171026502": {
+    "en": "A community-maintained command-line client for Google Workspace APIs.",
+    "zh": "社区维护的 Google Workspace API 命令行客户端。"
+  },
+  "1174369519": {
+    "en": "A Chinese-language library of agent roles for tools such as Claude Code, covering engineering, design and marketing on Chinese platforms.",
+    "zh": "适配 Claude Code 等工具的中文智能体角色合集，涵盖工程、设计及国内平台运营。"
   },
   "1174820787": {
     "en": "Automate nanochat training experiments on a single GPU.",
@@ -482,6 +658,10 @@
   "1177402105": {
     "en": "Create and edit videos with coding agents or a visual studio.",
     "zh": "用 AI 编程工具或可视化工作台制作和剪辑视频。"
+  },
+  "1177608268": {
+    "en": "A collection of Markdown skills for automating machine learning research, from idea discovery to cross-model review.",
+    "zh": "用 Markdown 技能组织机器学习研究，支持探索选题和多模型交叉评审。"
   },
   "1178737655": {
     "en": "An interactive classroom with multiple AI agents.",
@@ -503,6 +683,10 @@
     "en": "A CLI for agents to edit documents, spreadsheets and presentations.",
     "zh": "供智能体读写 Word、Excel 和演示文稿的命令行工具。"
   },
+  "1182547092": {
+    "en": "A toolkit for running agents such as OpenClaw inside NVIDIA OpenShell with managed inference.",
+    "zh": "在 NVIDIA OpenShell 环境中运行 OpenClaw 等智能体并管理模型推理。"
+  },
   "1183888342": {
     "en": "Run multiple bots using existing subscriptions.",
     "zh": "利用现有订阅运行多个自动化助手。"
@@ -511,21 +695,45 @@
     "en": "A course on building and shipping AI applications.",
     "zh": "从零学习 AI 工程、产品开发和发布的教程。"
   },
+  "1191372811": {
+    "en": "The official Lark command-line tool for people and AI agents to access messaging and other services.",
+    "zh": "为用户和 AI 智能体提供消息等飞书功能的官方命令行工具。"
+  },
+  "1195243030": {
+    "en": "A beginner’s guide to harness engineering for AI agents.",
+    "zh": "从基础讲解如何为 AI 智能体搭建运行环境和约束机制的入门教程。"
+  },
   "1196321162": {
     "en": "Use Codex in Claude Code for reviews and task delegation.",
     "zh": "在 Claude Code 里调用 Codex 审查代码或分派任务。"
+  },
+  "1196617276": {
+    "en": "A web interface for using Hermes Agent from a desktop or mobile browser.",
+    "zh": "通过浏览器或手机使用 Hermes Agent 的网页界面。"
   },
   "1197021090": {
     "en": "A Rust exhibit maintained by AI agents.",
     "zh": "用 Rust 构建并由智能体维护的展示项目。"
   },
+  "1197198701": {
+    "en": "A voice cloning and text-to-speech model supporting more than 600 languages.",
+    "zh": "支持 600 多种语言的语音克隆与文本转语音模型。"
+  },
   "1197515131": {
     "en": "Reusable DESIGN.md files based on brand design systems.",
     "zh": "将品牌设计系统整理成可复用的 DESIGN.md 文件。"
   },
+  "1197652028": {
+    "en": "A collection of agent skills for Google products and technologies.",
+    "zh": "面向 Google 产品与技术的智能体技能合集。"
+  },
   "1198306812": {
     "en": "A personal trading agent project.",
     "zh": "个人交易智能体研究项目。"
+  },
+  "1198616956": {
+    "en": "An open agent framework with a built-in personal assistant called Ohmo.",
+    "zh": "内置个人助手 Ohmo 的开源智能体运行框架。"
   },
   "1201173969": {
     "en": "Reduce token usage with shorter responses and tool output.",
@@ -543,6 +751,18 @@
     "en": "A knowledge management tool for OpenClaw and Hermes agents.",
     "zh": "面向 OpenClaw 和 Hermes 的智能体知识管理工具。"
   },
+  "1202599845": {
+    "en": "A collection of agent skills for coordinating multiple models, analyzing storage and writing.",
+    "zh": "数字生命卡兹克分享的智能体技能，涵盖多模型协作、存储分析和写作。"
+  },
+  "1207222725": {
+    "en": "A file format for documenting a visual identity that coding agents can reuse.",
+    "zh": "用 DESIGN.md 文件向编程智能体描述视觉风格的格式规范。"
+  },
+  "1208221543": {
+    "en": "A tool for editing videos with coding agents.",
+    "zh": "使用编程智能体剪辑视频的工具。"
+  },
   "1209343409": {
     "en": "A headless browser for agents and web scraping.",
     "zh": "面向智能体与网页采集的无头浏览器。"
@@ -551,13 +771,29 @@
     "en": "Turn ideas, plans and codebases into interactive diagrams or briefs.",
     "zh": "将想法、计划或代码库转化为交互图或单页说明。"
   },
+  "1211752857": {
+    "en": "A geometric context transformer for streaming 3D reconstruction.",
+    "zh": "使用几何上下文 Transformer 实现流式三维重建的模型。"
+  },
   "1212769188": {
     "en": "Diagram design guidance for coding assistants.",
     "zh": "为多种编程助手提供图解设计方法。"
   },
+  "1213049020": {
+    "en": "A tool that lets coding agents such as Claude Code and Codex use an existing Chrome session.",
+    "zh": "让 Claude Code、Codex 等编程工具使用当前已登录的 Chrome 浏览器。"
+  },
+  "1215145625": {
+    "en": "An agent skill that turns text prompts into web pages, app prototypes, promotional graphics and editable slides.",
+    "zh": "用自然语言生成网页、应用原型、宣传图和可编辑演示文稿的设计技能。"
+  },
   "1217040185": {
     "en": "A unified API for multiple free language model providers.",
     "zh": "统一接入多个免费语言模型服务的 API。"
+  },
+  "1219042200": {
+    "en": "An agent skill for producing magazine and Swiss-style HTML slides, image prompts and social media covers.",
+    "zh": "生成杂志风或瑞士风格 HTML 幻灯片、配图提示词和社交封面的智能体技能。"
   },
   "1219596233": {
     "en": "Skills for scientific writing and research figures.",
@@ -582,6 +818,10 @@
   "1230751102": {
     "en": "An enhancement toolkit for the Codex desktop app.",
     "zh": "改善 Codex 桌面客户端体验的扩展工具。"
+  },
+  "1231148626": {
+    "en": "A local inference engine for DeepSeek 4 Flash and Pro on Metal, CUDA and ROCm.",
+    "zh": "支持 Metal、CUDA 和 ROCm 的 DeepSeek 4 Flash 与 Pro 本地推理引擎。"
   },
   "1238120057": {
     "en": "An ADHD-friendly skill that puts the answer first.",
@@ -1579,21 +1819,57 @@
     "en": "Prebuilt Windows Subsystem for Android packages for Windows 10 and 11.",
     "zh": "面向 Windows 10 和 11 的安卓子系统预构建包。"
   },
+  "586310592": {
+    "en": "A GPU implementation of OpenAI’s Whisper speech recognition model.",
+    "zh": "利用 GPU 运行 OpenAI Whisper 模型，将语音转换为文字。"
+  },
+  "590604203": {
+    "en": "A command-line assistant that uses language models to help with everyday tasks.",
+    "zh": "在命令行中调用大语言模型辅助处理日常任务。"
+  },
   "590669331": {
     "en": "A practical guide to training and tuning deep learning models.",
     "zh": "深度学习模型训练与调参实践手册。"
+  },
+  "591273534": {
+    "en": "A version of Chromium that runs inside a terminal.",
+    "zh": "让 Chromium 浏览器直接在终端内运行。"
   },
   "595893961": {
     "en": "Add conditioning controls to diffusion models.",
     "zh": "为扩散模型添加条件控制的工具。"
   },
+  "596516907": {
+    "en": "A private AI platform for building agents, searching company knowledge and analyzing documents.",
+    "zh": "支持构建智能体、检索企业资料和分析文档的私有 AI 平台。"
+  },
   "599735720": {
     "en": "A proxy management dashboard for multiple users and protocols.",
     "zh": "支持多协议和多用户的代理管理面板。"
   },
+  "600246354": {
+    "en": "A lightweight alternative to Armoury Crate for managing ASUS laptops.",
+    "zh": "面向华硕笔记本的轻量级管理工具，可替代 Armoury Crate。"
+  },
+  "600798098": {
+    "en": "An extension that adds ControlNet support to the Stable Diffusion web interface.",
+    "zh": "为 Stable Diffusion 网页界面添加 ControlNet 功能的扩展。"
+  },
+  "601044104": {
+    "en": "A collection of deep learning models for time series analysis.",
+    "zh": "汇集多种深度学习模型，用于时间序列分析。"
+  },
   "603049672": {
     "en": "A curated collection of large language model resources.",
     "zh": "大语言模型精选资料集。"
+  },
+  "604791960": {
+    "en": "An AI tool that generates room redesigns from uploaded photos.",
+    "zh": "根据上传的房间照片生成 AI 室内设计效果图。"
+  },
+  "605531164": {
+    "en": "A toast notification component for React apps.",
+    "zh": "在 React 应用中显示短暂通知的组件。"
   },
   "606244443": {
     "en": "Build customized, smaller Windows 11 images.",
@@ -1603,6 +1879,26 @@
     "en": "A toolkit for integrating language models into applications.",
     "zh": "将大语言模型集成到应用程序的开发工具包。"
   },
+  "607441698": {
+    "en": "An open-source embedded retrieval library for multimodal AI applications.",
+    "zh": "为多模态 AI 应用提供嵌入式检索能力的开源库。"
+  },
+  "608660982": {
+    "en": "A graphical interface for ChatGPT and other models with document Q&A, web search and agents.",
+    "zh": "集成 ChatGPT 等模型的图形界面，支持文件问答、联网检索和智能体。"
+  },
+  "608896930": {
+    "en": "A multi-model command-line tool for interactive chat, retrieval-augmented generation and agents.",
+    "zh": "在命令行中使用多种大模型，支持交互对话、检索增强生成和智能体。"
+  },
+  "609517170": {
+    "en": "An interface for chatting with multiple AI assistants in one place.",
+    "zh": "在同一个界面中与多个 AI 聊天机器人对话。"
+  },
+  "611591640": {
+    "en": "The official implementation of Grounding DINO for open-set object detection.",
+    "zh": "开放集目标检测模型 Grounding DINO 的官方实现。"
+  },
   "611618121": {
     "en": "A directory of third-party ChatGPT mirror sites.",
     "zh": "汇集第三方 ChatGPT 镜像站点的目录。"
@@ -1611,17 +1907,41 @@
     "en": "Code and documentation for training Stanford Alpaca and generating data.",
     "zh": "斯坦福 Alpaca 模型训练与数据生成代码和文档。"
   },
+  "613010835": {
+    "en": "An open-source electronic signature platform for signing documents online.",
+    "zh": "用于在线签署文档的开源电子签名平台。"
+  },
+  "613591358": {
+    "en": "A toolkit for instruction-tuning LLaMA with LoRA on consumer hardware.",
+    "zh": "在消费级硬件上使用 LoRA 对 LLaMA 进行指令微调。"
+  },
+  "614325365": {
+    "en": "Chinese-language LLaMA and Alpaca models with tools for local training and deployment on CPUs or GPUs.",
+    "zh": "提供中文版 LLaMA 和 Alpaca 模型，支持在本地 CPU 或 GPU 上训练和部署。"
+  },
   "615882673": {
     "en": "A platform for training, serving and evaluating language models.",
     "zh": "用于训练、部署和评估语言模型的平台。"
+  },
+  "617868717": {
+    "en": "Python bindings for llama.cpp.",
+    "zh": "在 Python 中调用 llama.cpp 的接口库。"
   },
   "618058471": {
     "en": "An image segmentation model that selects objects from interactive prompts.",
     "zh": "通过交互提示对图像中的物体进行分割。"
   },
+  "618511002": {
+    "en": "A large language model trained on the Databricks Machine Learning Platform.",
+    "zh": "在 Databricks 机器学习平台上训练的大语言模型。"
+  },
   "619521008": {
     "en": "A web interface for training voice conversion models.",
     "zh": "通过网页界面训练声音转换模型。"
+  },
+  "619885280": {
+    "en": "Source code for Twitter’s recommendation algorithm.",
+    "zh": "Twitter 推荐算法的源代码。"
   },
   "619959033": {
     "en": "Run large language models on local devices.",
@@ -1643,9 +1963,17 @@
     "en": "A GPT-4 tutoring prompt for personalized learning.",
     "zh": "自定义个性化学习体验的 GPT-4 家教提示词。"
   },
+  "622352364": {
+    "en": "A command-line tool for accessing large language models.",
+    "zh": "通过命令行调用大语言模型的工具。"
+  },
   "622737738": {
     "en": "An experimental AI agent project called BabyAGI.",
     "zh": "BabyAGI 智能体实验项目。"
+  },
+  "624249899": {
+    "en": "A toolkit combining Grounding DINO, Segment Anything and other models for object detection, segmentation and image generation.",
+    "zh": "整合 Grounding DINO、Segment Anything 等模型，实现自动目标检测、分割和图像生成。"
   },
   "624994625": {
     "en": "A generative audio model driven by text prompts.",
@@ -1655,6 +1983,10 @@
     "en": "A collaborative workspace for agent workflows and retrieval-augmented apps.",
     "zh": "协作构建智能体工作流与检索增强应用的平台。"
   },
+  "627561173": {
+    "en": "An inference engine for running large language models in the browser.",
+    "zh": "在浏览器内运行大语言模型的推理引擎。"
+  },
   "628419800": {
     "en": "Source code for the MiniGPT-4 and MiniGPT-v2 multimodal models.",
     "zh": "MiniGPT-4 与 MiniGPT-v2 多模态模型源码。"
@@ -1662,6 +1994,10 @@
   "629102662": {
     "en": "Research on visual instruction tuning for language assistants.",
     "zh": "面向视觉语言助手的指令微调研究。"
+  },
+  "630023030": {
+    "en": "The StableLM family of language models from Stability AI.",
+    "zh": "Stability AI 开发的 StableLM 语言模型系列。"
   },
   "630141866": {
     "en": "A model for generating 3D objects from text or images.",
@@ -1679,6 +2015,22 @@
     "en": "A model deployment engine based on machine learning compilation.",
     "zh": "通过机器学习编译技术跨平台部署大模型。"
   },
+  "636693030": {
+    "en": "Sample code and notebooks for building generative AI applications with Gemini on Google Cloud.",
+    "zh": "在 Google Cloud 上使用 Gemini 开发生成式 AI 应用的示例代码与笔记本。"
+  },
+  "639346169": {
+    "en": "QLoRA, a method for efficiently fine-tuning quantized language models.",
+    "zh": "面向量化大语言模型的高效微调方法 QLoRA。"
+  },
+  "640161038": {
+    "en": "A library for embedding a coding agent in an application.",
+    "zh": "将编程智能体嵌入应用程序的开发库。"
+  },
+  "640182997": {
+    "en": "An open-source framework for building, managing and running autonomous AI agents.",
+    "zh": "帮助开发者构建、管理和运行自主 AI 智能体的开源框架。"
+  },
   "642323624": {
     "en": "The official implementation of DragGAN for interactive image editing.",
     "zh": "DragGAN 交互式图像编辑研究的官方实现。"
@@ -1686,6 +2038,10 @@
   "642497346": {
     "en": "An AI engineering platform for observability, evaluations and prompt management.",
     "zh": "包含智能体观测、评估和提示词管理的 AI 工程平台。"
+  },
+  "642608852": {
+    "en": "A project for training and evaluating language models on function calls.",
+    "zh": "用于训练和评估大语言模型函数调用能力的项目。"
   },
   "644235905": {
     "en": "Chinese resources on language model fundamentals, engineering and deployment.",
@@ -1707,6 +2063,10 @@
     "en": "A deep learning library for audio processing and generation.",
     "zh": "用深度学习处理和生成音频的工具库。"
   },
+  "654930782": {
+    "en": "The official implementation of AnimateDiff for animation generation.",
+    "zh": "用于生成动画的 AnimateDiff 官方实现。"
+  },
   "655099582": {
     "en": "A language model course with roadmaps and Colab notebooks.",
     "zh": "包含学习路线和 Colab 笔记本的大语言模型课程。"
@@ -1714,6 +2074,14 @@
   "655459367": {
     "en": "A directory of autonomous AI agents.",
     "zh": "自主 AI 智能体项目清单。"
+  },
+  "655550654": {
+    "en": "A 30-day AWS curriculum for DevOps engineers with projects, slides and interview questions.",
+    "zh": "面向 DevOps 工程师的 30 天 AWS 学习资料，包含项目、演示文稿和面试题。"
+  },
+  "656264456": {
+    "en": "A Java library with a unified API for building language model applications on the JVM.",
+    "zh": "在 JVM 上开发大语言模型应用的 Java 库，为多种模型提供统一接口。"
   },
   "656933936": {
     "en": "Generative models published by Stability AI.",
@@ -1727,6 +2095,10 @@
     "en": "An open-source platform for creating, filling and signing documents.",
     "zh": "创建、填写和签署电子文档的开源平台。"
   },
+  "661954287": {
+    "en": "A tool for designing prompts for GPT models.",
+    "zh": "辅助设计 GPT 提示词的工具。"
+  },
   "662028682": {
     "en": "A reference implementation of 3D Gaussian splatting for real-time radiance field rendering.",
     "zh": "使用三维高斯泼溅进行实时辐射场渲染的参考实现。"
@@ -1734,6 +2106,22 @@
   "663900193": {
     "en": "A terminal file manager built with asynchronous I/O in Rust.",
     "zh": "基于 Rust 异步输入输出的终端文件管理器。"
+  },
+  "666931247": {
+    "en": "An open-source starter kit for customizing a virtual town where AI characters live and chat.",
+    "zh": "用于搭建和定制虚拟小镇的开源模板，AI 角色可在其中生活和交谈。"
+  },
+  "667019519": {
+    "en": "A drawer component for React applications.",
+    "zh": "用于 React 应用的抽屉式面板组件。"
+  },
+  "667354736": {
+    "en": "A livestream recorder that monitors and records multiple channels on platforms including Douyin and TikTok.",
+    "zh": "支持抖音、TikTok 等平台的直播录制工具，可循环监测和同时录制多个直播间。"
+  },
+  "669601481": {
+    "en": "A self-hosted offline chatbot with support for Llama 2 and Code Llama.",
+    "zh": "可离线自行部署的聊天助手，支持 Llama 2 和 Code Llama。"
   },
   "669686044": {
     "en": "Llama 2 inference implemented in a single C file.",
@@ -1763,6 +2151,10 @@
     "en": "A modern replacement for the ls command.",
     "zh": "现代化的 ls 命令替代工具。"
   },
+  "673596675": {
+    "en": "A toolkit for information retrieval and retrieval-augmented language models.",
+    "zh": "面向信息检索与检索增强语言模型的项目。"
+  },
   "674733901": {
     "en": "A directory of proxy service reviews.",
     "zh": "网络代理服务评测目录。"
@@ -1774,6 +2166,10 @@
   "678526156": {
     "en": "A Python notebook that automatically updates dependent cells when code changes.",
     "zh": "修改代码后能自动更新依赖单元格的 Python 笔记本。"
+  },
+  "679219059": {
+    "en": "A tool for extracting links and collecting posts from Xiaohongshu.",
+    "zh": "用于提取小红书链接和收集笔记内容的工具。"
   },
   "679237742": {
     "en": "An AI assistant for software development.",
@@ -1794,6 +2190,10 @@
   "683892956": {
     "en": "Coordinate language model agents on development tasks.",
     "zh": "让多个语言模型智能体协作完成开发任务。"
+  },
+  "684031003": {
+    "en": "An open-source enterprise platform for building and managing AI apps with agents, workflows and retrieval-augmented generation.",
+    "zh": "集成智能体、工作流和检索增强生成的开源企业 AI 应用开发与管理平台。"
   },
   "693342566": {
     "en": "An illustrated introduction to system design.",
@@ -1899,6 +2299,10 @@
     "en": "A question-answering tool for user-provided materials.",
     "zh": "基于用户资料进行问答的工具。"
   },
+  "739479026": {
+    "en": "A cross-platform desktop client for sing-box built with Wails and Vue 3.",
+    "zh": "使用 Wails 和 Vue 3 构建的跨平台 sing-box 桌面客户端。"
+  },
   "740303686": {
     "en": "A serving framework for language and multimodal models.",
     "zh": "面向大语言模型与多模态模型的推理服务框架。"
@@ -1907,9 +2311,41 @@
     "en": "An extension repository for Mihon and its variants.",
     "zh": "收录 Mihon 及衍生应用的扩展。"
   },
+  "741625310": {
+    "en": "A graphical debugger for multiple native user-mode processes.",
+    "zh": "支持同时调试多个用户态原生进程的图形调试器。"
+  },
+  "741759862": {
+    "en": "A game-like way to practice English through full-sentence typing, dictation and active recall.",
+    "zh": "通过整句打字、听写和主动回忆练习英语，采用游戏化学习方式。"
+  },
+  "743116659": {
+    "en": "A browser interface for generating images with Stable Diffusion.",
+    "zh": "在浏览器中操作 Stable Diffusion 生成图像的界面。"
+  },
   "743140652": {
     "en": "Run Windows in a Docker container.",
     "zh": "在 Docker 容器中运行 Windows。"
+  },
+  "745600812": {
+    "en": "A configuration language with built-in validation and developer tools.",
+    "zh": "用代码编写配置的语言，提供配置校验和配套开发工具。"
+  },
+  "746244845": {
+    "en": "A script for submitting web pages to Google for indexing.",
+    "zh": "用于向 Google 提交网站页面以供收录的脚本。"
+  },
+  "746430967": {
+    "en": "A foundation model trained on large unlabeled datasets to estimate depth from a single image.",
+    "zh": "利用大规模无标注数据训练的单目深度估计基础模型。"
+  },
+  "748674684": {
+    "en": "A family of agents that interact with graphical user interfaces.",
+    "zh": "一系列能与图形用户界面交互的智能体。"
+  },
+  "749703336": {
+    "en": "A family of compact language models for on-device use.",
+    "zh": "一系列面向终端设备的小型语言模型。"
   },
   "751008707": {
     "en": "Automate YouTube Shorts production with MoviePy.",
@@ -1923,6 +2359,10 @@
     "en": "Generative AI research updates, interview resources and notebooks.",
     "zh": "生成式 AI 研究进展、面试资料与实践笔记本合集。"
   },
+  "754064451": {
+    "en": "A model that reconstructs 3D objects from a single image.",
+    "zh": "从单张图像快速重建三维物体。"
+  },
   "756289095": {
     "en": "A project for automating online business tasks.",
     "zh": "将线上业务任务自动化的项目。"
@@ -1931,21 +2371,53 @@
     "en": "A lightweight C++ inference engine for Gemma models.",
     "zh": "运行 Gemma 模型的轻量级 C++ 推理实现。"
   },
+  "758581331": {
+    "en": "A minimal implementation of byte pair encoding, a common algorithm for language model tokenization.",
+    "zh": "用精简代码演示大语言模型分词常用的字节对编码算法。"
+  },
+  "759338070": {
+    "en": "An implementation of YOLOv9, an object detection model trained with programmable gradient information.",
+    "zh": "YOLOv9 论文的代码实现，展示如何用可编程梯度信息训练目标检测模型。"
+  },
   "759893102": {
     "en": "An embeddable PostgreSQL database with reactive bindings.",
     "zh": "支持实时响应式绑定的嵌入式 PostgreSQL。"
+  },
+  "760022246": {
+    "en": "A text-to-speech library from MyShell supporting Chinese, English, Japanese, Korean, Spanish and French.",
+    "zh": "MyShell 开发的语音合成库，支持中、英、日、韩、西、法六种语言。"
   },
   "760231710": {
     "en": "An open-source video generation project.",
     "zh": "面向视频创作的开源生成模型项目。"
   },
+  "760482259": {
+    "en": "A community effort to reproduce OpenAI’s Sora text-to-video model.",
+    "zh": "由社区协作探索如何复现 OpenAI 的 Sora 文生视频模型。"
+  },
+  "763774926": {
+    "en": "A fast, configurable inference engine for large language models.",
+    "zh": "提供灵活配置的大语言模型推理引擎。"
+  },
+  "763842651": {
+    "en": "An open-source platform for building financial applications with language model agents.",
+    "zh": "使用大语言模型构建金融应用的开源智能体平台。"
+  },
   "764723738": {
     "en": "Automate browser workflows with AI.",
     "zh": "利用 AI 自动执行浏览器工作流。"
   },
+  "765553099": {
+    "en": "Customizable firmware for Flipper devices.",
+    "zh": "面向 Flipper 设备的可定制固件。"
+  },
   "766341786": {
     "en": "A self-hosted desktop environment for the web.",
     "zh": "可自托管的开源网页桌面环境。"
+  },
+  "769564277": {
+    "en": "A command-line tool that packages a codebase and its directory tree into one prompt with templates and token counts.",
+    "zh": "将代码库和目录结构整合为一条模型提示词，支持模板和词元计数。"
   },
   "770153867": {
     "en": "Generate HD short videos from a topic or keyword.",
@@ -1967,9 +2439,17 @@
     "en": "Describe an interface in words and preview it live.",
     "zh": "用文字描述用户界面并实时预览结果。"
   },
+  "774497032": {
+    "en": "A Python framework for building AI agent teams that can run in messaging apps, on a schedule or offline.",
+    "zh": "用 Python 构建 AI 智能体团队，可接入聊天平台、定时执行或离线运行。"
+  },
   "774650660": {
     "en": "An open-source platform for managing and launching games.",
     "zh": "开源游戏管理与启动平台。"
+  },
+  "774716772": {
+    "en": "An open-source tool for building online forms.",
+    "zh": "用于创建在线表单的开源工具。"
   },
   "775250190": {
     "en": "An open-source agent for software engineering.",
@@ -1983,9 +2463,29 @@
     "en": "A system for researching topics and generating long-form reports with citations.",
     "zh": "自动调研主题并撰写带引文长篇报告的知识整理系统。"
   },
+  "776916297": {
+    "en": "A self-hosted alternative to Google Timeline for reviewing personal location history.",
+    "zh": "可自行部署的位置历史记录工具，用于回顾个人出行轨迹。"
+  },
   "778556932": {
     "en": "The Zen web browser for desktop.",
     "zh": "Zen 桌面网页浏览器。"
+  },
+  "778774319": {
+    "en": "An e-book reader with AI assistance and support for multiple file formats.",
+    "zh": "支持多种电子书格式并集成 AI 辅助功能的阅读器。"
+  },
+  "780522250": {
+    "en": "The official implementation of visual autoregressive modeling for generating images one scale at a time.",
+    "zh": "视觉自回归建模论文的官方代码，展示如何按尺度逐步生成图像。"
+  },
+  "782362080": {
+    "en": "A local search aggregator that uses multiple language models to answer questions without requiring a GPU.",
+    "zh": "在本地聚合搜索结果并调用多种大模型生成答案，无需 GPU。"
+  },
+  "782539945": {
+    "en": "An AI search engine with a generative user interface.",
+    "zh": "使用生成式界面呈现结果的 AI 搜索引擎。"
   },
   "783124783": {
     "en": "A curated list of Cloudflare tools, projects, guides and blogs.",
@@ -1999,9 +2499,21 @@
     "en": "A C and CUDA implementation for training language models.",
     "zh": "使用 C 和 CUDA 训练语言模型的实现。"
   },
+  "784546140": {
+    "en": "A service that converts web pages into model-friendly input by adding a prefix to their URLs.",
+    "zh": "通过给网址添加前缀，将网页转成适合大模型处理的内容。"
+  },
   "788847937": {
     "en": "An open-source platform for deploying and hosting applications.",
     "zh": "用于部署和托管应用的开源平台。"
+  },
+  "789538509": {
+    "en": "A portable SQLite extension for vector search.",
+    "zh": "为 SQLite 添加向量搜索功能的跨平台扩展。"
+  },
+  "789761983": {
+    "en": "A lightweight screen recorder for macOS built on ScreenCaptureKit.",
+    "zh": "基于 ScreenCaptureKit 开发的轻量级 macOS 录屏工具。"
   },
   "790044051": {
     "en": "A family of language models built on a mixture-of-experts architecture.",
@@ -2023,6 +2535,10 @@
     "en": "A foundation model for time-series forecasting.",
     "zh": "用于时间序列预测的基础模型。"
   },
+  "797246647": {
+    "en": "A tool for changing the lighting in images.",
+    "zh": "用于调整图像光照效果的工具。"
+  },
   "798049841": {
     "en": "An anime player with custom sources, scrolling comments and live upscaling.",
     "zh": "支持自定义来源、弹幕与实时超分辨率的番剧应用。"
@@ -2035,6 +2551,22 @@
     "en": "A guide to implementing Llama 3 one matrix multiplication at a time.",
     "zh": "从矩阵运算开始逐步实现 Llama 3 的教程。"
   },
+  "804788522": {
+    "en": "The YOLOv10 model for real-time end-to-end object detection.",
+    "zh": "用于实时端到端目标检测的 YOLOv10 模型。"
+  },
+  "806285077": {
+    "en": "An API client that runs in the terminal.",
+    "zh": "直接在终端中使用的 API 客户端。"
+  },
+  "806879762": {
+    "en": "A collection of animated shadcn/ui components built with Tailwind CSS and Motion.",
+    "zh": "使用 Tailwind CSS 和 Motion 构建的 shadcn/ui 动效组件库。"
+  },
+  "807619678": {
+    "en": "Omost, a project for AI-assisted image generation.",
+    "zh": "辅助生成图像的 Omost 项目。"
+  },
   "808045485": {
     "en": "An independently developed web browser.",
     "zh": "独立开发的网页浏览器。"
@@ -2043,9 +2575,29 @@
     "en": "Run macOS in a Docker container.",
     "zh": "在 Docker 容器中运行 macOS。"
   },
+  "810449821": {
+    "en": "A parser that prepares documents and multimedia for use with generative AI frameworks.",
+    "zh": "将文档和多媒体内容解析成适合生成式 AI 框架使用的数据。"
+  },
+  "813932983": {
+    "en": "A model that uses hierarchical visual synthesis to animate portraits from audio.",
+    "zh": "使用音频驱动静态人像生成动画的分层视觉合成模型。"
+  },
+  "814827405": {
+    "en": "The second version of Depth Anything, a foundation model for estimating depth from a single image.",
+    "zh": "用单张图像估算场景深度的第二代 Depth Anything 基础模型。"
+  },
+  "816422401": {
+    "en": "A continuation of HomeBox for cataloging and organizing household belongings.",
+    "zh": "延续 HomeBox 项目的家庭物品登记与整理系统。"
+  },
   "819554665": {
     "en": "Tools for running AI models on local hardware.",
     "zh": "在本地硬件上运行 AI 模型的工具。"
+  },
+  "820927427": {
+    "en": "A toolkit for extracting content from PDF documents.",
+    "zh": "用于从 PDF 文档中提取内容的工具集。"
   },
   "821372392": {
     "en": "Official code for the book Hands-On Large Language Models.",
@@ -2054,6 +2606,14 @@
   "822044840": {
     "en": "A textbook on the foundations of large language models.",
     "zh": "介绍大语言模型基础知识的教材。"
+  },
+  "822506242": {
+    "en": "A Spanish-language JavaScript course for beginners with video lessons and coding exercises.",
+    "zh": "面向初学者的西班牙语 JavaScript 课程，包含视频讲解和编程练习。"
+  },
+  "823738767": {
+    "en": "An open-source kit of customizable components for building animated interfaces.",
+    "zh": "用于构建动态界面的可定制开源组件库。"
   },
   "825187044": {
     "en": "A file download manager and accelerator.",
@@ -2067,9 +2627,33 @@
     "en": "Examples of advanced retrieval-augmented generation techniques.",
     "zh": "汇集多种进阶检索增强生成技术的实践示例。"
   },
+  "829042475": {
+    "en": "A framework-independent tool for adding drag-to-swap interactions to existing layouts.",
+    "zh": "不依赖特定前端框架，为现有布局添加拖拽交换位置功能。"
+  },
+  "831066597": {
+    "en": "An open-source serverless file host on Cloudflare for image hosting and personal cloud storage.",
+    "zh": "构建于 Cloudflare 的开源无服务器文件托管系统，可用作图床和个人网盘。"
+  },
+  "831872524": {
+    "en": "A tool that uses vision models for optical character recognition and document extraction.",
+    "zh": "使用视觉模型识别文字并提取文档内容。"
+  },
   "832452447": {
     "en": "Test user interfaces end to end with natural language.",
     "zh": "用自然语言描述界面操作并执行端到端测试。"
+  },
+  "833453356": {
+    "en": "An open-source alternative to Claude Artifacts built with Llama 3.1 405B.",
+    "zh": "基于 Llama 3.1 405B 构建的开源 Claude Artifacts 替代工具。"
+  },
+  "834688418": {
+    "en": "A framework that coordinates multiple language model agents for web search.",
+    "zh": "使用多个大语言模型智能体协作完成网页搜索的框架。"
+  },
+  "835271295": {
+    "en": "A fork of Sunshine for streaming at the client device’s native resolution.",
+    "zh": "从 Sunshine 分支发展而来的串流工具，支持按客户端原生分辨率传输画面。"
   },
   "836642963": {
     "en": "Official inference code for FLUX.1 models.",
@@ -2098,6 +2682,10 @@
   "841376583": {
     "en": "A research project exploring automated scientific discovery.",
     "zh": "探索科学研究自动化的 AI 项目。"
+  },
+  "844738531": {
+    "en": "A backend for AI-built apps with authentication, permissions, storage and presence.",
+    "zh": "为 AI 辅助开发的应用提供身份验证、权限、存储和在线状态等后端功能。"
   },
   "850267588": {
     "en": "A real-time voice and multimodal interaction system for ESP32 hardware.",
@@ -2231,6 +2819,14 @@
     "en": "A web interface for running AI agents.",
     "zh": "在浏览器里运行智能体的图形界面。"
   },
+  "915054134": {
+    "en": "Kokoro is an 82-million-parameter text-to-speech model.",
+    "zh": "Kokoro 是一个拥有 8200 万参数的文本转语音模型。"
+  },
+  "915128177": {
+    "en": "A Linux desktop shell with smooth animated transitions.",
+    "zh": "为 Linux 桌面提供带动态过渡效果的图形界面。"
+  },
   "916009087": {
     "en": "Manage a team of agents in a shared group chat.",
     "zh": "在同一群聊中协作管理智能体团队。"
@@ -2238,6 +2834,10 @@
   "916105685": {
     "en": "A utility for customizing and optimizing Windows.",
     "zh": "自定义和优化 Windows 使用体验的应用。"
+  },
+  "916662373": {
+    "en": "A tool that turns e-books into audiobooks.",
+    "zh": "把电子书转换成有声读物。"
   },
   "917868934": {
     "en": "Course materials for the Hugging Face Agents Course.",
@@ -2247,9 +2847,25 @@
     "en": "A family of reasoning models from DeepSeek.",
     "zh": "DeepSeek 发布的推理模型系列。"
   },
+  "920152532": {
+    "en": "A minimal reproduction of the DeepSeek R1-Zero training approach.",
+    "zh": "用精简代码复现 DeepSeek R1-Zero 的训练方法。"
+  },
+  "920995232": {
+    "en": "A music generation system with symbolic planning, zero-shot covers and agent-assisted editing.",
+    "zh": "通过符号化编曲规划、零样本翻唱和智能体编辑生成音乐。"
+  },
+  "920995405": {
+    "en": "Free, open-source enterprise resource planning software.",
+    "zh": "免费开源的企业资源规划系统。"
+  },
   "921777121": {
     "en": "An open research project reproducing DeepSeek-R1.",
     "zh": "公开复现 DeepSeek-R1 的研究项目。"
+  },
+  "926087200": {
+    "en": "A backend for managing Xiaozhi ESP32 devices.",
+    "zh": "为小智 ESP32 设备提供后端控制服务。"
   },
   "926861272": {
     "en": "A research assistant that iterates over searches, sources and analysis.",
@@ -2259,9 +2875,17 @@
     "en": "A controllable zero-shot text-to-speech system.",
     "zh": "可控制的零样本文本转语音系统。"
   },
+  "928318862": {
+    "en": "A no-code framework for automatically building agents powered by language models.",
+    "zh": "用零代码方式自动构建大语言模型智能体。"
+  },
   "929121414": {
     "en": "A tool for building repeatable workflows for AI coding.",
     "zh": "为 AI 编程任务构建可重复执行流程的工具。"
+  },
+  "929868765": {
+    "en": "A research tool that combines multiple search engines with local or cloud language models.",
+    "zh": "让本地或云端大模型结合多个搜索引擎开展专题研究。"
   },
   "931352845": {
     "en": "An assistant for refining AI prompts.",
@@ -2271,9 +2895,25 @@
     "en": "An MCP server that supplies Figma layout data to coding agents.",
     "zh": "通过 MCP 为编程智能体提供 Figma 布局信息。"
   },
+  "932038801": {
+    "en": "A library of efficient GPU kernels for basic linear algebra operations.",
+    "zh": "面向 GPU 的高性能基础线性代数运算内核库。"
+  },
+  "933928679": {
+    "en": "A communication library for expert-parallel workloads.",
+    "zh": "用于专家并行计算的高效通信库。"
+  },
+  "933963452": {
+    "en": "An extensible framework for building visual AI workflows with a canvas, forms and variables.",
+    "zh": "用画布、表单和变量等内置组件开发可视化 AI 工作流。"
+  },
   "935604638": {
     "en": "A local autonomous agent for web browsing and coding.",
     "zh": "在本地运行、支持浏览网页与编写代码的自主智能体。"
+  },
+  "936473202": {
+    "en": "Efficient kernels for multi-head latent attention.",
+    "zh": "用于多头潜在注意力机制的高效计算内核。"
   },
   "937253475": {
     "en": "An AI coding assistant for the terminal.",
@@ -2283,6 +2923,10 @@
     "en": "A project exploring ways to earn income with AI.",
     "zh": "探索 AI 辅助创收的项目。"
   },
+  "938453471": {
+    "en": "Inference code for the Spark-TTS text-to-speech model.",
+    "zh": "运行 Spark-TTS 文本转语音模型的推理代码。"
+  },
   "938468965": {
     "en": "Manage agent model routing and tool use locally.",
     "zh": "在本地管理智能体的模型路由和工具调用。"
@@ -2291,9 +2935,29 @@
     "en": "Open video generation models from the Wan family.",
     "zh": "万相系列开放视频生成模型。"
   },
+  "939470275": {
+    "en": "A model for generating conversational speech.",
+    "zh": "面向对话场景的语音生成模型。"
+  },
+  "940018401": {
+    "en": "A distributed file system designed for high-performance AI training and inference.",
+    "zh": "为 AI 训练和推理工作负载设计的高性能分布式文件系统。"
+  },
+  "940076402": {
+    "en": "A tool that extracts the main content of web pages as Markdown.",
+    "zh": "提取网页正文并转换为 Markdown 格式。"
+  },
   "942114501": {
     "en": "Research into multi-agent collaboration for real-world task automation.",
     "zh": "面向实际工作自动化的多智能体协作研究。"
+  },
+  "942312530": {
+    "en": "An incremental processing engine for agents working on long-running tasks.",
+    "zh": "为执行长期任务的智能体提供增量处理能力。"
+  },
+  "942497635": {
+    "en": "A framework for building cross-platform apps with web technologies.",
+    "zh": "让 Web 开发者使用熟悉的技术构建跨平台应用。"
   },
   "942837343": {
     "en": "An AI task manager for multiple development environments.",
@@ -2307,6 +2971,14 @@
     "en": "A catalog of AI tool system prompts and model information.",
     "zh": "整理多种 AI 工具的系统提示词与模型信息。"
   },
+  "944976593": {
+    "en": "A library that exposes FastAPI endpoints as MCP tools with authentication.",
+    "zh": "将 FastAPI 接口发布为支持身份验证的 MCP 工具。"
+  },
+  "945605057": {
+    "en": "A terminal tool for managing multiple AI agents such as Claude Code, Codex and OpenCode.",
+    "zh": "在终端中统一管理 Claude Code、Codex、OpenCode 等多个智能体。"
+  },
   "946087422": {
     "en": "An open-source platform for agent-assisted software engineering.",
     "zh": "支持智能体协作的开源软件开发平台。"
@@ -2315,17 +2987,41 @@
     "en": "A Python SDK for building and coordinating AI agents.",
     "zh": "用于构建和协调智能体的 Python SDK。"
   },
+  "948174507": {
+    "en": "A visual editor for creating shadcn/ui component themes without writing code.",
+    "zh": "无需编写代码即可为 shadcn/ui 组件设计主题的可视化编辑器。"
+  },
+  "948663423": {
+    "en": "An AI support bot for Xianyu sellers that handles replies and price negotiations using the conversation history.",
+    "zh": "面向闲鱼卖家的 AI 客服机器人，可根据对话上下文自动回复和议价。"
+  },
   "950140488": {
     "en": "Inspect incoming HTTP requests to reduce crawler traffic.",
     "zh": "通过检查 HTTP 请求减轻自动爬虫负载。"
+  },
+  "951534260": {
+    "en": "Roboflow’s architecture for real-time object detection and segmentation, designed for fine-tuning.",
+    "zh": "Roboflow 开发的实时目标检测与分割模型架构，便于针对特定任务微调。"
+  },
+  "952238700": {
+    "en": "A collection of open-source MCP servers for AWS services.",
+    "zh": "用于连接 AWS 服务的开源 MCP 服务器合集。"
   },
   "952688112": {
     "en": "An MCP server for browser automation with Playwright.",
     "zh": "通过 MCP 使用 Playwright 的浏览器自动化服务。"
   },
+  "953335676": {
+    "en": "An MCP server for Ghidra.",
+    "zh": "为 Ghidra 提供 MCP 接口的服务器。"
+  },
   "953683578": {
     "en": "An MCP toolkit for semantic code retrieval and editing.",
     "zh": "为编程智能体提供语义检索与代码编辑的 MCP 工具集。"
+  },
+  "954963562": {
+    "en": "A reverse engineering assistant that connects IDA Pro to language models through MCP.",
+    "zh": "通过 MCP 将 IDA Pro 与语言模型连接的逆向工程助手。"
   },
   "955620917": {
     "en": "A platform that supplies current development documentation to AI agents.",
@@ -2335,6 +3031,14 @@
     "en": "A cross-platform interactive desktop pet.",
     "zh": "可互动的跨平台桌面宠物。"
   },
+  "956472076": {
+    "en": "A full-stack framework for building MCP apps for ChatGPT and Claude and MCP servers for AI agents.",
+    "zh": "开发适用于 ChatGPT 和 Claude 的 MCP 应用，以及供智能体调用的 MCP 服务器的全栈框架。"
+  },
+  "956657893": {
+    "en": "An MCP server that lets AI agents operate iOS and Android apps on real or simulated devices.",
+    "zh": "让 AI 智能体通过 MCP 操作真机或模拟器上的 iOS 和 Android 应用。"
+  },
   "957658915": {
     "en": "Design principles for production language model applications.",
     "zh": "讨论可投入生产使用的语言模型应用设计原则。"
@@ -2343,17 +3047,113 @@
     "en": "A Python toolkit for developing and deploying AI agents.",
     "zh": "用于开发和部署智能体的 Python 工具包。"
   },
+  "959473422": {
+    "en": "A Pocket Flow project that turns a codebase into a tutorial.",
+    "zh": "使用 Pocket Flow 把代码库转换成学习教程。"
+  },
+  "959682770": {
+    "en": "Source code for Gumroad, a platform where creators sell products online.",
+    "zh": "用于创作者在线销售产品的 Gumroad 平台源码。"
+  },
   "961357433": {
     "en": "A video website project with Docker deployment support.",
     "zh": "支持 Docker 部署的影视网站项目。"
+  },
+  "965159463": {
+    "en": "A toolkit for generating video with diffusion models.",
+    "zh": "用于生成视频的扩散模型工具。"
   },
   "965415649": {
     "en": "A coding agent that runs in the terminal.",
     "zh": "可在终端运行的编程智能体。"
   },
+  "966153123": {
+    "en": "A Mihomo client for iOS, macOS, Android, Windows and Linux.",
+    "zh": "支持 iOS、macOS、Android、Windows 和 Linux 的 Mihomo 客户端。"
+  },
+  "967530387": {
+    "en": "An AI agent development platform built on an open-source TypeScript framework.",
+    "zh": "基于开源 TypeScript 框架的 AI 智能体开发平台。"
+  },
+  "967738751": {
+    "en": "An open-source language learning tool that combines AI translation with vocabulary flashcards.",
+    "zh": "陪读蛙是一款结合 AI 翻译和单词闪卡的开源语言学习工具。"
+  },
+  "969010919": {
+    "en": "A text-to-speech model that synthesizes conversational dialogue in a single pass.",
+    "zh": "可一次合成自然对话的文本转语音模型。"
+  },
+  "974186260": {
+    "en": "An AI monitor that aggregates platform feeds and RSS to track trends and send alerts.",
+    "zh": "聚合多个平台和 RSS 信息源，用 AI 筛选热点、监测舆情并发送提醒。"
+  },
+  "975318071": {
+    "en": "An AI tool that generates wikis for GitHub, GitLab and Bitbucket repositories.",
+    "zh": "用 AI 为 GitHub、GitLab 和 Bitbucket 代码仓库生成维基文档。"
+  },
   "976731654": {
     "en": "A Python type checker and language server written in Rust.",
     "zh": "用 Rust 实现的 Python 类型检查器和语言服务器。"
+  },
+  "978331188": {
+    "en": "An experimental agent that works across the browser and the local file system.",
+    "zh": "可以在浏览器和本地文件系统之间协作处理任务的实验性智能体。"
+  },
+  "979115477": {
+    "en": "A framework that uses sandboxes, memory, tools and subagents for long-running research, coding and creative tasks.",
+    "zh": "借助沙箱、记忆、工具和子智能体执行长期研究、编程和创作任务的框架。"
+  },
+  "979392131": {
+    "en": "A protocol for connecting users and AI agents in frontend applications.",
+    "zh": "定义前端应用中用户与 AI 智能体如何交互的协议。"
+  },
+  "982517950": {
+    "en": "An MCP server that lets agents interact with the Windows desktop.",
+    "zh": "让智能体通过 MCP 操作 Windows 桌面的服务器。"
+  },
+  "983345476": {
+    "en": "A collection of automation workflows gathered from n8n’s website and other sources.",
+    "zh": "从 n8n 官网等来源收集的自动化工作流合集。"
+  },
+  "984133376": {
+    "en": "An open-source platform for documentation, FAQs and blogs with AI writing, Q&A and search.",
+    "zh": "用于搭建文档、常见问题库和博客的开源系统，支持 AI 写作、问答与搜索。"
+  },
+  "985326979": {
+    "en": "A Windows interface for configuring FFmpeg encoding settings, compressing videos and converting formats.",
+    "zh": "为 Windows 用户提供 FFmpeg 图形界面，可设置编码参数、压缩视频和转换格式。"
+  },
+  "986421638": {
+    "en": "A GitHub Action for running Claude Code in workflows.",
+    "zh": "在 GitHub Actions 工作流中运行 Claude Code 的组件。"
+  },
+  "987975584": {
+    "en": "An open-source agent that handles coding tasks asynchronously.",
+    "zh": "支持异步执行编程任务的开源智能体。"
+  },
+  "988337333": {
+    "en": "A starter project for building full-stack agent applications with Gemini 2.5 and LangGraph.",
+    "zh": "演示如何使用 Gemini 2.5 和 LangGraph 构建全栈智能体应用的入门项目。"
+  },
+  "992765044": {
+    "en": "A Swift package for running Linux containers on macOS.",
+    "zh": "在 macOS 上运行 Linux 容器的 Swift 软件包。"
+  },
+  "993475914": {
+    "en": "A Swift tool for creating and running Linux containers in lightweight virtual machines on a Mac.",
+    "zh": "在 Mac 上借助轻量虚拟机创建和运行 Linux 容器的 Swift 工具。"
+  },
+  "997220241": {
+    "en": "An integrated framework for building retrieval-augmented generation applications.",
+    "zh": "用于搭建检索增强生成应用的一体化框架。"
+  },
+  "997890921": {
+    "en": "An MCP server that lets assistants such as Claude and ChatGPT build, edit, validate and debug n8n workflows.",
+    "zh": "让 Claude、ChatGPT 等助手通过 MCP 创建、编辑、验证和调试 n8n 工作流。"
+  },
+  "998796026": {
+    "en": "An MCP server built as a Chrome extension that makes browser features available to AI assistants.",
+    "zh": "基于 Chrome 扩展的 MCP 服务器，让 AI 助手使用浏览器功能。"
   },
   "999686447": {
     "en": "The Copilot Chat extension for Visual Studio Code.",

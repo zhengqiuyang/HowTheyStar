@@ -8,11 +8,11 @@ An open-source observatory for GitHub projects. Compare early star milestones wi
 
 Explore the atlas by repository creation, 1,000th star or early coverage. Pick a star for its story. Click the count below the map to browse the selected year’s visible projects by quarter (UTC).
 
-Stars drift independently. Lines follow them, and the view shifts slightly with your pointer. Position and brightness don’t indicate popularity. Pause the animation or use your device’s reduced motion setting.
+Drag to orbit, then scroll or pinch to zoom. Select a star to follow its path to 1,000. Press Esc or choose “Back to sky” to return to your previous view. Position and brightness do not indicate popularity.
 
 [![2025 star atlas](preview/atlas-en.jpg)](https://zhengqiuyang.github.io/HowTheyStar/index.html?year=2025&sky=stars&lang=en)
 
-**590 project profiles · 543 first-1,000 cases · 447 launch posts**
+**790 project profiles · 743 first-1,000 cases · 492 launch posts**
 
 ## Latest digest · 2026-12-26 UTC
 
