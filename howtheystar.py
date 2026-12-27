@@ -251,29 +251,52 @@ def timeline(times):
                             if n <= len(times)})
 
 
-def match_repo(link, names):
+def identify_repo(link, index):
+    """Require a real GitHub link with literal owner/repo path boundaries."""
+    if not isinstance(link, str) or len(link) > 1024 or any(c.isspace() for c in link):
+        return None
     try:
-        parsed = url.urlsplit(link or "")
-        path = "/".join(parsed.path.strip("/").split("/")[:2]).removesuffix(".git")
-        return (parsed.hostname in {"github.com","www.github.com"} and
-                path.lower() in {n.lower() for n in names})
+        parsed = url.urlsplit(link)
     except ValueError:
-        return False
+        return None
+    if (parsed.scheme not in {"http", "https"} or
+            parsed.netloc.lower() not in {"github.com", "www.github.com"}):
+        return None
+    parts = parsed.path[1:].rstrip("/").split("/")
+    if len(parts) < 2 or any(s in {"", ".", ".."} for s in parts) or "\\" in link or "%" in parsed.path:
+        return None
+    key = "/".join(parts[:2]).lower()
+    if key not in index:
+        key = key.removesuffix(".git")
+    row = index.get(key)
+    if not row:
+        return None
+    if key != row["name"].lower():
+        return row, "github_alias"
+    return row, "github_subpath" if len(parts) > 2 else "github_repo"
+
+
+def match_repo(link, names):
+    return identify_repo(link, {n.lower(): {"name": n} for n in names}) is not None
 
 
 def hn(row):
     posts = {}
-    for name in list(dict.fromkeys([row["name"]] + row["aliases"]))[:3]:
+    paths = list(dict.fromkeys([row["name"]] + row["aliases"]))
+    index = {name.lower(): row for name in paths}
+    for name in paths[:3]:
         params = dict(query="github.com/"+name, tags="story",
                       restrictSearchableAttributes="url", hitsPerPage=100)
         hits = fetch(HN + url.urlencode(params), timeout=12)["hits"]
         for hit in hits:
-            if not match_repo(hit.get("url"), row["aliases"]):
+            match = identify_repo(hit.get("url"), index)
+            if not match:
                 continue
             key = hit["objectID"]
             if str(key).isdigit() and hit["created_at_i"] >= epoch(row["created"]):
                 posts[key] = dict(source="HN", title=hit["title"] or name,
                                   author=hit["author"], time=hit["created_at_i"],
+                                  linked_url=hit["url"], match_basis=match[1],
                                   url="https://news.ycombinator.com/item?id="+str(key))
     return sorted(posts.values(), key=lambda p:p["time"])[:5]
 

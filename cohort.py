@@ -43,6 +43,7 @@ def stories(rows):
             continue
         if len(result[path])<5:
             result[path].append(dict(source="HN",title=title[:160],author=author,time=int(t),
+                                     linked_url=link,match_basis="github_repo",
                                      url="https://news.ycombinator.com/item?id="+str(int(key))))
     return result
 

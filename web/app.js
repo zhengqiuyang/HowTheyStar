@@ -46,7 +46,9 @@ function icon(id){return `<svg class="icon" viewBox="0 0 24 24" aria-hidden="tru
 const nav=[
  ['index','home','每日发现','Discover'],['weekly','weekly','每周榜单','Weekly ranking'],['alerts','alerts','潜力预警','Watchlist'],
  ['growth','growth','千星案例','First 1,000'],['compare','compare','曲线对比','Compare'],['posts','posts','宣传文案库','Launch library'],['channels','channels','渠道统计','Channels'],
+ ['match','search','找相似项目','Find peers'],['evidence','growth','传播证据','Evidence'],
  ['experiment','experiment','公开实验','Open experiment']]
+const matchUrl=r=>'match.html?repo='+encodeURIComponent(r.name)
 const current=nav.find(([key])=>key===(view||'index'))
 const caption=current?L(current[2],current[3]):payload.latest.name
 document.title=(view?caption:L('开源星图','Star atlas'))+' · HowTheyStar'
@@ -57,12 +59,12 @@ const navlink=(key,txt)=>{
 const navgroup=(title,keys)=>`<details class="subnav"><summary ${keys.includes(view)?'class="active"':''}>${title}</summary><div>${keys.map(key=>navlink(key)).join('')}</div></details>`
 if(!view)document.body.classList.add('home')
 $('top').innerHTML=`<a class="brand" href="index.html"><img src="mark.svg" width="39" alt="">HowTheyStar</a>
-<nav id="nav">${navlink('index',L('星图','Star atlas'))}<a href="index.html#today">${L('每日发现','Daily')}</a>${navlink('growth')}${navlink('compare')}
-${navgroup(L('传播研究','Launches'),['posts','channels'])}${navgroup(L('趋势','Trends'),['weekly','alerts'])}${navlink('experiment')}</nav>
+<nav id="nav">${navlink('index',L('星图','Star atlas'))}<a href="index.html#today">${L('每日发现','Daily')}</a>${navlink('growth')}${navlink('match')}
+${navgroup(L('传播研究','Launches'),['evidence','posts','channels'])}${navgroup(L('趋势','Trends'),['compare','weekly','alerts'])}${navlink('experiment')}</nav>
 <div class="utility"><button class="search" id="search" aria-label="${L('搜索项目','Search projects')}" title="${L('搜索项目','Search')}  /">${icon('search')}</button><button id="lang">${icon('globe')} ${L('EN','中文')}</button>
 <a class="github" href="${gh}" target="_blank" rel="noopener" aria-label="GitHub"><svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .7a11.5 11.5 0 0 0-3.64 22.41c.58.1.78-.25.78-.56v-2.13c-3.2.69-3.86-1.36-3.86-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.69 1.25 3.35.95.11-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.25.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.84 1.18 3.09 0 4.43-2.69 5.4-5.26 5.69.42.36.78 1.06.78 2.14v3.18c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .7"/></svg></a>
 <button id="menu" aria-controls="nav" aria-expanded="false" aria-label="${L('导航','Navigation')}">${icon('menu')}</button></div>`
-$('end').innerHTML=`<span>HowTheyStar　·　v0.7　·　${dates[0]} UTC</span><button id="guide">${L('数据说明','Methodology')}</button><a href="alerts.xml">${L('订阅预警','Alert feed')}</a><a href="${gh}/blob/main/GUIDE.md">${L('数据来源','Sources')} ↗</a>`
+$('end').innerHTML=`<span>HowTheyStar　·　v0.8　·　${dates[0]} UTC</span><button id="guide">${L('数据说明','Methodology')}</button><a href="alerts.xml">${L('订阅预警','Alert feed')}</a><a href="${gh}/blob/main/GUIDE.md">${L('数据来源','Sources')} ↗</a>`
 $('lang').onclick=()=>{const u=new URL(location.href);u.searchParams.set('lang',L('en','zh'));location.assign(u.href)}
 try{localStorage.setItem('lang',L('zh','en'))}catch{}
 function toggleMenu(show){

@@ -5,10 +5,19 @@ function frame(label,title,desc){
 }
 function postCard(p){
  const m=p.metrics||{}
+ const basis={
+  github_repo:L('仓库链接','Repository URL'),github_subpath:L('仓库子路径','Repository subpage'),
+  github_alias:L('历史仓库地址','Former repository URL'),github_pages:L('项目页面','Project page'),
+  project_site:L('项目官网','Project website')
+ }
+ const attribution=p.announcement?L('官方公告链接','Announcement link'):basis[p.match_basis]
+ const note=p.source==='Release'?L('版本公告','Release'):attribution||L('公开记录','Public record')
  const facts=[6,24,72].filter(h=>m[h]!=null).map(h=>h+'h +'+num(m[h]))
  return `<article class="paper post"><div class="line"><b class="tag">${esc(p.source)}</b><small>${p.excerpt?L('节选 · ID 推算 ','Excerpt · estimated '):''}${stamp(p.time)} UTC</small></div>
+ <small>${esc(note)}${p.source!=='Release'?L(' · 未确认作者首发',' · Author launch unconfirmed'):''}</small>
  <h3><a href="${safe(p.url)}" target="_blank" rel="noopener">${esc(p.title)} ↗</a></h3>
  <small>${esc(p.author||L('未标明作者','Unknown author'))}${p.id?' · <a href="'+jump(p)+'">'+esc(p.name)+'</a>':''}</small>
+ ${p.linked_url&&safe(p.linked_url)!=='#'?`<small><a href="${safe(p.linked_url)}" target="_blank" rel="noopener noreferrer">${L('原帖指向的 GitHub 页面','GitHub page linked in the post')} ↗</a></small>`:''}
  ${p.announcement?`<small><a href="${safe(p.announcement)}" target="_blank" rel="noopener">${L('原帖引用的官方公告','Official announcement linked in the post')} ↗</a></small>`:''}
  <div class="line"><span class="muted">${m.before!=null?L('帖前 ','Before ')+m.before+' ★　':''}${facts.join('　')}</span>
  ${p.excerpt||['HN','Bluesky'].includes(p.source)?'<button class="copy" data-text="'+esc(p.title)+'">'+L('复制文案','Copy text')+'</button>':''}</div></article>`
@@ -33,6 +42,7 @@ if(view==='weekly'){
 }
 if(view==='growth'){
  const root=frame(L('增长研究 / 案例档案','RESEARCH / ARCHIVE'),L('从首星到千星','The first 1,000 stars'),L('以第一条可见记录为起点，比较不同项目跨越里程碑的节奏。改名、取消和缺档会影响结果。','Explore the pace from the first observed star to the thousandth. Renames, unstars and archive gaps can affect timing.'))
+ document.querySelector('.mast').insertAdjacentHTML('beforeend',`<div class="actions"><a class="tag" href="evidence.html">${L('核对传播证据','Review evidence')} ↗</a><a href="compare.html">${L('曲线对比','Compare')} ↗</a></div>`)
  const reviews=payload.reviews
  function span(r){const m=r.milestones;return m['1000']?Date.parse(m['1000'].replace(' ','T')+'Z')-Date.parse(m['1'].replace(' ','T')+'Z'):Infinity}
  root.innerHTML=`<div class="toolbar"><input type="search" id="caseInput" placeholder="${L('搜索名称、作者、用途','Name, author or use case')}"><select id="scope" aria-label="${L('覆盖','Coverage')}"><option>${L('千星案例','Complete')} (${stats.cases})</option><option>${L('历史不足','Partial')} (${reviews.length-stats.cases})</option></select><select id="pace" aria-label="${L('排序','Order')}"><option>${L('最快破千','Fastest')}</option><option>${L('最近破千','Most recent')}</option><option>A – Z</option></select></div><div id="cases"></div>`
@@ -57,7 +67,7 @@ if(view==='posts'){
 if(view==='project'){
  const {latest:r,curve:c,posts,leads,study,days,research}=payload
  const root=frame(esc(r.name.split('/')[0])+' / '+L('项目档案','PROFILE'),name(r),intro(r))
- document.querySelector('.mast').insertAdjacentHTML('beforeend',`<div class="actions"><a href="${repo(r)}" class="primary" target="_blank" rel="noopener">GitHub ↗</a><button class="copy" data-text="${esc(location.href)}">${L('复制档案链接','Copy profile link')}</button>${r.stars!=null?`<small>★ ${num(r.stars)} · ${num(r.forks)} forks · ${esc(r.snapshot?.slice(0,10))}</small>`:''}<small>${esc(r.language||'')} ${esc(r.license==='未确认'?'':r.license)}</small></div>`)
+ document.querySelector('.mast').insertAdjacentHTML('beforeend',`<div class="actions"><a href="${matchUrl(r)}" class="primary">${L('找相似项目','Find peers')} ${icon('arrow')}</a><a href="${repo(r)}" target="_blank" rel="noopener">GitHub ↗</a><button class="copy" data-text="${esc(location.href)}">${L('复制档案链接','Copy profile link')}</button>${r.stars!=null?`<small>★ ${num(r.stars)} · ${num(r.forks)} forks · ${esc(r.snapshot?.slice(0,10))}</small>`:''}<small>${esc(r.language||'')} ${esc(r.license==='未确认'?'':r.license)}</small></div>`)
  const m=c?.timeline.milestones||{}
  const daily=Object.entries(c?.timeline.daily||{}).sort()
  const peak=Math.max(1,...daily.map(d=>d[1]))

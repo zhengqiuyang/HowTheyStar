@@ -151,7 +151,7 @@ if(!view){
      <div class="stepDate" aria-live="polite"></div>
      ${post?`<a class="sourceLink" href="${safe(post.url)}" target="_blank" rel="noopener">
        <span>${esc(post.source)} · ${L('最早收录','First indexed')} ↗</span> ${stamp(post.time)} UTC</a>`:''}
-     <div class="actions detailActions"><a class="primary" id="explore" href="${jump(r)}">${L('阅读增长复盘','Read case study')} ${icon('arrow')}</a><a href="compare.html?id=${r.id}">${L('曲线对比','Compare')} ↗</a></div>
+     <div class="actions detailActions"><a class="primary" id="explore" href="${jump(r)}">${L('阅读增长复盘','Read case study')} ${icon('arrow')}</a><a href="${matchUrl(r)}">${L('找相似项目','Find peers')} ↗</a><a href="compare.html?id=${r.id}">${L('曲线对比','Compare')} ↗</a></div>
     </div></div>`
   const dots=journey.querySelectorAll('.plot circle.star')
   const steps=journey.querySelectorAll('[data-step]')

@@ -4,7 +4,9 @@
 
 一个开源的 GitHub 增长观察站。对照项目早期获星记录与公开发布帖，看看增长从什么时候开始，哪些解释有证据支持。
 
-[开源星图](https://zhengqiuyang.github.io/HowTheyStar/index.html?lang=zh) · [千星复盘](https://zhengqiuyang.github.io/HowTheyStar/growth.html?lang=zh) · [曲线对比](https://zhengqiuyang.github.io/HowTheyStar/compare.html?lang=zh) · [文案库](https://zhengqiuyang.github.io/HowTheyStar/posts.html?lang=zh) · [渠道统计](https://zhengqiuyang.github.io/HowTheyStar/channels.html?lang=zh) · [周榜](https://zhengqiuyang.github.io/HowTheyStar/weekly.html?lang=zh) · [潜力预警](https://zhengqiuyang.github.io/HowTheyStar/alerts.html?lang=zh)
+[开源星图](https://zhengqiuyang.github.io/HowTheyStar/index.html?lang=zh) · [找相似项目](https://zhengqiuyang.github.io/HowTheyStar/match.html?lang=zh) · [传播证据](https://zhengqiuyang.github.io/HowTheyStar/evidence.html?lang=zh) · [千星复盘](https://zhengqiuyang.github.io/HowTheyStar/growth.html?lang=zh) · [曲线对比](https://zhengqiuyang.github.io/HowTheyStar/compare.html?lang=zh) · [文案库](https://zhengqiuyang.github.io/HowTheyStar/posts.html?lang=zh) · [渠道统计](https://zhengqiuyang.github.io/HowTheyStar/channels.html?lang=zh) · [周榜](https://zhengqiuyang.github.io/HowTheyStar/weekly.html?lang=zh) · [潜力预警](https://zhengqiuyang.github.io/HowTheyStar/alerts.html?lang=zh)
+
+输入项目用途或已收录的仓库地址，比较相似项目、早期帖子和获星节奏，导出 30 天试验计划。匹配在浏览器内完成，只有主动读取新仓库时才会请求 GitHub 的公开资料。
 
 按建仓、千星或早期传播时间浏览星图。点星读复盘，点底部项目数查看所选年份已显示的项目，清单按 UTC 季度分组。
 
@@ -12,7 +14,7 @@
 
 [![2025 千星星图](preview/atlas-zh.jpg)](https://zhengqiuyang.github.io/HowTheyStar/index.html?year=2025&sky=stars&lang=zh)
 
-**790 个项目档案 · 743 个千星案例 · 493 条传播文案**
+**790 个项目档案 · 743 个千星案例 · 567 条传播文案**
 
 ## 最新日报 · 2026-12-26 UTC
 

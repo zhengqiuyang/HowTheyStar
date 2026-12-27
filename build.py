@@ -61,10 +61,19 @@ def build():
     for filename in ["mark.svg","sky.svg","galaxy.webp","horizon.webp"]:
         (out/filename).write_bytes(Path("web",filename).read_bytes())
     template = Path("web/index.html").read_text(encoding="utf8")
-    for asset in ["style.css","atlas.css","app.js","archive.js","insights.js","atlas.js","camera.js"]:
+    extras = {
+        "match": ("workbench.css", "match.js", "workbench.js"),
+        "evidence": ("evidence.css", "evidence.js"),
+        "project": ("poster.js",),
+    }
+    assets = {}
+    for asset in ["style.css","atlas.css","app.js","archive.js","insights.js","atlas.js","camera.js",
+                  *(name for bundle in extras.values() for name in bundle)]:
+
         contents = Path("web",asset).read_bytes()
         (out/asset).write_bytes(contents)
-        template = template.replace(asset,asset+"?v="+sha256(contents).hexdigest()[:10])
+        assets[asset] = asset+"?v="+sha256(contents).hexdigest()[:10]
+        template = template.replace(asset, assets[asset])
     docs = [json.loads(p.read_text(encoding="utf8")) for p in sorted(Path("data").glob("????-??-??.json"),reverse=True)]
     dates = [d["date"] for d in docs]
     assert dates and len(set(dates))==len(dates)
@@ -90,7 +99,14 @@ def build():
     template=template.replace("catalog.js","catalog.js?v="+sha256(catalog_js.encode()).hexdigest()[:10])
     def save(filename, data, title):
         raw = json.dumps(dict(data,dates=dates,stats=stats),ensure_ascii=False).replace("<",r"\u003c")
-        page = template.replace("SKY_DATA", "" if "view" in data else atlas_tag).replace("HowTheyStar · 开源增长观察",escape(title)+" · HowTheyStar").replace("REPORT_JSON",raw)
+        view=data.get("view")
+        source = atlas_tag if view is None else ""
+        if view in ("match", "evidence"):
+            source = atlas_tag+'<script>payload.rows=SKY</script>'
+        css = "".join(f'<link rel="stylesheet" href="{assets[f]}">' for f in extras.get(view,()) if f.endswith(".css"))
+        scripts = "".join(f'<script src="{assets[f]}"></script>' for f in extras.get(view,()) if f.endswith(".js"))
+        page = template.replace("SKY_DATA",source).replace("PAGE_STYLE",css).replace("PAGE_SCRIPT",scripts)
+        page = page.replace("HowTheyStar · 开源增长观察",escape(title)+" · HowTheyStar").replace("REPORT_JSON",raw)
         (out/(filename+".html")).write_text(page,encoding="utf8")
     for doc in docs:
         assert doc["projects"]
@@ -116,6 +132,11 @@ def build():
         assert key.isdigit()
         track["research"]=analyze(track,cohort)
         save("project-"+key,dict(view="project",**track),track["latest"]["name"])
+    complete_ids = {r["id"] for r in full}
+    others = [dict(id=key, name=t["latest"]["name"], i18n=t["latest"]["i18n"],
+                   language=t["latest"].get("language")) for key,t in projects.items() if key not in complete_ids]
+    save("match",dict(view="match",other=others),"找相似项目")
+    save("evidence",dict(view="evidence"),"传播证据")
     save("weekly",dict(view="weekly",weeks=weeks),"每周榜单")
     save("posts",dict(view="posts",posts=posts),"宣传文案库")
     save("growth",dict(view="growth",reviews=reviews),"千星复盘")

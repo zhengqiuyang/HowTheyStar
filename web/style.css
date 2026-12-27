@@ -149,7 +149,7 @@ a.row>.total:before{content:"★";font-size:12px;color:#fcd68e;margin-right:5px}
 .mast h1{font-size:clamp(30px,3vw,45px)}
 .mast p{max-width:760px}
 .mast{position:relative;isolation:isolate}
-.mast:before{content:"";position:absolute;inset:-36px -3% -12px 25%;z-index:-1;background:url(galaxy.webp) center 45%/cover;mask-image:radial-gradient(ellipse at 77% 37%,black,transparent 65%);opacity:.55}
+.mast:before{content:"";position:absolute;inset:-36px -2% -12px 25%;z-index:-1;background:url(galaxy.webp) center 45%/cover;mask-image:radial-gradient(ellipse at 77% 37%,black,transparent 65%);opacity:.55}
 .case{background:linear-gradient(122deg,#161a2d99,transparent 80%),var(--panel)}
 .case h3{color:var(--ink)}
 .steps b.done{border-top-width:1px;position:relative}

@@ -25,12 +25,11 @@ def candidate(name):
         p["metrics"]=h.measure(times,p["time"])
     curve=h.timeline(times)
     peak=max(curve["daily"],key=curve["daily"].get)
-    early=sum(p["source"]!="Release" and p["time"]<=times[-1] for p in posts)
     elapsed=(times[-1]-times[0])/3600
     desc=info["description"] or name
     row.update(summary=desc[:230],timeline=curve,basis="ClickHouse · "+name,
                posts=sorted(posts,key=lambda p:p["time"]),
-               analysis=f"当前路径下从首条到千次获星用时 {elapsed:.1f} 小时。样本内 {peak} 的记录最多，共 {curve['daily'][peak]} 次。千星前检索到 {early} 条 HN 帖。首尾两日可能不完整。")
+               analysis=f"当前路径下从首条到千次获星用时 {elapsed:.1f} 小时。样本内 {peak} 的记录最多，共 {curve['daily'][peak]} 次。首尾两日可能不完整。")
     return row
 
 

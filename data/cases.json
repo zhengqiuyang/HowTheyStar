@@ -56,7 +56,8 @@
         "author": "jmorgan",
         "metrics": {
           "6": 155,
-          "before": 270
+          "before": 270,
+          "before_6": 20
         },
         "source": "HN",
         "time": 1689869204,
@@ -146,7 +147,8 @@
       {
         "author": "Handy-Man",
         "metrics": {
-          "before": 217
+          "before": 217,
+          "before_6": 47
         },
         "source": "HN",
         "time": 1734112923,
@@ -343,7 +345,8 @@
         "metrics": {
           "24": 72,
           "6": 16,
-          "before": 885
+          "before": 885,
+          "before_6": 2
         },
         "source": "X",
         "time": 1716999991,
@@ -419,7 +422,8 @@
         "metrics": {
           "24": 349,
           "6": 189,
-          "before": 73
+          "before": 73,
+          "before_6": 49
         },
         "source": "LinkedIn",
         "time": 1723717312,
@@ -724,7 +728,8 @@
         "metrics": {
           "24": 740,
           "6": 120,
-          "before": 19
+          "before": 19,
+          "before_6": 15
         },
         "source": "HN",
         "time": 1708522988,
@@ -736,7 +741,8 @@
         "metrics": {
           "24": 635,
           "6": 276,
-          "before": 215
+          "before": 215,
+          "before_6": 147
         },
         "source": "HN",
         "time": 1708552122,
@@ -747,7 +753,8 @@
         "author": "dan-zheng",
         "metrics": {
           "6": 38,
-          "before": 837
+          "before": 837,
+          "before_6": 89
         },
         "source": "Release",
         "time": 1708629081,
@@ -926,7 +933,8 @@
       {
         "author": "MagicPropmaker",
         "metrics": {
-          "before": 889
+          "before": 889,
+          "before_6": 307
         },
         "source": "HN",
         "time": 1557343696,
@@ -936,7 +944,8 @@
       {
         "author": "ingve",
         "metrics": {
-          "before": 997
+          "before": 997,
+          "before_6": 324
         },
         "source": "HN",
         "time": 1557352288,
@@ -1095,7 +1104,8 @@
           "24": 120,
           "6": 38,
           "72": 155,
-          "before": 649
+          "before": 649,
+          "before_6": 24
         },
         "source": "HN",
         "time": 1704765594,
@@ -1105,7 +1115,8 @@
       {
         "author": "akshayka",
         "metrics": {
-          "before": 812
+          "before": 812,
+          "before_6": 3
         },
         "source": "HN",
         "time": 1705084397,
@@ -1411,7 +1422,8 @@
       {
         "author": "michaelmior",
         "metrics": {
-          "before": 877
+          "before": 877,
+          "before_6": 228
         },
         "source": "HN",
         "time": 1760739101,
@@ -1491,7 +1503,8 @@
         "author": "pongogogo",
         "metrics": {
           "6": 415,
-          "before": 579
+          "before": 579,
+          "before_6": 359
         },
         "source": "HN",
         "time": 1735240831,
@@ -1543,7 +1556,8 @@
         "metrics": {
           "24": 429,
           "6": 167,
-          "before": 92
+          "before": 92,
+          "before_6": 16
         },
         "source": "HN",
         "time": 1715040639,
@@ -1592,7 +1606,8 @@
           "24": 33,
           "6": 13,
           "72": 263,
-          "before": 65
+          "before": 65,
+          "before_6": 10
         },
         "source": "Release",
         "time": 1735315152,
@@ -1603,7 +1618,8 @@
         "author": "aymeric-roucher",
         "metrics": {
           "6": 134,
-          "before": 544
+          "before": 544,
+          "before_6": 132
         },
         "source": "Release",
         "time": 1735670187,
@@ -1830,7 +1846,8 @@
           "24": 212,
           "6": 47,
           "72": 348,
-          "before": 221
+          "before": 221,
+          "before_6": 39
         },
         "source": "HN",
         "time": 1586826018,
@@ -1843,7 +1860,8 @@
           "24": 156,
           "6": 73,
           "72": 269,
-          "before": 309
+          "before": 309,
+          "before_6": 60
         },
         "source": "HN",
         "time": 1586859877,
@@ -1856,7 +1874,8 @@
           "24": 18,
           "6": 5,
           "72": 152,
-          "before": 569
+          "before": 569,
+          "before_6": 6
         },
         "source": "HN",
         "time": 1587085905,
@@ -1869,7 +1888,8 @@
           "24": 13,
           "6": 2,
           "72": 28,
-          "before": 830
+          "before": 830,
+          "before_6": 2
         },
         "source": "HN",
         "time": 1587914546,
@@ -2111,7 +2131,8 @@
           "24": 254,
           "6": 73,
           "72": 357,
-          "before": 559
+          "before": 559,
+          "before_6": 93
         },
         "source": "HN",
         "time": 1789619815,
@@ -2187,7 +2208,8 @@
           "24": 12,
           "6": 6,
           "72": 47,
-          "before": 23
+          "before": 23,
+          "before_6": 2
         },
         "source": "HN",
         "time": 1787741797,
@@ -2200,7 +2222,8 @@
           "24": 22,
           "6": 2,
           "72": 49,
-          "before": 31
+          "before": 31,
+          "before_6": 2
         },
         "source": "HN",
         "time": 1787796120,
@@ -2213,7 +2236,8 @@
           "24": 10,
           "6": 3,
           "72": 28,
-          "before": 62
+          "before": 62,
+          "before_6": 1
         },
         "source": "HN",
         "time": 1787926714,
@@ -2226,7 +2250,8 @@
           "24": 2,
           "6": 0,
           "72": 26,
-          "before": 94
+          "before": 94,
+          "before_6": 4
         },
         "source": "Release",
         "time": 1788216609,
@@ -2239,7 +2264,8 @@
           "24": 9,
           "6": 0,
           "72": 150,
-          "before": 96
+          "before": 96,
+          "before_6": 0
         },
         "source": "Release",
         "time": 1788291786,
@@ -2340,7 +2366,8 @@
           "24": 1,
           "6": 0,
           "72": 5,
-          "before": 74
+          "before": 74,
+          "before_6": 0
         },
         "source": "Release",
         "time": 1784457128,
@@ -2353,7 +2380,8 @@
           "24": 2,
           "6": 0,
           "72": 5,
-          "before": 79
+          "before": 79,
+          "before_6": 1
         },
         "source": "Release",
         "time": 1784705906,
@@ -2366,7 +2394,8 @@
           "24": 1,
           "6": 0,
           "72": 5,
-          "before": 80
+          "before": 80,
+          "before_6": 1
         },
         "source": "Release",
         "time": 1784757795,
@@ -2379,7 +2408,8 @@
           "24": 2,
           "6": 0,
           "72": 5,
-          "before": 109
+          "before": 109,
+          "before_6": 0
         },
         "source": "HN",
         "time": 1786451834,
@@ -2642,7 +2672,8 @@
       {
         "author": "tim_sw",
         "metrics": {
-          "before": 651
+          "before": 651,
+          "before_6": 141
         },
         "source": "HN",
         "time": 1683335264,
@@ -2685,7 +2716,8 @@
         "author": "smusamashah",
         "metrics": {
           "6": 147,
-          "before": 101
+          "before": 101,
+          "before_6": 56
         },
         "source": "HN",
         "time": 1671534949,
@@ -2727,7 +2759,8 @@
       {
         "author": "ArtWomb",
         "metrics": {
-          "before": 736
+          "before": 736,
+          "before_6": 226
         },
         "source": "HN",
         "time": 1541022226,
@@ -2790,7 +2823,8 @@
         "author": "hexhowells",
         "metrics": {
           "6": 637,
-          "before": 263
+          "before": 263,
+          "before_6": 192
         },
         "source": "HN",
         "time": 1674157882,
@@ -2859,7 +2893,8 @@
           "24": 0,
           "6": 0,
           "72": 1,
-          "before": 1
+          "before": 1,
+          "before_6": 0
         },
         "source": "Release",
         "time": 1753221566,
@@ -2871,7 +2906,8 @@
         "metrics": {
           "24": 438,
           "6": 40,
-          "before": 11
+          "before": 11,
+          "before_6": 2
         },
         "source": "HN",
         "time": 1753887406,
@@ -2882,7 +2918,8 @@
         "author": "aksg87",
         "metrics": {
           "6": 105,
-          "before": 856
+          "before": 856,
+          "before_6": 37
         },
         "source": "Release",
         "time": 1754116838,
@@ -3172,7 +3209,8 @@
           "24": 4,
           "6": 0,
           "72": 8,
-          "before": 10
+          "before": 10,
+          "before_6": 1
         },
         "source": "Release",
         "time": 1695146427,
@@ -3185,7 +3223,8 @@
           "24": 4,
           "6": 0,
           "72": 8,
-          "before": 10
+          "before": 10,
+          "before_6": 1
         },
         "source": "Release",
         "time": 1695148184,
@@ -3198,7 +3237,8 @@
           "24": 2,
           "6": 0,
           "72": 5,
-          "before": 16
+          "before": 16,
+          "before_6": 2
         },
         "source": "Release",
         "time": 1695264921,
@@ -3364,7 +3404,8 @@
         "author": "nkko",
         "metrics": {
           "6": 100,
-          "before": 505
+          "before": 505,
+          "before_6": 161
         },
         "source": "HN",
         "time": 1768222512,
@@ -3374,7 +3415,8 @@
       {
         "author": "handfuloflight",
         "metrics": {
-          "before": 976
+          "before": 976,
+          "before_6": 206
         },
         "source": "HN",
         "time": 1768293766,
@@ -3453,7 +3495,8 @@
           "24": 97,
           "6": 19,
           "72": 242,
-          "before": 186
+          "before": 186,
+          "before_6": 6
         },
         "source": "Release",
         "time": 1769629276,
@@ -3466,7 +3509,8 @@
           "24": 74,
           "6": 9,
           "72": 182,
-          "before": 281
+          "before": 281,
+          "before_6": 14
         },
         "source": "Release",
         "time": 1769703665,
@@ -3479,7 +3523,8 @@
           "24": 80,
           "6": 14,
           "72": 189,
-          "before": 282
+          "before": 282,
+          "before_6": 7
         },
         "source": "Release",
         "time": 1769714593,
@@ -3540,7 +3585,8 @@
         "metrics": {
           "24": 222,
           "6": 77,
-          "before": 741
+          "before": 741,
+          "before_6": 110
         },
         "source": "HN",
         "time": 1756976783,
@@ -3649,7 +3695,8 @@
           "24": 568,
           "6": 252,
           "72": 916,
-          "before": 2
+          "before": 2,
+          "before_6": 1
         },
         "source": "HN",
         "time": 1715175274,
@@ -3805,7 +3852,8 @@
           "24": 4,
           "6": 3,
           "72": 7,
-          "before": 74
+          "before": 74,
+          "before_6": 2
         },
         "source": "Release",
         "time": 1581006804,
@@ -3817,7 +3865,8 @@
         "metrics": {
           "24": 351,
           "6": 0,
-          "before": 83
+          "before": 83,
+          "before_6": 0
         },
         "source": "Release",
         "time": 1581341346,
@@ -3829,7 +3878,8 @@
         "metrics": {
           "24": 433,
           "6": 97,
-          "before": 83
+          "before": 83,
+          "before_6": 0
         },
         "source": "HN",
         "time": 1581369057,
@@ -3841,7 +3891,8 @@
         "metrics": {
           "24": 341,
           "6": 58,
-          "before": 479
+          "before": 479,
+          "before_6": 98
         },
         "source": "Release",
         "time": 1581440809,
@@ -4333,7 +4384,8 @@
         "metrics": {
           "24": 273,
           "6": 78,
-          "before": 636
+          "before": 636,
+          "before_6": 65
         },
         "source": "HN",
         "time": 1594793453,
@@ -4451,7 +4503,23 @@
     "language": "Rust",
     "license": "Apache-2.0",
     "name": "BloopAI/vibe-kanban",
-    "posts": [],
+    "posts": [
+      {
+        "author": "louiskw",
+        "linked_url": "https://github.com/BloopAI/vibe-kanban",
+        "match_basis": "github_repo",
+        "metrics": {
+          "24": 240,
+          "6": 134,
+          "72": 722,
+          "before": 1
+        },
+        "source": "HN",
+        "time": 1752246532,
+        "title": "Show HN: Vibe Kanban – Kanban board to manage your AI coding agents",
+        "url": "https://news.ycombinator.com/item?id=44533004"
+      }
+    ],
     "summary": "Get 10X more out of Claude Code, Codex or any coding agent",
     "timeline": {
       "daily": {
@@ -5757,7 +5825,22 @@
     "language": "Python",
     "license": "Apache-2.0",
     "name": "KittenML/KittenTTS",
-    "posts": [],
+    "posts": [
+      {
+        "author": "divamgupta",
+        "linked_url": "https://github.com/KittenML/KittenTTS",
+        "match_basis": "github_repo",
+        "metrics": {
+          "6": 450,
+          "before": 519,
+          "before_6": 187
+        },
+        "source": "HN",
+        "time": 1754456676,
+        "title": "Show HN: Kitten TTS – 25MB CPU-Only, Open-Source TTS Model",
+        "url": "https://news.ycombinator.com/item?id=44807868"
+      }
+    ],
     "summary": "Open-source Frontier TTS and ASR 😻 ",
     "timeline": {
       "daily": {
@@ -5787,7 +5870,24 @@
     "language": "Python",
     "license": "Apache-2.0",
     "name": "usestrix/strix",
-    "posts": [],
+    "posts": [
+      {
+        "author": "ahmedallam2",
+        "linked_url": "https://github.com/usestrix/strix",
+        "match_basis": "github_repo",
+        "metrics": {
+          "24": 159,
+          "6": 125,
+          "72": 209,
+          "before": 47,
+          "before_6": 1
+        },
+        "source": "HN",
+        "time": 1755549793,
+        "title": "Show HN: Strix - Open-source AI hackers for your apps",
+        "url": "https://news.ycombinator.com/item?id=44945113"
+      }
+    ],
     "summary": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
     "timeline": {
       "daily": {
@@ -7165,7 +7265,21 @@
     "language": "Python",
     "license": "MIT",
     "name": "deepseek-ai/DeepSeek-OCR",
-    "posts": [],
+    "posts": [
+      {
+        "author": "pierre",
+        "linked_url": "https://github.com/deepseek-ai/DeepSeek-OCR",
+        "match_basis": "github_repo",
+        "metrics": {
+          "6": 607,
+          "before": 3
+        },
+        "source": "HN",
+        "time": 1760941593,
+        "title": "DeepSeek OCR",
+        "url": "https://news.ycombinator.com/item?id=45640594"
+      }
+    ],
     "summary": "Contexts Optical Compression",
     "timeline": {
       "daily": {
@@ -7481,7 +7595,23 @@
     "language": "C++",
     "license": "MIT",
     "name": "Snapchat/Valdi",
-    "posts": [],
+    "posts": [
+      {
+        "author": "yehiaabdelm",
+        "linked_url": "https://github.com/Snapchat/Valdi",
+        "match_basis": "github_repo",
+        "metrics": {
+          "24": 975,
+          "6": 227,
+          "before": 12,
+          "before_6": 8
+        },
+        "source": "HN",
+        "time": 1762560890,
+        "title": "Valdi – A cross-platform UI framework that delivers native performance",
+        "url": "https://news.ycombinator.com/item?id=45852854"
+      }
+    ],
     "summary": "Valdi is a cross-platform UI framework that delivers native performance without sacrificing developer velocity.",
     "timeline": {
       "daily": {
@@ -8043,7 +8173,24 @@
     "language": "C++",
     "license": "Apache-2.0",
     "name": "alibaba/zvec",
-    "posts": [],
+    "posts": [
+      {
+        "author": "dvrp",
+        "linked_url": "https://github.com/alibaba/zvec",
+        "match_basis": "github_repo",
+        "metrics": {
+          "24": 52,
+          "6": 18,
+          "72": 667,
+          "before": 240,
+          "before_6": 18
+        },
+        "source": "HN",
+        "time": 1770972831,
+        "title": "Zvec: A lightweight, fast, in-process vector database",
+        "url": "https://news.ycombinator.com/item?id=47000535"
+      }
+    ],
     "summary": "A lightweight, lightning-fast, in-process vector database",
     "timeline": {
       "daily": {
@@ -8611,7 +8758,22 @@
     "language": "Go",
     "license": "Apache-2.0",
     "name": "pranshuparmar/witr",
-    "posts": [],
+    "posts": [
+      {
+        "author": "pranshuparmar",
+        "linked_url": "https://github.com/pranshuparmar/witr",
+        "match_basis": "github_repo",
+        "metrics": {
+          "24": 606,
+          "6": 45,
+          "before": 0
+        },
+        "source": "HN",
+        "time": 1766762436,
+        "title": "Show HN: Witr – Explain why a process is running on your Linux system",
+        "url": "https://news.ycombinator.com/item?id=46392910"
+      }
+    ],
     "summary": "Why is this running? Trace any process, port, container, or file back to what started it - CLI + TUI. ",
     "timeline": {
       "daily": {
@@ -9474,7 +9636,20 @@
     "language": "Rust",
     "license": "Apache-2.0",
     "name": "xai-org/x-algorithm",
-    "posts": [],
+    "posts": [
+      {
+        "author": "grainier",
+        "linked_url": "https://github.com/xai-org/x-algorithm",
+        "match_basis": "github_repo",
+        "metrics": {
+          "before": 15
+        },
+        "source": "HN",
+        "time": 1768886174,
+        "title": "X For You Feed Algorithm",
+        "url": "https://news.ycombinator.com/item?id=46688173"
+      }
+    ],
     "summary": "Algorithm powering the For You feed on X",
     "timeline": {
       "daily": {
@@ -10987,7 +11162,24 @@
     "language": "Python",
     "license": "NOASSERTION",
     "name": "Imbad0202/academic-research-skills",
-    "posts": [],
+    "posts": [
+      {
+        "author": "arnon",
+        "linked_url": "https://github.com/Imbad0202/academic-research-skills",
+        "match_basis": "github_repo",
+        "metrics": {
+          "24": 99,
+          "6": 51,
+          "72": 135,
+          "before": 734,
+          "before_6": 17
+        },
+        "source": "HN",
+        "time": 1778420520,
+        "title": "Academic Research Skills for Claude Code",
+        "url": "https://news.ycombinator.com/item?id=48083919"
+      }
+    ],
     "summary": "Academic Research Skills for Claude Code: research → write → review → revise → finalize",
     "timeline": {
       "daily": {
@@ -11115,7 +11307,22 @@
     "language": "Python",
     "license": null,
     "name": "karpathy/autoresearch",
-    "posts": [],
+    "posts": [
+      {
+        "author": "simonpure",
+        "linked_url": "https://github.com/karpathy/autoresearch",
+        "match_basis": "github_repo",
+        "metrics": {
+          "6": 542,
+          "before": 298,
+          "before_6": 148
+        },
+        "source": "HN",
+        "time": 1772914965,
+        "title": "Autoresearch: Agents researching on single-GPU nanochat training automatically",
+        "url": "https://news.ycombinator.com/item?id=47291123"
+      }
+    ],
     "summary": "AI agents running research on single-GPU nanochat training automatically",
     "timeline": {
       "daily": {
@@ -11146,7 +11353,22 @@
     "language": "TypeScript",
     "license": "NOASSERTION",
     "name": "chenglou/pretext",
-    "posts": [],
+    "posts": [
+      {
+        "author": "emersonmacro",
+        "linked_url": "https://github.com/chenglou/pretext",
+        "match_basis": "github_repo",
+        "metrics": {
+          "6": 209,
+          "before": 199,
+          "before_6": 82
+        },
+        "source": "HN",
+        "time": 1774716765,
+        "title": "Pretext: TypeScript library for multiline text measurement and layout",
+        "url": "https://news.ycombinator.com/item?id=47556290"
+      }
+    ],
     "summary": "Fast, accurate & comprehensive text measurement & layout",
     "timeline": {
       "daily": {
@@ -11426,7 +11648,24 @@
     "language": "C#",
     "license": "Apache-2.0",
     "name": "iOfficeAI/OfficeCLI",
-    "posts": [],
+    "posts": [
+      {
+        "author": "maxloh",
+        "linked_url": "https://github.com/iOfficeAI/OfficeCLI",
+        "match_basis": "github_repo",
+        "metrics": {
+          "24": 9,
+          "6": 1,
+          "72": 27,
+          "before": 776,
+          "before_6": 0
+        },
+        "source": "HN",
+        "time": 1783356464,
+        "title": "OfficeCLI: Office suite for AI agents to read and edit Microsoft Office files",
+        "url": "https://news.ycombinator.com/item?id=48807225"
+      }
+    ],
     "summary": "OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation required.",
     "timeline": {
       "daily": {
@@ -12007,7 +12246,23 @@
     "language": "Go",
     "license": "Apache-2.0",
     "name": "JuliusBrussee/caveman",
-    "posts": [],
+    "posts": [
+      {
+        "author": "tosh",
+        "linked_url": "https://github.com/JuliusBrussee/caveman",
+        "match_basis": "github_repo",
+        "metrics": {
+          "24": 540,
+          "6": 139,
+          "before": 20,
+          "before_6": 9
+        },
+        "source": "HN",
+        "time": 1775379378,
+        "title": "Caveman: Why use many token when few token do trick",
+        "url": "https://news.ycombinator.com/item?id=47647455"
+      }
+    ],
     "summary": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
     "timeline": {
       "daily": {
@@ -13034,7 +13289,23 @@
     "language": "Python",
     "license": "MIT",
     "name": "ayghri/i-have-adhd",
-    "posts": [],
+    "posts": [
+      {
+        "author": "domhudson",
+        "linked_url": "https://github.com/ayghri/i-have-adhd",
+        "match_basis": "github_repo",
+        "metrics": {
+          "24": 176,
+          "6": 19,
+          "before": 327,
+          "before_6": 3
+        },
+        "source": "HN",
+        "time": 1788876806,
+        "title": "I-have-ADHD: A skill to stop coding agents from burying the answer",
+        "url": "https://news.ycombinator.com/item?id=49610631"
+      }
+    ],
     "summary": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
     "timeline": {
       "daily": {
@@ -13122,7 +13393,24 @@
     "language": "Go",
     "license": "Apache-2.0",
     "name": "alibaba/open-code-review",
-    "posts": [],
+    "posts": [
+      {
+        "author": "geoffbp",
+        "linked_url": "https://github.com/alibaba/open-code-review",
+        "match_basis": "github_repo",
+        "metrics": {
+          "24": 44,
+          "6": 25,
+          "72": 224,
+          "before": 69,
+          "before_6": 3
+        },
+        "source": "HN",
+        "time": 1780617869,
+        "title": "Open Code Review – An AI-powered code review CLI tool",
+        "url": "https://news.ycombinator.com/item?id=48406358"
+      }
+    ],
     "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic comp",
     "timeline": {
       "daily": {
@@ -13232,7 +13520,24 @@
     "language": "JavaScript",
     "license": "MIT",
     "name": "DietrichGebert/ponytail",
-    "posts": [],
+    "posts": [
+      {
+        "author": "mellosouls",
+        "linked_url": "https://github.com/DietrichGebert/ponytail",
+        "match_basis": "github_repo",
+        "metrics": {
+          "24": 231,
+          "6": 47,
+          "72": 563,
+          "before": 175,
+          "before_6": 60
+        },
+        "source": "HN",
+        "time": 1781449697,
+        "title": "Ponytail – make your AI agent think like the laziest senior dev in the room",
+        "url": "https://news.ycombinator.com/item?id=48527946"
+      }
+    ],
     "summary": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
     "timeline": {
       "daily": {
@@ -30610,7 +30915,24 @@
     "language": "TypeScript",
     "license": "NOASSERTION",
     "name": "langfuse/langfuse",
-    "posts": [],
+    "posts": [
+      {
+        "author": "marcklingen",
+        "linked_url": "https://github.com/langfuse/langfuse",
+        "match_basis": "github_repo",
+        "metrics": {
+          "24": 150,
+          "6": 81,
+          "72": 310,
+          "before": 335,
+          "before_6": 0
+        },
+        "source": "HN",
+        "time": 1693325646,
+        "title": "Show HN: Langfuse – Open-source observability and analytics for LLM apps",
+        "url": "https://news.ycombinator.com/item?id=37310070"
+      }
+    ],
     "summary": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
     "timeline": {
       "daily": {
@@ -31563,7 +31885,22 @@
     "language": "Rust",
     "license": "MIT",
     "name": "sxyazi/yazi",
-    "posts": [],
+    "posts": [
+      {
+        "author": "sbt567",
+        "linked_url": "https://github.com/sxyazi/yazi",
+        "match_basis": "github_repo",
+        "metrics": {
+          "6": 23,
+          "before": 891,
+          "before_6": 17
+        },
+        "source": "HN",
+        "time": 1694831124,
+        "title": "Yazi: Fast terminal file manager based on async I/O",
+        "url": "https://news.ycombinator.com/item?id=37531434"
+      }
+    ],
     "summary": "💥 Blazing fast terminal file manager written in Rust, based on async I/O.",
     "timeline": {
       "daily": {
@@ -31909,6 +32246,22 @@
         "time": 1690421495,
         "title": "Show HN: Litellm – Simple library to standardize OpenAI, Cohere, Azure LLM I/O",
         "url": "https://news.ycombinator.com/item?id=36887711"
+      },
+      {
+        "author": "ij23",
+        "linked_url": "https://github.com/BerriAI/litellm/blob/main/cookbook/proxy-server/readme.md",
+        "match_basis": "github_subpath",
+        "metrics": {
+          "24": 155,
+          "6": 59,
+          "72": 238,
+          "before": 223,
+          "before_6": 1
+        },
+        "source": "HN",
+        "time": 1691798893,
+        "title": "Show HN: liteLLM Proxy Server: 50+ LLM Models, Error Handling, Caching",
+        "url": "https://news.ycombinator.com/item?id=37095542"
       }
     ],
     "summary": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
@@ -33310,7 +33663,22 @@
     "language": "Python",
     "license": "MIT",
     "name": "abi/screenshot-to-code",
-    "posts": [],
+    "posts": [
+      {
+        "author": "abi",
+        "linked_url": "https://github.com/abi/screenshot-to-code",
+        "match_basis": "github_repo",
+        "metrics": {
+          "6": 166,
+          "before": 113,
+          "before_6": 31
+        },
+        "source": "HN",
+        "time": 1700101660,
+        "title": "Show HN: Convert any screenshot into clean HTML code using GPT Vision (OSS tool)",
+        "url": "https://news.ycombinator.com/item?id=38285228"
+      }
+    ],
     "summary": "Drop in a screenshot and convert it to clean code (HTML/Tailwind/React/Vue)",
     "timeline": {
       "daily": {
@@ -33574,7 +33942,22 @@
     "language": "C++",
     "license": "MIT",
     "name": "ml-explore/mlx",
-    "posts": [],
+    "posts": [
+      {
+        "author": "jacobkahn",
+        "linked_url": "https://github.com/ml-explore/mlx",
+        "match_basis": "github_repo",
+        "metrics": {
+          "6": 700,
+          "before": 46,
+          "before_6": 41
+        },
+        "source": "HN",
+        "time": 1701824180,
+        "title": "MLX: An array framework for Apple Silicon",
+        "url": "https://news.ycombinator.com/item?id=38539153"
+      }
+    ],
     "summary": "MLX: An array framework for Apple silicon",
     "timeline": {
       "daily": {
@@ -33657,7 +34040,38 @@
     "language": "Python",
     "license": "Apache-2.0",
     "name": "unslothai/unsloth",
-    "posts": [],
+    "posts": [
+      {
+        "author": "danielhanchen",
+        "linked_url": "https://github.com/unslothai/unsloth",
+        "match_basis": "github_repo",
+        "metrics": {
+          "24": 546,
+          "6": 53,
+          "before": 123,
+          "before_6": 49
+        },
+        "source": "HN",
+        "time": 1701441760,
+        "title": "Show HN: 80% faster, 50% less memory, 0% loss of accuracy Llama finetuning",
+        "url": "https://news.ycombinator.com/item?id=38487199"
+      },
+      {
+        "author": "bratao",
+        "linked_url": "https://github.com/unslothai/unsloth",
+        "match_basis": "github_repo",
+        "metrics": {
+          "24": 561,
+          "6": 219,
+          "before": 191,
+          "before_6": 66
+        },
+        "source": "HN",
+        "time": 1701465936,
+        "title": "Unsloth: 80% faster, 50% less memory, 0% accuracy loss Llama finetuning",
+        "url": "https://news.ycombinator.com/item?id=38492652"
+      }
+    ],
     "summary": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
     "timeline": {
       "daily": {
@@ -33722,7 +34136,22 @@
     "language": "TypeScript",
     "license": "MIT",
     "name": "wasp-lang/open-saas",
-    "posts": [],
+    "posts": [
+      {
+        "author": "matijash",
+        "linked_url": "https://github.com/wasp-lang/open-saas",
+        "match_basis": "github_repo",
+        "metrics": {
+          "6": 151,
+          "before": 791,
+          "before_6": 46
+        },
+        "source": "HN",
+        "time": 1706633302,
+        "title": "Show HN: Open SaaS – An open-source alternative to paid boilerplate starters",
+        "url": "https://news.ycombinator.com/item?id=39192304"
+      }
+    ],
     "summary": "A 100% free modern JS SaaS boilerplate (React, NodeJS, Prisma). Full-featured: Auth (email, google, github, slack, MS), Email sending, Background jobs, Landing page, Payments (Stripe, Polar.sh), Shadcn UI, S3 file upload. AI-ready with tailored AGENTS.md, skil",
     "timeline": {
       "daily": {
@@ -34183,7 +34612,22 @@
     "language": "Shell",
     "license": "MIT",
     "name": "dockur/windows",
-    "posts": [],
+    "posts": [
+      {
+        "author": "keepamovin",
+        "linked_url": "https://github.com/dockur/windows",
+        "match_basis": "github_repo",
+        "metrics": {
+          "6": 233,
+          "before": 711,
+          "before_6": 0
+        },
+        "source": "HN",
+        "time": 1708878694,
+        "title": "Windows in a Docker Container",
+        "url": "https://news.ycombinator.com/item?id=39502149"
+      }
+    ],
     "summary": "Windows inside a Docker container.",
     "timeline": {
       "daily": {
@@ -34258,7 +34702,21 @@
     "language": "Python",
     "license": "MIT",
     "name": "FujiwaraChoki/MoneyPrinter",
-    "posts": [],
+    "posts": [
+      {
+        "author": "rcarmo",
+        "linked_url": "https://github.com/FujiwaraChoki/MoneyPrinter",
+        "match_basis": "github_repo",
+        "metrics": {
+          "before": 915,
+          "before_6": 334
+        },
+        "source": "HN",
+        "time": 1707346942,
+        "title": "Automate the creation of YouTube Shorts by providing a topic",
+        "url": "https://news.ycombinator.com/item?id=39295526"
+      }
+    ],
     "summary": "Automate Creation of YouTube Shorts using MoviePy.",
     "timeline": {
       "daily": {
@@ -34502,7 +34960,23 @@
     "language": "TypeScript",
     "license": "Apache-2.0",
     "name": "electric-sql/pglite",
-    "posts": [],
+    "posts": [
+      {
+        "author": "samuba",
+        "linked_url": "https://github.com/electric-sql/pglite",
+        "match_basis": "github_repo",
+        "metrics": {
+          "24": 407,
+          "6": 77,
+          "before": 179,
+          "before_6": 66
+        },
+        "source": "HN",
+        "time": 1708668042,
+        "title": "PGlite – Postgres in WASM",
+        "url": "https://news.ycombinator.com/item?id=39477457"
+      }
+    ],
     "summary": "Embeddable Postgres with real-time, reactive bindings.",
     "timeline": {
       "daily": {
@@ -34570,7 +35044,22 @@
     "language": "Python",
     "license": "AGPL-3.0",
     "name": "Skyvern-AI/skyvern",
-    "posts": [],
+    "posts": [
+      {
+        "author": "suchintan",
+        "linked_url": "https://github.com/Skyvern-AI/skyvern",
+        "match_basis": "github_repo",
+        "metrics": {
+          "6": 383,
+          "before": 132,
+          "before_6": 15
+        },
+        "source": "HN",
+        "time": 1710433894,
+        "title": "Show HN: Skyvern – Browser automation using LLMs and computer vision",
+        "url": "https://news.ycombinator.com/item?id=39706004"
+      }
+    ],
     "summary": "Automate browser based workflows with AI",
     "timeline": {
       "daily": {
@@ -34611,7 +35100,21 @@
     "language": "TypeScript",
     "license": "AGPL-3.0",
     "name": "HeyPuter/puter",
-    "posts": [],
+    "posts": [
+      {
+        "author": "ent101",
+        "linked_url": "https://github.com/HeyPuter/puter",
+        "match_basis": "github_repo",
+        "metrics": {
+          "6": 681,
+          "before": 28
+        },
+        "source": "HN",
+        "time": 1709591475,
+        "title": "Show HN: 3 years and 1M users later, I just open-sourced my \"Internet OS\"",
+        "url": "https://news.ycombinator.com/item?id=39597030"
+      }
+    ],
     "summary": "🌐 The Internet Computer! Free, Open-Source, and Self-Hostable.",
     "timeline": {
       "daily": {
@@ -34995,7 +35498,24 @@
     "language": "Python",
     "license": "MIT",
     "name": "stanford-oval/storm",
-    "posts": [],
+    "posts": [
+      {
+        "author": "GavCo",
+        "linked_url": "https://github.com/stanford-oval/storm",
+        "match_basis": "github_repo",
+        "metrics": {
+          "24": 343,
+          "6": 168,
+          "72": 850,
+          "before": 7,
+          "before_6": 2
+        },
+        "source": "HN",
+        "time": 1712858018,
+        "title": "Storm: LLM system that researches a topic and generates full-length wiki article",
+        "url": "https://news.ycombinator.com/item?id=40004887"
+      }
+    ],
     "summary": "An LLM-powered knowledge curation system that researches a topic and generates a full-length report with citations.",
     "timeline": {
       "daily": {
@@ -35245,7 +35765,24 @@
     "language": "TypeScript",
     "license": "NOASSERTION",
     "name": "Dokploy/dokploy",
-    "posts": [],
+    "posts": [
+      {
+        "author": "siumauricio",
+        "linked_url": "https://github.com/Dokploy/dokploy",
+        "match_basis": "github_repo",
+        "metrics": {
+          "24": 387,
+          "6": 208,
+          "72": 923,
+          "before": 1,
+          "before_6": 0
+        },
+        "source": "HN",
+        "time": 1714375399,
+        "title": "Open-source alternative to Heroku, Vercel, and Netlify",
+        "url": "https://news.ycombinator.com/item?id=40195480"
+      }
+    ],
     "summary": "Open Source Alternative to Vercel, Netlify and Heroku.",
     "timeline": {
       "daily": {
@@ -35327,7 +35864,21 @@
     "language": "Jupyter Notebook",
     "license": "MIT",
     "name": "KindXiaoming/pykan",
-    "posts": [],
+    "posts": [
+      {
+        "author": "sumo43",
+        "linked_url": "https://github.com/KindXiaoming/pykan",
+        "match_basis": "github_repo",
+        "metrics": {
+          "6": 147,
+          "before": 19
+        },
+        "source": "HN",
+        "time": 1714534247,
+        "title": "Kolmogorov-Arnold Networks",
+        "url": "https://news.ycombinator.com/item?id=40219205"
+      }
+    ],
     "summary": "Kolmogorov Arnold Networks",
     "timeline": {
       "daily": {
@@ -35515,7 +36066,20 @@
     "language": "Jupyter Notebook",
     "license": "MIT",
     "name": "naklecha/llama3-from-scratch",
-    "posts": [],
+    "posts": [
+      {
+        "author": "Hadi7546",
+        "linked_url": "https://github.com/naklecha/llama3-from-scratch",
+        "match_basis": "github_repo",
+        "metrics": {
+          "before": 94
+        },
+        "source": "HN",
+        "time": 1716144126,
+        "title": "Llama3 implemented from scratch",
+        "url": "https://news.ycombinator.com/item?id=40408880"
+      }
+    ],
     "summary": "llama3 implementation one matrix multiplication at a time",
     "timeline": {
       "daily": {
@@ -35768,7 +36332,22 @@
     "language": "Python",
     "license": "Apache-2.0",
     "name": "exo-explore/exo",
-    "posts": [],
+    "posts": [
+      {
+        "author": "simonpure",
+        "linked_url": "https://github.com/exo-explore/exo",
+        "match_basis": "github_repo",
+        "metrics": {
+          "6": 236,
+          "before": 79,
+          "before_6": 74
+        },
+        "source": "HN",
+        "time": 1721098511,
+        "title": "Exo: Run your own AI cluster at home with everyday devices",
+        "url": "https://news.ycombinator.com/item?id=40973339"
+      }
+    ],
     "summary": "Run frontier AI locally.",
     "timeline": {
       "daily": {
@@ -36436,7 +37015,23 @@
     "language": "TypeScript",
     "license": "AGPL-3.0",
     "name": "chartdb/chartdb",
-    "posts": [],
+    "posts": [
+      {
+        "author": "Jonathanfishner",
+        "linked_url": "https://github.com/chartdb/chartdb",
+        "match_basis": "github_repo",
+        "metrics": {
+          "24": 521,
+          "6": 228,
+          "72": 895,
+          "before": 0
+        },
+        "source": "HN",
+        "time": 1724516626,
+        "title": "Show HN: Visualize database schemas with a single query",
+        "url": "https://news.ycombinator.com/item?id=41339308"
+      }
+    ],
     "summary": "Database diagrams editor that allows you to visualize and design your DB with a single query.",
     "timeline": {
       "daily": {
@@ -36564,7 +37159,24 @@
     "language": "Python",
     "license": "Apache-2.0",
     "name": "getzep/graphiti",
-    "posts": [],
+    "posts": [
+      {
+        "author": "roseway4",
+        "linked_url": "https://github.com/getzep/graphiti",
+        "match_basis": "github_repo",
+        "metrics": {
+          "24": 276,
+          "6": 66,
+          "72": 374,
+          "before": 60,
+          "before_6": 2
+        },
+        "source": "HN",
+        "time": 1725456079,
+        "title": "Show HN: Graphiti – LLM-Powered Temporal Knowledge Graphs",
+        "url": "https://news.ycombinator.com/item?id=41445445"
+      }
+    ],
     "summary": "Build Real-Time Knowledge Graphs for AI Agents",
     "timeline": {
       "daily": {
@@ -36845,7 +37457,21 @@
     "language": "Python",
     "license": "NOASSERTION",
     "name": "XiaoMi/ha_xiaomi_home",
-    "posts": [],
+    "posts": [
+      {
+        "author": "coherence73",
+        "linked_url": "https://github.com/XiaoMi/ha_xiaomi_home",
+        "match_basis": "github_repo",
+        "metrics": {
+          "before": 751,
+          "before_6": 743
+        },
+        "source": "HN",
+        "time": 1734364367,
+        "title": "Xiaomi Home Integration for Home Assistant",
+        "url": "https://news.ycombinator.com/item?id=42432151"
+      }
+    ],
     "summary": "Xiaomi Home Integration for Home Assistant",
     "timeline": {
       "daily": {
@@ -36921,7 +37547,22 @@
     "language": "JavaScript",
     "license": "MIT",
     "name": "voideditor/void",
-    "posts": [],
+    "posts": [
+      {
+        "author": "andrewpareles",
+        "linked_url": "https://github.com/voideditor/void",
+        "match_basis": "github_repo",
+        "metrics": {
+          "6": 305,
+          "before": 224,
+          "before_6": 130
+        },
+        "source": "HN",
+        "time": 1726545509,
+        "title": "Show HN: Void, an open-source Cursor/GitHub Copilot alternative",
+        "url": "https://news.ycombinator.com/item?id=41563958"
+      }
+    ],
     "summary": "voideditor/void",
     "timeline": {
       "daily": {
@@ -38322,7 +38963,24 @@
     "language": "TypeScript",
     "license": "Apache-2.0",
     "name": "rowboatlabs/rowboat",
-    "posts": [],
+    "posts": [
+      {
+        "author": "segmenta",
+        "linked_url": "https://github.com/rowboatlabs/rowboat",
+        "match_basis": "github_repo",
+        "metrics": {
+          "24": 339,
+          "6": 105,
+          "72": 845,
+          "before": 48,
+          "before_6": 1
+        },
+        "source": "HN",
+        "time": 1745339601,
+        "title": "Show HN: Rowboat – Open-source IDE for multi-agent systems",
+        "url": "https://news.ycombinator.com/item?id=43763967"
+      }
+    ],
     "summary": "Your agent team, in one group chat.",
     "timeline": {
       "daily": {
@@ -38752,7 +39410,23 @@
     "language": "Python",
     "license": "GPL-3.0",
     "name": "Fosowl/agenticSeek",
-    "posts": [],
+    "posts": [
+      {
+        "author": "Fosowl",
+        "linked_url": "https://github.com/Fosowl/agenticSeek",
+        "match_basis": "github_repo",
+        "metrics": {
+          "24": 57,
+          "6": 6,
+          "before": 853,
+          "before_6": 4
+        },
+        "source": "HN",
+        "time": 1745688229,
+        "title": "Show HN: AgenticSeek – Self-hosted alternative to cloud-based AI tools",
+        "url": "https://news.ycombinator.com/item?id=43805457"
+      }
+    ],
     "summary": "Fully Local Manus AI. No APIs, No $200 monthly bills. Enjoy an autonomous agent that thinks, browses the web, and code for the sole cost of electricity.",
     "timeline": {
       "daily": {
@@ -39634,7 +40308,23 @@
     "language": "TypeScript",
     "license": "NOASSERTION",
     "name": "humanlayer/12-factor-agents",
-    "posts": [],
+    "posts": [
+      {
+        "author": "dhorthy",
+        "linked_url": "https://github.com/humanlayer/12-factor-agents",
+        "match_basis": "github_repo",
+        "metrics": {
+          "24": 277,
+          "6": 5,
+          "before": 134,
+          "before_6": 5
+        },
+        "source": "HN",
+        "time": 1744756684,
+        "title": "12-factor Agents: Patterns of reliable LLM applications",
+        "url": "https://news.ycombinator.com/item?id=43699271"
+      }
+    ],
     "summary": "What are the principles we can use to build LLM-powered software that is actually good enough to put in the hands of production customers?",
     "timeline": {
       "daily": {
@@ -39903,7 +40593,22 @@
     "language": "Python",
     "license": "Apache-2.0",
     "name": "Jiayi-Pan/TinyZero",
-    "posts": [],
+    "posts": [
+      {
+        "author": "fzliu",
+        "linked_url": "https://github.com/Jiayi-Pan/TinyZero",
+        "match_basis": "github_repo",
+        "metrics": {
+          "6": 295,
+          "before": 319,
+          "before_6": 187
+        },
+        "source": "HN",
+        "time": 1737776332,
+        "title": "TinyZero: Reproduction of DeepSeek R1 Zero in countdown and multiplication tasks",
+        "url": "https://news.ycombinator.com/item?id=42819262"
+      }
+    ],
     "summary": "Minimal reproduction of DeepSeek R1-Zero",
     "timeline": {
       "daily": {
@@ -40137,7 +40842,24 @@
     "language": "Python",
     "license": "MIT",
     "name": "LearningCircuit/local-deep-research",
-    "posts": [],
+    "posts": [
+      {
+        "author": "learningcircuit",
+        "linked_url": "https://github.com/LearningCircuit/local-deep-research",
+        "match_basis": "github_repo",
+        "metrics": {
+          "24": 306,
+          "6": 69,
+          "72": 588,
+          "before": 136,
+          "before_6": 1
+        },
+        "source": "HN",
+        "time": 1741679492,
+        "title": "Local Deep Research – ArXiv, wiki and other searches included",
+        "url": "https://news.ycombinator.com/item?id=43330164"
+      }
+    ],
     "summary": " ~95% on SimpleQA (e.g. Qwen3.6-27B on a 3090). Supports all local and cloud LLMs (llama.cpp, Ollama, Google, ...). 10+ search engines - arXiv, PubMed, your private documents. Everything Local & Encrypted.",
     "timeline": {
       "daily": {
@@ -40192,7 +40914,20 @@
     "language": "Cuda",
     "license": "MIT",
     "name": "deepseek-ai/DeepGEMM",
-    "posts": [],
+    "posts": [
+      {
+        "author": "mfiguiere",
+        "linked_url": "https://github.com/deepseek-ai/DeepGEMM",
+        "match_basis": "github_repo",
+        "metrics": {
+          "before": 16
+        },
+        "source": "HN",
+        "time": 1740531744,
+        "title": "DeepGEMM: clean and efficient FP8 GEMM kernels with fine-grained scaling",
+        "url": "https://news.ycombinator.com/item?id=43179478"
+      }
+    ],
     "summary": "DeepGEMM: clean and efficient BLAS kernel library on GPU",
     "timeline": {
       "daily": {
@@ -40402,7 +41137,23 @@
     "language": "C",
     "license": "MIT",
     "name": "EpicGames/raddebugger",
-    "posts": [],
+    "posts": [
+      {
+        "author": "davikr",
+        "linked_url": "https://github.com/EpicGames/raddebugger",
+        "match_basis": "github_repo",
+        "metrics": {
+          "24": 273,
+          "6": 73,
+          "before": 663,
+          "before_6": 85
+        },
+        "source": "HN",
+        "time": 1705145917,
+        "title": "RAD Debugger",
+        "url": "https://news.ycombinator.com/item?id=38979091"
+      }
+    ],
     "summary": "A native, user-mode, multi-process, graphical debugger.",
     "timeline": {
       "daily": {
@@ -40581,7 +41332,22 @@
     "language": "TypeScript",
     "license": "MIT",
     "name": "goenning/google-indexing-script",
-    "posts": [],
+    "posts": [
+      {
+        "author": "goenning",
+        "linked_url": "https://github.com/goenning/google-indexing-script",
+        "match_basis": "github_repo",
+        "metrics": {
+          "6": 551,
+          "before": 22,
+          "before_6": 20
+        },
+        "source": "HN",
+        "time": 1706096944,
+        "title": "Show HN: Open-source script to get your site indexed on Google",
+        "url": "https://news.ycombinator.com/item?id=39116195"
+      }
+    ],
     "summary": "Script to get your site indexed on Google in less than 48 hours",
     "timeline": {
       "daily": {
@@ -40613,7 +41379,22 @@
     "language": "Python",
     "license": "Apache-2.0",
     "name": "LiheYoung/Depth-Anything",
-    "posts": [],
+    "posts": [
+      {
+        "author": "qwertygnu",
+        "linked_url": "https://github.com/LiheYoung/Depth-Anything",
+        "match_basis": "github_repo",
+        "metrics": {
+          "6": 187,
+          "before": 516,
+          "before_6": 173
+        },
+        "source": "HN",
+        "time": 1705943317,
+        "title": "Depth Anything: Unleashing the Power of Large-Scale Unlabeled Data",
+        "url": "https://news.ycombinator.com/item?id=39091981"
+      }
+    ],
     "summary": "[CVPR 2024] Depth Anything: Unleashing the Power of Large-Scale Unlabeled Data. Foundation Model for Monocular Depth Estimation",
     "timeline": {
       "daily": {
@@ -41964,7 +42745,20 @@
     "language": "Cuda",
     "license": "MIT",
     "name": "deepseek-ai/DeepEP",
-    "posts": [],
+    "posts": [
+      {
+        "author": "helloericsf",
+        "linked_url": "https://github.com/deepseek-ai/DeepEP",
+        "match_basis": "github_repo",
+        "metrics": {
+          "before": 278
+        },
+        "source": "HN",
+        "time": 1740450449,
+        "title": "DeepSeek open source DeepEP – library for MoE training and Inference",
+        "url": "https://news.ycombinator.com/item?id=43167373"
+      }
+    ],
     "summary": "DeepEP: an efficient expert-parallel communication library",
     "timeline": {
       "daily": {
@@ -42073,7 +42867,20 @@
     "language": "C++",
     "license": "MIT",
     "name": "deepseek-ai/FlashMLA",
-    "posts": [],
+    "posts": [
+      {
+        "author": "helloericsf",
+        "linked_url": "https://github.com/deepseek-ai/FlashMLA",
+        "match_basis": "github_repo",
+        "metrics": {
+          "before": 32
+        },
+        "source": "HN",
+        "time": 1740361044,
+        "title": "DeepSeek Open Source FlashMLA – MLA Decoding Kernel for Hopper GPUs",
+        "url": "https://news.ycombinator.com/item?id=43155023"
+      }
+    ],
     "summary": "FlashMLA: Efficient Multi-head Latent Attention Kernels",
     "timeline": {
       "daily": {
@@ -42171,7 +42978,20 @@
     "language": "C++",
     "license": "MIT",
     "name": "deepseek-ai/3FS",
-    "posts": [],
+    "posts": [
+      {
+        "author": "wenyuanyu",
+        "linked_url": "https://github.com/deepseek-ai/3FS",
+        "match_basis": "github_repo",
+        "metrics": {
+          "before": 122
+        },
+        "source": "HN",
+        "time": 1740705986,
+        "title": "Fire-Flyer File System (3FS)",
+        "url": "https://news.ycombinator.com/item?id=43200572"
+      }
+    ],
     "summary": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
     "timeline": {
       "daily": {
@@ -42199,7 +43019,22 @@
     "language": "TypeScript",
     "license": "MIT",
     "name": "kepano/defuddle",
-    "posts": [],
+    "posts": [
+      {
+        "author": "kepano",
+        "linked_url": "https://github.com/kepano/defuddle",
+        "match_basis": "github_repo",
+        "metrics": {
+          "6": 230,
+          "before": 368,
+          "before_6": 5
+        },
+        "source": "HN",
+        "time": 1747950054,
+        "title": "Show HN: Defuddle, an HTML-to-Markdown alternative to Readability",
+        "url": "https://news.ycombinator.com/item?id=44067409"
+      }
+    ],
     "summary": "Get the main content of any page as Markdown.",
     "timeline": {
       "daily": {
@@ -42763,7 +43598,22 @@
     "language": "Java",
     "license": "Apache-2.0",
     "name": "LaurieWired/GhidraMCP",
-    "posts": [],
+    "posts": [
+      {
+        "author": "tanelpoder",
+        "linked_url": "https://github.com/LaurieWired/GhidraMCP",
+        "match_basis": "github_repo",
+        "metrics": {
+          "6": 376,
+          "before": 124,
+          "before_6": 117
+        },
+        "source": "HN",
+        "time": 1742928457,
+        "title": "MCP server for Ghidra",
+        "url": "https://news.ycombinator.com/item?id=43474490"
+      }
+    ],
     "summary": "MCP Server for Ghidra",
     "timeline": {
       "daily": {
@@ -42826,7 +43676,22 @@
     "language": "Python",
     "license": "MIT",
     "name": "karpathy/minbpe",
-    "posts": [],
+    "posts": [
+      {
+        "author": "magoghm",
+        "linked_url": "https://github.com/karpathy/minbpe",
+        "match_basis": "github_repo",
+        "metrics": {
+          "6": 297,
+          "before": 207,
+          "before_6": 150
+        },
+        "source": "HN",
+        "time": 1708156680,
+        "title": "Code for the Byte Pair Encoding algorithm, commonly used in LLM tokenization",
+        "url": "https://news.ycombinator.com/item?id=39407407"
+      }
+    ],
     "summary": "Minimal, clean code for the Byte Pair Encoding (BPE) algorithm commonly used in LLM tokenization.",
     "timeline": {
       "daily": {
@@ -43443,7 +44308,22 @@
     "language": "TypeScript",
     "license": "AGPL-3.0",
     "name": "heyform/heyform",
-    "posts": [],
+    "posts": [
+      {
+        "author": "dearroy",
+        "linked_url": "https://github.com/heyform/heyform",
+        "match_basis": "github_repo",
+        "metrics": {
+          "6": 376,
+          "before": 438,
+          "before_6": 114
+        },
+        "source": "HN",
+        "time": 1711989048,
+        "title": "Show HN: I just made my profitable online form builder open-sourced",
+        "url": "https://news.ycombinator.com/item?id=39895960"
+      }
+    ],
     "summary": "Open-Source Form Builder",
     "timeline": {
       "daily": {
@@ -43681,7 +44561,21 @@
     "language": "Rust",
     "license": "Apache-2.0",
     "name": "googleworkspace/cli",
-    "posts": [],
+    "posts": [
+      {
+        "author": "gonzalovargas",
+        "linked_url": "https://github.com/googleworkspace/cli",
+        "match_basis": "github_repo",
+        "metrics": {
+          "before": 82,
+          "before_6": 80
+        },
+        "source": "HN",
+        "time": 1772670129,
+        "title": "Google Workspace CLI",
+        "url": "https://news.ycombinator.com/item?id=47255881"
+      }
+    ],
     "summary": " Community CLI for Google Workspace APIs.",
     "timeline": {
       "daily": {
@@ -43833,7 +44727,21 @@
     "language": "Rust",
     "license": "Apache-2.0",
     "name": "NVIDIA/NemoClaw",
-    "posts": [],
+    "posts": [
+      {
+        "author": "hmokiguess",
+        "linked_url": "https://github.com/NVIDIA/NemoClaw",
+        "match_basis": "github_repo",
+        "metrics": {
+          "before": 894,
+          "before_6": 100
+        },
+        "source": "HN",
+        "time": 1773847867,
+        "title": "Nvidia NemoClaw",
+        "url": "https://news.ycombinator.com/item?id=47427027"
+      }
+    ],
     "summary": "Run agents like Hermes, LangChain Deep Agents, and OpenClaw more securely inside NVIDIA OpenShell with managed inference",
     "timeline": {
       "daily": {
@@ -44884,7 +45792,22 @@
     "language": "Ruby",
     "license": "AGPL-3.0",
     "name": "Freika/dawarich",
-    "posts": [],
+    "posts": [
+      {
+        "author": "thunderbong",
+        "linked_url": "https://github.com/Freika/dawarich",
+        "match_basis": "github_repo",
+        "metrics": {
+          "6": 71,
+          "before": 850,
+          "before_6": 6
+        },
+        "source": "HN",
+        "time": 1725275337,
+        "title": "Dawarich: Self-hosted alternative to Google Location History",
+        "url": "https://news.ycombinator.com/item?id=41424373"
+      }
+    ],
     "summary": "Your favorite self-hostable alternative to Google Timeline (Google Location History)",
     "timeline": {
       "daily": {
@@ -46252,7 +47175,22 @@
     "language": "Ruby",
     "license": "MIT",
     "name": "antiwork/gumroad",
-    "posts": [],
+    "posts": [
+      {
+        "author": "philipjoubert",
+        "linked_url": "https://github.com/antiwork/gumroad",
+        "match_basis": "github_repo",
+        "metrics": {
+          "6": 854,
+          "before": 20,
+          "before_6": 12
+        },
+        "source": "HN",
+        "time": 1743760597,
+        "title": "Gumroad’s source is available",
+        "url": "https://news.ycombinator.com/item?id=43580103"
+      }
+    ],
     "summary": "See what sticks",
     "timeline": {
       "daily": {
@@ -46588,7 +47526,21 @@
     "language": "Python",
     "license": "Apache-2.0",
     "name": "nari-labs/dia",
-    "posts": [],
+    "posts": [
+      {
+        "author": "toebee",
+        "linked_url": "https://github.com/nari-labs/dia",
+        "match_basis": "github_repo",
+        "metrics": {
+          "6": 656,
+          "before": 3
+        },
+        "source": "HN",
+        "time": 1745255227,
+        "title": "Show HN: Dia, an open-weights TTS model for generating realistic dialogue",
+        "url": "https://news.ycombinator.com/item?id=43754124"
+      }
+    ],
     "summary": "A TTS model capable of generating ultra-realistic dialogue in one pass.",
     "timeline": {
       "daily": {
@@ -48384,7 +49336,21 @@
     "language": "Swift",
     "license": "Apache-2.0",
     "name": "apple/containerization",
-    "posts": [],
+    "posts": [
+      {
+        "author": "gok",
+        "linked_url": "https://github.com/apple/containerization",
+        "match_basis": "github_repo",
+        "metrics": {
+          "6": 693,
+          "before": 26
+        },
+        "source": "HN",
+        "time": 1749502409,
+        "title": "Containerization is a Swift package for running Linux containers on macOS",
+        "url": "https://news.ycombinator.com/item?id=44229348"
+      }
+    ],
     "summary": "Containerization is a Swift package for running Linux containers on macOS.",
     "timeline": {
       "daily": {
@@ -48414,7 +49380,21 @@
     "language": "Swift",
     "license": "Apache-2.0",
     "name": "apple/container",
-    "posts": [],
+    "posts": [
+      {
+        "author": "jzelinskie",
+        "linked_url": "https://github.com/apple/container",
+        "match_basis": "github_repo",
+        "metrics": {
+          "6": 923,
+          "before": 11
+        },
+        "source": "HN",
+        "time": 1749501743,
+        "title": "Container: Apple's Linux-Container Runtime",
+        "url": "https://news.ycombinator.com/item?id=44229239"
+      }
+    ],
     "summary": "A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon. ",
     "timeline": {
       "daily": {
@@ -48476,7 +49456,22 @@
     "language": "Go",
     "license": "Apache-2.0",
     "name": "darrenburns/posting",
-    "posts": [],
+    "posts": [
+      {
+        "author": "nsdarren",
+        "linked_url": "https://github.com/darrenburns/posting",
+        "match_basis": "github_repo",
+        "metrics": {
+          "6": 202,
+          "before": 529,
+          "before_6": 35
+        },
+        "source": "HN",
+        "time": 1720614914,
+        "title": "Show HN: Posting v1 – The modern HTTP client that lives in your terminal",
+        "url": "https://news.ycombinator.com/item?id=40926211"
+      }
+    ],
     "summary": "The modern API client that lives in your terminal.",
     "timeline": {
       "daily": {
@@ -48682,7 +49677,22 @@
     "language": "Python",
     "license": "GPL-3.0",
     "name": "adithya-s-k/omniparse",
-    "posts": [],
+    "posts": [
+      {
+        "author": "adithya-s-k",
+        "linked_url": "https://github.com/adithya-s-k/omniparse",
+        "match_basis": "github_repo",
+        "metrics": {
+          "6": 86,
+          "before": 756,
+          "before_6": 74
+        },
+        "source": "HN",
+        "time": 1719910084,
+        "title": "Show HN: I Made an Open Source Platform for Structuring Any Unstructured Data",
+        "url": "https://news.ycombinator.com/item?id=40854733"
+      }
+    ],
     "summary": "Ingest, parse, and optimize any data format ➡️ from documents to multimedia ➡️ for enhanced compatibility with GenAI frameworks",
     "timeline": {
       "daily": {
@@ -48721,7 +49731,22 @@
     "language": "Python",
     "license": "MIT",
     "name": "fudan-generative-vision/hallo",
-    "posts": [],
+    "posts": [
+      {
+        "author": "HuiLi1998",
+        "linked_url": "https://github.com/fudan-generative-vision/hallo",
+        "match_basis": "github_repo",
+        "metrics": {
+          "6": 129,
+          "before": 519,
+          "before_6": 135
+        },
+        "source": "HN",
+        "time": 1718507071,
+        "title": "Highly realistic talking head video generation",
+        "url": "https://news.ycombinator.com/item?id=40694375"
+      }
+    ],
     "summary": "Hallo: Hierarchical Audio-Driven Visual Synthesis for Portrait Image Animation",
     "timeline": {
       "daily": {
@@ -49008,7 +50033,23 @@
     "language": "C",
     "license": "MIT",
     "name": "antirez/ds4",
-    "posts": [],
+    "posts": [
+      {
+        "author": "tamnd",
+        "linked_url": "https://github.com/antirez/ds4",
+        "match_basis": "github_repo",
+        "metrics": {
+          "24": 125,
+          "6": 19,
+          "72": 736,
+          "before": 6
+        },
+        "source": "HN",
+        "time": 1778168424,
+        "title": "DeepSeek 4 Flash local inference engine for Metal",
+        "url": "https://news.ycombinator.com/item?id=48050751"
+      }
+    ],
     "summary": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
     "timeline": {
       "daily": {
@@ -49209,7 +50250,23 @@
     "language": "TypeScript",
     "license": "MIT",
     "name": "Snouzy/workout-cool",
-    "posts": [],
+    "posts": [
+      {
+        "author": "surgomat",
+        "linked_url": "https://github.com/Snouzy/workout-cool",
+        "match_basis": "github_repo",
+        "metrics": {
+          "24": 805,
+          "6": 341,
+          "before": 1,
+          "before_6": 0
+        },
+        "source": "HN",
+        "time": 1750250029,
+        "title": "Show HN: Workout.cool – Open-source fitness coaching platform",
+        "url": "https://news.ycombinator.com/item?id=44309320"
+      }
+    ],
     "summary": "🏋 Modern open-source fitness coaching platform. Create workout plans, track progress, and access a comprehensive exercise database.",
     "timeline": {
       "daily": {
@@ -49286,7 +50343,24 @@
     "language": "Rust",
     "license": "AGPL-3.0",
     "name": "CyberTimon/RapidRAW",
-    "posts": [],
+    "posts": [
+      {
+        "author": "l8rlump",
+        "linked_url": "https://github.com/CyberTimon/RapidRAW",
+        "match_basis": "github_repo",
+        "metrics": {
+          "24": 449,
+          "6": 204,
+          "72": 662,
+          "before": 98,
+          "before_6": 3
+        },
+        "source": "HN",
+        "time": 1752028648,
+        "title": "RapidRAW: A non-destructive and GPU-accelerated RAW image editor",
+        "url": "https://news.ycombinator.com/item?id=44505876"
+      }
+    ],
     "summary": "A beautiful, non-destructive, and GPU-accelerated RAW image editor built with performance in mind.",
     "timeline": {
       "daily": {
@@ -49443,7 +50517,24 @@
     "language": "Python",
     "license": "MIT",
     "name": "Maciek-roboblog/Claude-Code-Usage-Monitor",
-    "posts": [],
+    "posts": [
+      {
+        "author": "Maciej-roboblog",
+        "linked_url": "https://github.com/Maciek-roboblog/Claude-Code-Usage-Monitor",
+        "match_basis": "github_repo",
+        "metrics": {
+          "24": 358,
+          "6": 109,
+          "72": 912,
+          "before": 67,
+          "before_6": 52
+        },
+        "source": "HN",
+        "time": 1750326403,
+        "title": "Show HN: Claude Code Usage Monitor – real-time tracker to dodge usage cut-offs",
+        "url": "https://news.ycombinator.com/item?id=44317012"
+      }
+    ],
     "summary": "Real-time Claude Code usage monitor with predictions and warnings",
     "timeline": {
       "daily": {
@@ -50040,7 +51131,24 @@
     "language": "TypeScript",
     "license": "MIT",
     "name": "getomni-ai/zerox",
-    "posts": [],
+    "posts": [
+      {
+        "author": "themanmaran",
+        "linked_url": "https://github.com/getomni-ai/zerox",
+        "match_basis": "github_repo",
+        "metrics": {
+          "24": 517,
+          "6": 129,
+          "72": 778,
+          "before": 15,
+          "before_6": 1
+        },
+        "source": "HN",
+        "time": 1721753393,
+        "title": "Show HN: Zerox – Document OCR with GPT-mini",
+        "url": "https://news.ycombinator.com/item?id=41048194"
+      }
+    ],
     "summary": "OCR & Document Extraction using vision models",
     "timeline": {
       "daily": {
@@ -50550,7 +51658,22 @@
     "language": "Swift",
     "license": "MIT",
     "name": "KrishKrosh/TrackWeight",
-    "posts": [],
+    "posts": [
+      {
+        "author": "wtcactus",
+        "linked_url": "https://github.com/KrishKrosh/TrackWeight",
+        "match_basis": "github_repo",
+        "metrics": {
+          "6": 380,
+          "before": 166,
+          "before_6": 158
+        },
+        "source": "HN",
+        "time": 1753109473,
+        "title": "TrackWeight: Turn your MacBook's trackpad into a digital weighing scale",
+        "url": "https://news.ycombinator.com/item?id=44635808"
+      }
+    ],
     "summary": "Use your Mac trackpad as a weighing scale",
     "timeline": {
       "daily": {
@@ -50656,7 +51779,24 @@
     "language": "C++",
     "license": "GPL-3.0",
     "name": "vicinaehq/vicinae",
-    "posts": [],
+    "posts": [
+      {
+        "author": "aurellius",
+        "linked_url": "https://github.com/vicinaehq/vicinae",
+        "match_basis": "github_repo",
+        "metrics": {
+          "24": 107,
+          "6": 28,
+          "72": 147,
+          "before": 668,
+          "before_6": 2
+        },
+        "source": "HN",
+        "time": 1757448600,
+        "title": "Show HN: Vicinae – A native, Raycast-compatible launcher for Linux",
+        "url": "https://news.ycombinator.com/item?id=45188116"
+      }
+    ],
     "summary": "A focused launcher for your desktop - native, fast, extensible",
     "timeline": {
       "daily": {
@@ -51091,7 +52231,23 @@
     "language": "Shell",
     "license": "MIT",
     "name": "automazeio/ccpm",
-    "posts": [],
+    "posts": [
+      {
+        "author": "aroussi",
+        "linked_url": "https://github.com/automazeio/ccpm",
+        "match_basis": "github_repo",
+        "metrics": {
+          "24": 421,
+          "6": 180,
+          "72": 624,
+          "before": 0
+        },
+        "source": "HN",
+        "time": 1755685932,
+        "title": "Show HN: Project management system for Claude Code",
+        "url": "https://news.ycombinator.com/item?id=44960594"
+      }
+    ],
     "summary": "Project management skill system for Agents that uses GitHub Issues and Git worktrees for parallel agent execution.",
     "timeline": {
       "daily": {
@@ -51340,7 +52496,21 @@
     "language": "TypeScript",
     "license": "Apache-2.0",
     "name": "instantdb/instant",
-    "posts": [],
+    "posts": [
+      {
+        "author": "nezaj",
+        "linked_url": "https://github.com/instantdb/instant",
+        "match_basis": "github_repo",
+        "metrics": {
+          "6": 525,
+          "before": 1
+        },
+        "source": "HN",
+        "time": 1724346530,
+        "title": "Show HN: InstantDB – A Modern Firebase",
+        "url": "https://news.ycombinator.com/item?id=41322281"
+      }
+    ],
     "summary": "Instant is the best backend for AI-coded apps.  You get auth, permissions, storage, presence, and streams — everything you need to ship apps your users will love.",
     "timeline": {
       "daily": {
@@ -51623,7 +52793,22 @@
     "language": "Go",
     "license": "AGPL-3.0",
     "name": "mmulet/term.everything",
-    "posts": [],
+    "posts": [
+      {
+        "author": "mmulet",
+        "linked_url": "https://github.com/mmulet/term.everything",
+        "match_basis": "github_repo",
+        "metrics": {
+          "24": 256,
+          "6": 60,
+          "before": 0
+        },
+        "source": "HN",
+        "time": 1757423790,
+        "title": "Show HN: Term.everything – Run any GUI app in the terminal",
+        "url": "https://news.ycombinator.com/item?id=45181535"
+      }
+    ],
     "summary": "Run any GUI app in the terminal❗",
     "timeline": {
       "daily": {

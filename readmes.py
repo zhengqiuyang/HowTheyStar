@@ -23,6 +23,8 @@ def render(doc, stats, locales, experiment, language):
     ))]
     nav = [link(*entry) for entry in (
         ("index.html", "开源星图", "Star atlas"),
+        ("match.html", "找相似项目", "Find peers"),
+        ("evidence.html", "传播证据", "Evidence"),
         ("growth.html", "千星复盘", "First 1,000"),
         ("compare.html", "曲线对比", "Compare"),
         ("posts.html", "文案库", "Posts"),
@@ -37,6 +39,8 @@ def render(doc, stats, locales, experiment, language):
         tr("一个开源的 GitHub 增长观察站。对照项目早期获星记录与公开发布帖，看看增长从什么时候开始，哪些解释有证据支持。",
            "An open-source observatory for GitHub projects. Compare early star milestones with public posts to see when growth began and which explanations the evidence supports."),
         " · ".join(nav),
+        tr("输入项目用途或已收录的仓库地址，比较相似项目、早期帖子和获星节奏，导出 30 天试验计划。匹配在浏览器内完成，只有主动读取新仓库时才会请求 GitHub 的公开资料。",
+           "Describe a project or enter an indexed repository to find peers, compare early posts and export a 30-day experiment plan. Matching runs in your browser. Only an explicit lookup requests public GitHub metadata."),
         tr("按建仓、千星或早期传播时间浏览星图。点星读复盘，点底部项目数查看所选年份已显示的项目，清单按 UTC 季度分组。",
            "Explore the atlas by repository creation, 1,000th star or early coverage. Pick a star for its story. Click the count below the map to browse the selected year’s visible projects by quarter (UTC)."),
         tr("拖动旋转星图，用滚轮或双指缩放。点击项目星，跟随镜头查看从首星到千星的增长轨迹。按 Esc 或点击「返回星图」回到刚才的视角。星位和明暗与热度无关。",

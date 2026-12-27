@@ -26,11 +26,11 @@ GitHub Models 已退役。定时和手动任务默认在 GitHub 托管的 Ubuntu
 
 深度研究默认包含 HN、GitHub Release、Bluesky 公开搜索和项目 README、议题里的 X/Twitter 与 Reddit 引用。后两者默认只发现候选 URL，不判断其为首发，不参与增量计算。Bluesky 最多检索 50 条。公开搜索可能限流或不可用。API 命中必须指向同一仓库，按时间升序保留有限样本，最早记录不保证是作者首发。
 
-可选接入均使用仓库 Secrets，不要写入源码或日志。
+可选的 Reddit 访问令牌使用仓库 Secrets，不要写入源码或日志。
 
 - 经 Reddit 批准后可设置 REDDIT_ACCESS_TOKEN 调用 OAuth 搜索，最多取 100 条近期帖子。短期令牌需续期，否则显示请求失败。
-- X 近期搜索最多 50 条，可能收费。仅在同时设置 X_BEARER_TOKEN 和变量 ALLOW_X_API=true 时运行。默认不调用。
-- 本地检查 python -m unittest，构建 python build.py。推送 main 只构建并发布已有数据。手动或定时调度还会采集和推理。
+- 网站的 GitHub Actions 不传入 X 密钥，不调用 X 付费搜索。单独在本地运行采集器时，只有同时设置 X_BEARER_TOKEN 和 ALLOW_X_API=true 才会启用该接口，可能收费。
+- 本地检查 python -m unittest 和 node test_match.cjs，构建 python build.py。推送 main 只构建并发布已有数据。手动或定时调度还会采集和推理。
 
 ## 数据口径
 
@@ -79,3 +79,11 @@ GitHub Models 已退役。定时和手动任务默认在 GitHub 托管的 Ubuntu
 
 - 搜索仓库地址可能漏掉仅链接官网的早期讨论。对这类人工复核的记录，保留原帖 URL、帖子所链接的原始地址（linked_url）和现可访问的公告地址（announcement），核实发布主体与仓库的关系。仅凭项目同名不合并。
 - 例如 [Whisper 的 HN 讨论](https://news.ycombinator.com/item?id=32927360) 链接 [OpenAI 公告](https://openai.com/index/whisper/)，讨论中也有明确的仓库地址。帖子发布时间是 HN 的公开记录，不能当作官方文章的精确发布时间。帖后约 3 小时 49 分钟样本已达千次，缺少完整的帖后 6 小时窗口。
+
+## V0.8 · 从案例到发布计划
+
+- [找相似项目](https://zhengqiuyang.github.io/HowTheyStar/match.html) 使用浏览器中的案例库。填一句用途或粘贴已收录的仓库地址即可匹配。只有点击「读取公开仓库」才会从 GitHub 的公开仓库 API 获取简介、主题和语言。页面不要求令牌，不上传输入的简介，也不保存草稿。导出的 30 天计划基于规则、阶段和匹配样本，需自行决定是否执行。
+- 匹配以中英文关键词和同义词为基础，罕见的共同词权重较高，同一编程语言仅略微提高排序。不根据 Star 热度排序，不估计成功率。收录样本只包含完成千星里程碑的项目，存在幸存者偏差。
+- [传播证据](https://zhengqiuyang.github.io/HowTheyStar/evidence.html) 按项目展示最早查到的非 Release 帖。贴文时间严格早于第 1,000 次获星才计入覆盖率。仅比较有完整前后窗口的项目，空白代表不可计算。CSV 导出当前全部筛选结果。数据集中在 Hacker News，无法据此推断哪个平台最有效，也无法确认作者首发或因果。
+- 项目详情可将首星到千星的里程碑保存为 PNG。仅连接已观察到的点，横轴为实际时间。青色标记表示首星至千星之间最早查到的站外提及。图像仅在设备内生成，不会自动发帖。
+- 日常采集在扩展案例库后运行 `python enrich.py --write`。每次至多一次 HN Algolia 检索和一次 ClickHouse 合并查询。UTC 周日检索近 14 天，周一至周六按半月轮查历史样本。只接收时间合格、路径可核对的 GitHub 链接。新匹配记录保留原帖 URL、指向的 GitHub 地址与匹配依据。筛选窗口有结果上限，搜索不全面。离线测试不调用远程服务，增量任务失败不阻塞现有数据发布。

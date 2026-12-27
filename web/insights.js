@@ -144,6 +144,7 @@ if(view==='channels'){
   L('从帖文发布时间开始统计获星。多个帖子的观察期可能重叠，无法由此推算转化量或投资回报。',
    'Compare stars recorded after publication. Overlapping time windows prevent attribution of conversions or financial returns.'))
  root.innerHTML = `<div class="toolbar">
+  <a href="evidence.html" class="tag">${L('对照帖前帖后 6 小时','Compare before and after')} ↗</a>
   <select id="period" aria-label="${L('观察窗口','Observation window')}">
    ${[6,24,72].map(h=>`<option value="${h}" ${h===24?'selected':''}>${L('发帖后 '+h+' 小时',h+' hours after posting')}</option>`).join('')}
   </select>
