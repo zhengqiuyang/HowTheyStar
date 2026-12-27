@@ -5,6 +5,7 @@ import argparse
 
 import urllib.parse
 import howtheystar as h
+from cohort import verified
 
 
 def candidate(name):
@@ -12,7 +13,7 @@ def candidate(name):
     name=info["full_name"]
     row=dict(id=str(info["id"]),name=name,aliases=[name],created=info["created_at"])
     times=h.history(row)
-    if len(times)!=1000 or times[0]-h.epoch(row['created'])>30*86400 or times[-1]-times[0]>180*86400:
+    if not verified(row,times):
         return None
     posts=[]
     for fn in [h.hn,h.releases]:
@@ -45,7 +46,8 @@ def archive(names):
             h.warn(n,exc)
     with ThreadPoolExecutor(3) as pool:
         for r in pool.map(pull,[n for n in names if n.lower() not in seen and h.NAME.fullmatch(n)]):
-            if r and r["id"] not in known:
+            if r and r["id"] not in known and r["name"].lower() not in seen:
+                seen.add(r["name"].lower())
                 known.add(r["id"])
                 cases.append(r)
                 print(r["name"],len(r["posts"]),flush=True)

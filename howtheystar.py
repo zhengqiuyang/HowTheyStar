@@ -292,6 +292,8 @@ def measure(times, t):
         return {}
     i = bisect_left(times,t)
     result = {"before":i}
+    if times[0] <= t-21600:
+        result["before_6"]=i-bisect_left(times,t-21600)
     for h in [6,24,72]:
         end = t+h*3600
         if end <= times[-1]:

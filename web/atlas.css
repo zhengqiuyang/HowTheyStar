@@ -1,0 +1,119 @@
+/* Wide navigation and the seasonal sky */
+:root{--gold:#ffe0a7;--serif:Georgia,"Songti SC","STSong","Noto Serif SC","SimSun",serif}
+#top{position:relative;z-index:5;height:79px;justify-content:space-between;gap:20px;padding:0 4%;background:transparent}
+.home #top{border-color:transparent}
+#nav,.utility,.utility>a,.utility>button,.brand,.subnav summary{display:flex;align-items:center}
+#nav{gap:clamp(16px,2.15vw,40px);font-size:14px}
+#nav a,#nav summary{color:#c4c9dc;font-size:inherit}
+#nav a[aria-current],#nav .active,#nav a:hover,#nav summary:hover{color:var(--accent)}
+#nav>a[aria-current]{position:relative}
+#nav>a[aria-current]:before{content:"✦";position:absolute;top:97%;left:50%;transform:translateX(-50%);font-size:11px;color:var(--gold);text-shadow:0 0 10px #ffd492}
+.brand{margin:0;gap:8px}
+.utility{gap:22px}
+#lang{background:transparent;border:none;box-shadow:none;padding:0;font-weight:600}
+#lang .icon{display:block}
+.search,#lang{color:#d4d7ec}
+#menu{display:none}
+.subnav{position:relative;margin:0;padding:0;border:0}
+.subnav summary{gap:8px;list-style:none}
+.subnav summary::-webkit-details-marker{display:none}
+.subnav summary:after{content:"";width:5px;height:5px;transform:rotate(45deg);border-right:1px solid;border-bottom:1px solid;margin-top:-4px}
+.subnav>div{position:absolute;display:grid;white-space:nowrap;top:calc(100% + 13px);left:-18px;padding:7px;border-radius:12px;background:#101322;border:1px solid var(--line);box-shadow:0 14px 30px #0006}
+.subnav>div a{padding:9px 16px;border-radius:7px}
+.subnav>div a:hover{background:#ffffff0a}
+main,#end{max-width:1230px;margin:auto;padding-inline:32px}
+main{padding-top:46px}
+#end span{margin-right:auto}
+#end{justify-content:flex-end;gap:25px}
+#today{scroll-margin-top:32px;margin-top:34px}
+#today h1{font-size:28px}
+.home{background:#060813}
+.home:before{display:none}
+.home main{padding-top:0}
+#atlas{position:relative;isolation:isolate;color:#fff;width:100vw;left:50%;transform:translateX(-50%);margin-top:-79px;min-height:800px;height:98svh;max-height:1150px;display:flex;flex-direction:column;align-items:center;overflow:clip;padding-top:clamp(107px,13svh,174px);background:#060813}
+html{overflow-x:clip}
+.space{position:absolute;inset:0;z-index:-2;background:linear-gradient(180deg,#04051236 0%,transparent 48%,transparent 86%,#060813 99%),url(horizon.webp) center / 100% 100% no-repeat}
+.atlasTitle{text-align:center}
+.atlasKicker{display:flex;align-items:center;justify-content:center;gap:14px;color:var(--gold);font:11px/1.3 Georgia,serif;letter-spacing:.32em}
+.atlasKicker i{height:1px;width:44px;background:linear-gradient(90deg,transparent,#ffdca6aa)}
+.atlasKicker i:last-child{transform:rotate(180deg)}
+.atlasTitle h1{font:500 clamp(54px,4.9vw,80px)/1.28 var(--serif);letter-spacing:.2em;padding-left:.2em;margin:11px 0 7px;text-shadow:0 3px 42px #cecaff73;color:#fff5df}
+html[lang=en] .atlasTitle h1{letter-spacing:-.045em;padding-left:0}
+.atlasTitle p{font-size:15px;letter-spacing:.075em;color:#c2c9e4}
+#modes{display:flex;align-items:center;justify-content:center;gap:25px;margin-top:clamp(14px,2.7vh,35px)}
+#modes button{padding:6px 4px;color:#b7bdd7;font-size:14px;letter-spacing:.05em;position:relative}
+#modes button[aria-pressed=true],#modes button:hover{color:var(--gold)}
+#modes button[aria-pressed=true]:after{content:"";position:absolute;left:8%;right:8%;bottom:0;height:1px;background:linear-gradient(90deg,transparent,#ffe6b5,transparent)}
+#constellations{display:grid;grid-template-columns:repeat(4,1fr);width:min(93%,1640px);margin:1.5vh auto 0;flex:1;min-height:270px;align-content:stretch}
+.sign{position:relative;height:83%;margin-inline:3%}
+.sign0{margin-top:10%}
+.sign1{margin-top:0}
+.sign2{margin-top:4%}
+.sign3{margin-top:13%}
+.connect{position:absolute;inset:0;width:100%;height:100%;stroke:#bbd4ff96;stroke-width:1;fill:none;filter:drop-shadow(0 0 4px #bcd5ff);pointer-events:none}
+.starpoint{position:absolute;border-radius:50%;width:26px;height:26px;transform:translate(-50%,-50%);display:grid;place-items:center;z-index:1;color:#bddbff}
+.starpoint>*,.starpoint:before{pointer-events:none}
+.starpoint:before{content:"";position:absolute;border-radius:50%;background:currentColor;box-shadow:0 0 6px 2px currentColor,0 0 15px 4px currentColor;opacity:.57;width:3px;height:3px}
+.starpoint svg{width:10px;animation:shine 3.7s infinite alternate ease-in-out;animation-delay:var(--delay);overflow:visible}
+.starpoint.middle svg{width:22px;color:#f2f9ff}
+.starpoint.major{z-index:2;color:#ffda91}
+.starpoint.major svg{width:44px;position:absolute;color:#fff4cc;filter:drop-shadow(0 0 6px #ffbf56)}
+.starpoint.major:before{width:6px;height:6px;box-shadow:0 0 16px 5px #ffc25d,0 0 38px 11px #ffad4e91}
+.starpoint span{display:none;position:absolute;white-space:nowrap;max-width:190px;overflow:hidden;text-overflow:ellipsis;font-size:14px;font-weight:500;color:white;letter-spacing:.015em;top:93%;text-shadow:0 1px 5px black,0 0 10px #030410,0 0 6px #060814}
+.starpoint.major span{display:block}
+.sign0 .starpoint.major:not(.leftward) span{left:0}
+.starpoint.major.leftward span{top:auto;bottom:100%}
+.starpoint:focus-visible,.starpoint:hover{z-index:4;color:var(--gold)}
+.starpoint:hover span,.starpoint:focus-visible span{display:block;background:#080c1be6;border:1px solid #ffe1b66b;border-radius:8px;padding:4px 10px;color:var(--gold)}
+.starpoint:hover svg,.starpoint:focus-visible svg{width:36px;position:absolute;animation:none}
+.signName{display:grid;justify-items:center;position:absolute;top:83%;left:50%;transform:translateX(-50%);gap:4px;white-space:nowrap;width:max-content;color:#f9e4bd;z-index:2;text-shadow:0 1px 8px #0b0c21}
+.signName strong{font:500 clamp(19px,1.7vw,27px)/1.2 var(--serif);letter-spacing:.32em;padding-left:.32em}
+html[lang=en] .signName strong{letter-spacing:.04em;padding-left:0}
+.signName small{color:#cbd0eb;font-size:12px;letter-spacing:.08em}
+.signName:hover{filter:drop-shadow(0 0 7px #ffd79480)}
+.telescope{flex:none;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:clamp(8px,1.6vh,22px);height:23%;padding:0 0 2vh}
+.phase{display:flex;align-items:center;justify-content:center;gap:12px;color:#d9deee;font-size:13px;text-shadow:0 1px 5px #02040a}
+#play{color:#ffdda2;border-right:1px solid #ffffff42;padding-right:14px;white-space:nowrap}
+#explain{display:flex;align-items:center}
+#explain .icon{width:15px;height:15px}
+#years{display:flex;font:14px/1.5 var(--mono);gap:clamp(10px,2.65vw,44px);background:linear-gradient(90deg,transparent,#8f97bb77 13%,#8f97bb77 87%,transparent) center 9px / 100% 1px no-repeat}
+#years button{position:relative;padding:23px 2px 0;color:#abb5d1}
+#years button:before{content:"";position:absolute;top:7px;left:50%;transform:translateX(-50%);height:5px;width:5px;background:currentColor;border-radius:50%}
+#years button[aria-pressed=true],#years button:enabled:hover,.below:hover{color:var(--gold)}
+#years button[aria-pressed=true]:before{content:"✦";top:-5px;background:none;font-size:21px;height:auto;width:auto;text-shadow:0 0 14px #ffc369}
+.below{font-size:12px;color:#a4abc1;letter-spacing:.09em;margin-top:1vh}
+.starTitle{font-size:32px;margin-top:9px}
+.detailActions{margin-top:20px;font-size:14px}
+dialog{overscroll-behavior:contain;max-height:90dvh;width:min(575px,94vw)}
+dialog .moment{overflow-wrap:anywhere}
+@keyframes shine{0%{opacity:.77;transform:scale(.88)}100%{opacity:1;transform:scale(1.08)}}
+@media(min-width:1051px) and (max-width:1240px){#top{padding-inline:2.5%;gap:12px}#nav{gap:18px;font-size:13px}.utility{gap:15px}}
+@media(max-width:1050px){
+ #menu{display:flex}#nav{display:none}#top{padding-inline:4%;height:68px}
+ #atlas{margin-top:-68px}
+ .show #nav{display:grid;position:absolute;top:100%;left:4%;right:4%;grid-template-columns:1fr 1fr;align-items:start;gap:3px 14px;padding:18px;background:#111426f7;box-shadow:0 20px 50px #0009;border:1px solid var(--line);border-radius:16px}
+ #nav>a,#nav summary{padding:9px}#nav>a[aria-current]:before{display:none}
+ .subnav>div{position:static;padding:0;background:transparent;box-shadow:none;border:none}
+ .starpoint span{max-width:132px;font-size:12px}
+}
+@media(max-width:760px){
+ main,#end{padding-inline:4%}#end{gap:12px;justify-content:flex-start}#end span{width:100%}
+ #today h1{font-size:22px}
+ .utility{gap:16px}.brand{font-size:18px;gap:4px}.brand img{width:31px}.github svg{width:18px}
+ #atlas{height:max(100svh,850px);padding-top:91px;max-height:1050px}
+ .space{background-size:100% 100%,172% 100%}
+ .atlasTitle h1{font-size:43px}.atlasKicker{font-size:9px}.atlasTitle p{font-size:13px;letter-spacing:0}
+ html[lang=en] .atlasTitle h1{font-size:clamp(28px,8.9vw,46px)}
+ #modes{gap:16px;margin:16px 0 0}#modes button{font-size:13px}
+ #constellations{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:1fr 1fr;width:94%;margin-top:12px}
+ .sign{height:87%;margin:0 6%}
+ .signName strong{font-size:18px}.signName small{font-size:10px}
+ .starpoint{height:21px;width:21px}.starpoint.major svg{width:31px}
+ .starpoint.major span{max-width:100px;font-size:11px}
+ .starpoint:not(.leftward) span{left:0}.starpoint.leftward span{right:0}
+ .telescope{height:22%;gap:11px;padding-bottom:3.5vh}.phase{font-size:12px;gap:7px}#play{padding-right:8px}
+ #years{gap:0;justify-content:space-between;width:94vw;font-size:12px}
+ .below{margin-top:0}
+ dialog{padding:20px}
+}
+@media(max-width:400px){.utility{gap:13px}.utility .github{display:none}.atlasTitle p{font-size:12px}#years{font-size:11px}.phase{font-size:11px}.brand{font-size:17px}}

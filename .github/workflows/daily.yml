@@ -12,7 +12,7 @@ on:
 
 permissions:
   contents: write
-
+  actions: read
 
 concurrency:
   group: howtheystar-daily
@@ -43,7 +43,6 @@ jobs:
         if: github.event_name != 'push'
         env:
           GH_TOKEN: ${{ github.token }}
-
           DAY: ${{ inputs.day }}
           REDDIT_ACCESS_TOKEN: ${{ secrets.REDDIT_ACCESS_TOKEN }}
           X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
@@ -61,16 +60,27 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: python insights.py
+      - name: Record HowTheyStar public experiment
+        continue-on-error: true
+        if: github.event_name != 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python experiment.py
+      - name: Localize new entries
+        if: github.event_name != 'push'
+        run: |
+          python localize.py
+          python readmes.py
+      - run: python build.py
       - name: Publish on default branch
         if: github.event_name != 'push'
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add README.md data reports
+          git add README.md README.en.md data reports
           git diff --cached --quiet && exit 0
           git commit -m "Update HowTheyStar daily research"
           git push
-      - run: python build.py
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site

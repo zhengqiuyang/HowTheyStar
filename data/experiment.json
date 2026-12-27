@@ -1,0 +1,61 @@
+{
+  "checkpoints": [
+    {
+      "date": "2027-01-03",
+      "days": 7,
+      "net_stars": null,
+      "status": "pending"
+    },
+    {
+      "date": "2027-01-26",
+      "days": 30,
+      "net_stars": null,
+      "status": "pending"
+    }
+  ],
+  "created_at": "2026-12-23T17:29:29Z",
+  "events": [
+    {
+      "at": "2026-12-23T17:34:53Z",
+      "date": "2026-12-23",
+      "sha": "fd7987cb10cdb94baa20f73649fe7a66fa66d64d",
+      "url": "https://github.com/zhengqiuyang/HowTheyStar/actions/runs/51395822757",
+      "version": "V0.3"
+    },
+    {
+      "at": "2026-12-23T17:46:30Z",
+      "date": "2026-12-23",
+      "sha": "fd8857b2b004322daeefdd2d5a58976b8cd67bd3",
+      "url": "https://github.com/zhengqiuyang/HowTheyStar/actions/runs/51398227962",
+      "version": "V0.4"
+    },
+    {
+      "at": "2026-12-24T00:42:55Z",
+      "date": "2026-12-24",
+      "sha": "cab4bbd90a5c6f229cf4439771723673ca69e81c",
+      "url": "https://github.com/zhengqiuyang/HowTheyStar/actions/runs/51475480847",
+      "version": "V0.5"
+    },
+    {
+      "at": "2026-12-24T00:51:50Z",
+      "date": "2026-12-24",
+      "sha": "2f1511abd7bb112dc42bb14c8a23f29ce3908cee",
+      "url": "https://github.com/zhengqiuyang/HowTheyStar/actions/runs/51476832592",
+      "version": "V0.6"
+    }
+  ],
+  "id": 1509005827,
+  "milestones": [],
+  "repo": "zhengqiuyang/HowTheyStar",
+  "snapshots": [
+    {
+      "date": "2026-12-27",
+      "forks": 0,
+      "observed_at": "2026-12-27T17:09:20Z",
+      "open_issues": 0,
+      "stars": 0
+    }
+  ],
+  "source": "https://api.github.com/repos/zhengqiuyang/HowTheyStar",
+  "url": "https://github.com/zhengqiuyang/HowTheyStar"
+}
