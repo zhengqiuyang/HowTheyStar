@@ -14,24 +14,24 @@ Drag to orbit, then scroll or pinch to zoom. Select a star to follow its path to
 
 [![2025 star atlas](preview/atlas-en.jpg)](https://zhengqiuyang.github.io/HowTheyStar/index.html?year=2025&sky=stars&lang=en)
 
-**790 project profiles · 743 first-1,000 cases · 567 launch posts**
+**795 project profiles · 743 first-1,000 cases · 567 launch posts**
 
-## Latest digest · 2026-12-26 UTC
+## Latest digest · 2026-12-27 UTC
 
-Read 24/24 hourly files from GH Archive. [Web edition](https://zhengqiuyang.github.io/HowTheyStar/2026-12-26.html?lang=en#today) · [Full report in Chinese](reports/2026-12-26.md) · [Data](data/2026-12-26.json)
+Read 24/24 hourly files from GH Archive. [Web edition](https://zhengqiuyang.github.io/HowTheyStar/2026-12-27.html?lang=en#today) · [Full report in Chinese](reports/2026-12-27.md) · [Data](data/2026-12-27.json)
 
 | Project | Score | Stars observed | Total at snapshot | Overview |
 |---|---:|---:|---:|---|
-| [fursonek/smooth](https://github.com/fursonek/smooth) | 53.12 | 23 | 7,072 | A Windows 11 bar, home panel, Start menu and window switcher built in Rust. |
-| [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | 51.05 | 18 | 3,493 | A code-driven filmmaking tool written in Blood. |
-| [yetone/alma](https://github.com/yetone/alma) | 47.69 | 12 | 6,380 | An AI agent runtime and graphical client for herdr on desktop and mobile. |
-| [arezoumarita2-spec/ai-image-video-generators-no-filter](https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter) | 47.69 | 12 | 2,419 | Compare AI image and video generators by output quality, consistency and cost. |
-| [pingdotgg/t3os](https://github.com/pingdotgg/t3os) | 45.37 | 9 | 1,477 | An operating system for agents in early alpha. |
-| [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | 45.37 | 9 | 2,495 | A single-file headless browser built in Blood with screenshots and automation interfaces. |
-| [User-fpj/-NSFW-AI-Image-Video-Generator](https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator) | 45.37 | 9 | 1,860 | A comparison of AI companion and media generation services by price, features and privacy settings. |
-| [everettjf/PocketNT](https://github.com/everettjf/PocketNT) | 43.77 | 8 | 831 | A user-mode NT kernel for running Windows ARM64 applications on Android. |
-| [rysana-os/ftlc](https://github.com/rysana-os/ftlc) | 42.22 | 6 | 1,180 | A compiler for C and C++. |
-| [brocketdesign/cat-cursor](https://github.com/brocketdesign/cat-cursor) | 42.04 | 6 | 952 | Replace the Mac pointer with a customizable animated cat, fox or rabbit. |
+| [fursonek/smooth](https://github.com/fursonek/smooth) | 53.48 | 24 | 9,726 | A Windows 11 bar, home panel, Start menu and window switcher built in Rust. |
+| [superdesk-one/superdesk](https://github.com/superdesk-one/superdesk) | 51.50 | 19 | 2,051 | AI analytic desk + Hybrid terminal for tokenized stocks, RWA, IPOs and crypto. MCP server for AI agents + Telegram alerts |
+| [jualatikah/rob](https://github.com/jualatikah/rob) | 50.07 | 16 | 2,719 | jualatikah/rob is a tool for processing text, primarily focused on text cleaning and preprocessing, and supports text processing for multiple languages, including but not limited to English, Spanish, and French. |
+| [User-fpj/-NSFW-AI-Image-Video-Generator](https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator) | 49.53 | 15 | 2,615 | A comparison of AI companion and media generation services by price, features and privacy settings. |
+| [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | 47.69 | 12 | 3,703 | A single-file headless browser built in Blood with screenshots and automation interfaces. |
+| [ThornMinister31/Lossless-Scaling-Desktop](https://github.com/ThornMinister31/Lossless-Scaling-Desktop) | 46.98 | 11 | 1,645 | Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms |
+| [canaone-ca/canada-one](https://github.com/canaone-ca/canada-one) | 45.37 | 9 | 1,914 | Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services. |
+| [LiteLoaderCC/LiteloaderCC](https://github.com/LiteLoaderCC/LiteloaderCC) | 43.40 | 7 | 1,864 | 轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯ |
+| [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | 42.22 | 6 | 4,994 | A code-driven filmmaking tool written in Blood. |
+| [rysana-os/ftlc](https://github.com/rysana-os/ftlc) | 40.85 | 5 | 1,784 | A compiler for C and C++. |
 
 ## Reading the numbers
 
@@ -41,7 +41,7 @@ Daily counts use public WatchEvents in UTC. Repository star totals are snapshots
 
 ## [Open growth experiment](https://zhengqiuyang.github.io/HowTheyStar/experiment.html?lang=en)
 
-We track HowTheyStar itself. The first observation on 2026-12-27 recorded 0 stars. At 2026-12-27T17:09:20Z the repository had 0 stars and 0 forks.
+We track HowTheyStar itself. The first observation on 2026-12-27 recorded 0 stars. At 2026-12-28T09:58:12Z the repository had 0 stars and 0 forks.
 
 [Protocol](EXPERIMENT.md) · [Snapshots and builds](data/experiment.json)
 

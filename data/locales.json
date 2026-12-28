@@ -951,6 +951,10 @@
     "en": "A macOS agent that uses Gemma and Apple Core AI to interpret the screen and suggest actions locally.",
     "zh": "在 Mac 本地用 Gemma 与 Apple Core AI 识别屏幕内容并建议操作。"
   },
+  "1504236714": {
+    "en": "AI analytic desk + Hybrid terminal for tokenized stocks, RWA, IPOs and crypto. MCP server for AI agents + Telegram alerts",
+    "zh": "superdesk-one/superdesk 是用于 tokenized stocks, RWA, IPOs 和 crypto 的 AI 分析台 + 混合终端。MCP 服务器用于 AI 代理 + Telegram 提醒。"
+  },
   "1504335604": {
     "en": "A protocol for connecting language models to user-controlled services through links.",
     "zh": "让大语言模型通过链接连接用户所控制服务的协议。"
@@ -987,6 +991,10 @@
     "en": "A rolling denoising method that lets vision-language-action models reason and act concurrently.",
     "zh": "用异步连续时间滚动去噪让视觉语言动作模型同时进行推理与执行。"
   },
+  "1508749659": {
+    "en": "jualatikah/rob is a tool for processing text, primarily focused on text cleaning and preprocessing, and supports text processing for multiple languages, including but not limited to English, Spanish, and French.",
+    "zh": "jualatikah/rob 是一个用于处理文本的工具，主要功能是进行文本的清洗和预处理。它支持多种语言的文本处理，包括但不限于英语、西班牙语、法语等。"
+  },
   "1509446859": {
     "en": "A Claude Code skill that uses revenue data to inform paywall and pricing rollout decisions.",
     "zh": "结合营收数据辅助判断付费墙和定价方案是否上线或回滚的 Claude Code 技能。"
@@ -998,6 +1006,10 @@
   "1509859313": {
     "en": "Compare AI image and video generators by output quality, consistency and cost.",
     "zh": "从生成质量、一致性和单次成本比较 AI 图片与视频工具。"
+  },
+  "1509944576": {
+    "en": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
+    "zh": "canaone-ca/canada-one：探索九个迷你应用，了解加拿大生活，包含英文和俄文指南，涉及交通、天气和本地服务。"
   },
   "1510069953": {
     "en": "An AI agent runtime and graphical client for herdr on desktop and mobile.",
@@ -1034,6 +1046,10 @@
   "1511970976": {
     "en": "A user-mode NT kernel for running Windows ARM64 applications on Android.",
     "zh": "在 Android 用户空间运行 Windows ARM64 应用的 NT 内核实现。"
+  },
+  "1512301627": {
+    "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+    "zh": "ThornMinister31/Lossless-Scaling-Desktop 是一个用于调整图片和视频大小的多功能应用程序，可在不同平台上确保在任何分辨率下保持清晰度。该工具支持多种格式和算法，可在不损失质量的情况下进行缩放。"
   },
   "1512882431": {
     "en": "A comparison of AI companion and media generation services by price, features and privacy settings.",

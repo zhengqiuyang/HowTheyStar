@@ -1,0 +1,1196 @@
+{
+  "alerts": [
+    {
+      "base": null,
+      "date": "2026-12-27",
+      "events": 5,
+      "id": "1509069760",
+      "name": "geliatikah/solara",
+      "samples": 0,
+      "stars": 732,
+      "tags": [
+        "千星前新秀"
+      ]
+    }
+  ],
+  "date": "2026-12-27",
+  "missing": [],
+  "projects": [
+    {
+      "ai": true,
+      "ai_reason": "可能开发者在定制Windows 11界面时，能省去自行编写复杂UI组件的步骤。",
+      "aliases": [
+        "fursonek/smooth"
+      ],
+      "analysis": "样本中未检出单日显著突增，暂不能判断传播原因。 模型推测：可能开发者在定制Windows 11界面时，能省去自行编写复杂UI组件的步骤。",
+      "basis": "ClickHouse 公开获星事件",
+      "channels": {
+        "Bluesky": "请求失败",
+        "GitHub": "完成",
+        "Reddit": "公开引用",
+        "X": "公开引用"
+      },
+      "created": "2026-12-24T22:29:12Z",
+      "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "digest": "b1768f2da7e4a6807897d431bf45d54da8a82f768033f7bfefef2ee8f23383ad",
+      "events": 24,
+      "forks": 1023,
+      "id": "1510691550",
+      "language": "Rust",
+      "leads": [],
+      "license": "GPL-3.0",
+      "model": "Qwen3-4B",
+      "name": "fursonek/smooth",
+      "new_search": true,
+      "posts": [
+        {
+          "author": "github-actions[bot]",
+          "metrics": {},
+          "source": "Release",
+          "time": 1798157577,
+          "title": "Smooth 0.2.0",
+          "url": "https://github.com/fursonek/smooth/releases/tag/v0.2.0"
+        },
+        {
+          "author": "github-actions[bot]",
+          "metrics": {},
+          "source": "Release",
+          "time": 1798160863,
+          "title": "Smooth 0.3.0",
+          "url": "https://github.com/fursonek/smooth/releases/tag/v0.3.0"
+        },
+        {
+          "author": "github-actions[bot]",
+          "metrics": {},
+          "source": "Release",
+          "time": 1798161835,
+          "title": "Smooth 0.3.1",
+          "url": "https://github.com/fursonek/smooth/releases/tag/v0.3.1"
+        }
+      ],
+      "score": 53.48,
+      "snapshot": "2026-12-28T09:57:17+00:00",
+      "stars": 9726,
+      "summary": "fursonek/smooth 是一个用于 Windows 11 的条状面板、开始菜单和窗口切换器，使用 Rust 编写。",
+      "timeline": {
+        "daily": {},
+        "milestones": {},
+        "records": 0,
+        "spikes": []
+      },
+      "topics": [],
+      "unavailable": [
+        "stargazers"
+      ]
+    },
+    {
+      "ai": true,
+      "ai_reason": "可能金融从业者在处理tokenized stocks、RWA、IPOs和crypto时，能省去手动整理和分析数据的步骤。",
+      "aliases": [
+        "superdesk-one/superdesk"
+      ],
+      "analysis": "样本中未检出单日显著突增，暂不能判断传播原因。 模型推测：可能金融从业者在处理tokenized stocks、RWA、IPOs和crypto时，能省去手动整理和分析数据的步骤。",
+      "basis": "ClickHouse 公开获星事件",
+      "channels": {
+        "Bluesky": "请求失败",
+        "GitHub": "完成",
+        "Reddit": "公开引用",
+        "X": "公开引用"
+      },
+      "created": "2026-12-20T10:29:22Z",
+      "description": "AI analytic desk + Hybrid terminal for tokenized stocks, RWA, IPOs and crypto. MCP server for AI agents + Telegram alerts",
+      "digest": "62b44e3e747e6dc39cc18bfb73d22f2cdc08e47ddab7f8d6d4f98a40de21a55f",
+      "events": 19,
+      "forks": 1,
+      "id": "1504236714",
+      "language": null,
+      "leads": [],
+      "license": "未确认",
+      "model": "Qwen3-4B",
+      "name": "superdesk-one/superdesk",
+      "new_search": true,
+      "posts": [],
+      "score": 51.5,
+      "snapshot": "2026-12-28T09:57:17+00:00",
+      "stars": 2051,
+      "summary": "superdesk-one/superdesk 是用于 tokenized stocks, RWA, IPOs 和 crypto 的 AI 分析台 + 混合终端。MCP 服务器用于 AI 代理 + Telegram 提醒。",
+      "timeline": {
+        "daily": {},
+        "milestones": {},
+        "records": 0,
+        "spikes": []
+      },
+      "topics": [
+        "ai-agents",
+        "aster",
+        "binance",
+        "bybit",
+        "coingecko",
+        "coinmarketcap",
+        "crypto",
+        "crypto-screener"
+      ],
+      "unavailable": [
+        "stargazers"
+      ]
+    },
+    {
+      "ai": true,
+      "ai_reason": "可能用于多语言客服系统中，省去人工筛选和翻译文本的步骤。",
+      "aliases": [
+        "jualatikah/rob"
+      ],
+      "analysis": "样本中未检出单日显著突增，暂不能判断传播原因。 模型推测：可能用于多语言客服系统中，省去人工筛选和翻译文本的步骤。",
+      "basis": "ClickHouse 公开获星事件",
+      "channels": {
+        "Bluesky": "请求失败",
+        "GitHub": "完成",
+        "Reddit": "公开引用",
+        "X": "公开引用"
+      },
+      "created": "2026-12-23T14:07:35Z",
+      "description": "",
+      "digest": "03cfa574908fc138c087660fd6d2eebe117bf5a3b0061cab138bf9b3ada3913e",
+      "events": 16,
+      "forks": 4,
+      "id": "1508749659",
+      "language": "CSS",
+      "leads": [],
+      "license": "NOASSERTION",
+      "model": "Qwen3-4B",
+      "name": "jualatikah/rob",
+      "new_search": true,
+      "posts": [],
+      "score": 50.07,
+      "snapshot": "2026-12-28T09:57:17+00:00",
+      "stars": 2719,
+      "summary": "jualatikah/rob 是一个用于处理文本的工具，主要功能是进行文本的清洗和预处理。它支持多种语言的文本处理，包括但不限于英语、西班牙语、法语等。",
+      "timeline": {
+        "daily": {},
+        "milestones": {},
+        "records": 0,
+        "spikes": []
+      },
+      "topics": [
+        "rob-run-cheat-overlay"
+      ],
+      "unavailable": [
+        "stargazers"
+      ]
+    },
+    {
+      "ai": true,
+      "aliases": [
+        "User-fpj/-NSFW-AI-Image-Video-Generator"
+      ],
+      "created": "2026-12-26T18:25:56Z",
+      "description": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/",
+      "digest": "f900df28e0caa4c0fdfbb950f85eed6a83dafe225be60ae0ba071680b6fa7dd0",
+      "events": 15,
+      "forks": 4,
+      "id": "1512882431",
+      "language": null,
+      "license": "未确认",
+      "model": "Qwen3-4B",
+      "name": "User-fpj/-NSFW-AI-Image-Video-Generator",
+      "new_search": true,
+      "score": 49.53,
+      "snapshot": "2026-12-28T09:57:17+00:00",
+      "stars": 2615,
+      "summary": "User-fpj/-NSFW-AI-Image-Video-Generator 是用于生成AI图像和视频的平台，用户可以比较2026年的AI伴侣、NSFW聊天和AI图像及视频生成平台。",
+      "topics": [
+        "ai-chatbot",
+        "ai-futa-generator",
+        "ai-futanari-generator",
+        "ai-generated-futa",
+        "ai-image-generator-free",
+        "image-to-video-ai",
+        "uncensored-ai-chat",
+        "uncensored-ai-image-video-generator"
+      ]
+    },
+    {
+      "ai": true,
+      "aliases": [
+        "context-dot-dev/blood-browser"
+      ],
+      "created": "2026-12-25T22:36:33Z",
+      "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+      "digest": "63075fd99389781ed4a44a8a48c9c21fee5f0a98cd52b26f54d125774a9ff143",
+      "events": 12,
+      "forks": 258,
+      "id": "1511877451",
+      "language": "JavaScript",
+      "license": "MIT",
+      "model": "Qwen3-4B",
+      "name": "context-dot-dev/blood-browser",
+      "new_search": true,
+      "score": 47.69,
+      "snapshot": "2026-12-28T09:57:17+00:00",
+      "stars": 3703,
+      "summary": "context-dot-dev/blood-browser 是用 Blood 从头编写的一个无头浏览器。该浏览器包含 HTML、Markdown、截图、Playwright、Puppeteer、Selenium 和 MCP 的功能，全部包含在一个文件中。",
+      "topics": [
+        "automation",
+        "blood",
+        "browser",
+        "cdp",
+        "headless-browser",
+        "mcp",
+        "playwright",
+        "puppeteer"
+      ]
+    },
+    {
+      "ai": true,
+      "aliases": [
+        "ThornMinister31/Lossless-Scaling-Desktop"
+      ],
+      "created": "2026-12-26T08:38:17Z",
+      "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+      "digest": "c11e7a70219a4f25ef241bb9e0891faf67f1e2757bd84292b541b3d34741963c",
+      "events": 11,
+      "forks": 1,
+      "id": "1512301627",
+      "language": "HTML",
+      "license": "未确认",
+      "model": "Qwen3-4B",
+      "name": "ThornMinister31/Lossless-Scaling-Desktop",
+      "new_search": true,
+      "score": 46.98,
+      "snapshot": "2026-12-28T09:57:17+00:00",
+      "stars": 1645,
+      "summary": "ThornMinister31/Lossless-Scaling-Desktop 是一个用于调整图片和视频大小的多功能应用程序，可在不同平台上确保在任何分辨率下保持清晰度。该工具支持多种格式和算法，可在不损失质量的情况下进行缩放。",
+      "topics": [
+        "lossless-scal-download",
+        "lossless-scaling-3-dlss4-unl-2026",
+        "lossless-scaling-git-version",
+        "lossless-scaling-patched"
+      ]
+    },
+    {
+      "ai": true,
+      "aliases": [
+        "canaone-ca/canada-one"
+      ],
+      "created": "2026-12-24T10:10:00Z",
+      "description": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
+      "digest": "6502ad3cd8adb7c91a154f37f9ea52206c686f806c9de152636831afddb3cbf1",
+      "events": 9,
+      "forks": 4,
+      "id": "1509944576",
+      "language": "JavaScript",
+      "license": "CC-BY-4.0",
+      "model": "Qwen3-4B",
+      "name": "canaone-ca/canada-one",
+      "new_search": true,
+      "score": 45.37,
+      "snapshot": "2026-12-28T09:57:17+00:00",
+      "stars": 1914,
+      "summary": "canaone-ca/canada-one：探索九个迷你应用，了解加拿大生活，包含英文和俄文指南，涉及交通、天气和本地服务。",
+      "topics": [
+        "accessibility",
+        "canada",
+        "city-guide",
+        "classifieds",
+        "english-language",
+        "local-news",
+        "newcomers",
+        "offline-first"
+      ]
+    },
+    {
+      "ai": true,
+      "aliases": [
+        "LiteLoaderCC/LiteloaderCC"
+      ],
+      "created": "2026-12-23T04:35:10Z",
+      "description": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
+      "digest": "13e59dd0498939848e6e6de06bdfd020ccb58bdd1962f1aafe65e7404fa15eaf",
+      "events": 7,
+      "forks": 221,
+      "id": "1508117110",
+      "language": "JavaScript",
+      "license": "NOASSERTION",
+      "model": "Qwen3-4B",
+      "name": "LiteLoaderCC/LiteloaderCC",
+      "new_search": true,
+      "score": 43.4,
+      "snapshot": "2026-12-28T09:57:17+00:00",
+      "stars": 1864,
+      "summary": "LiteLoaderCC/LiteloaderCC 是轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
+      "topics": []
+    },
+    {
+      "ai": true,
+      "aliases": [
+        "anomalyco/bloodshot"
+      ],
+      "created": "2026-12-25T22:13:37Z",
+      "description": "A code-first film studio written in Blood",
+      "digest": "91539b11ba8a6dc68cb6343d67c04ef872aeb374caa267c7fcc6ca9bae4b45ab",
+      "events": 6,
+      "forks": 260,
+      "id": "1511861985",
+      "language": "C",
+      "license": "MIT",
+      "model": "Qwen3-4B",
+      "name": "anomalyco/bloodshot",
+      "new_search": true,
+      "score": 42.22,
+      "snapshot": "2026-12-28T09:57:17+00:00",
+      "stars": 4994,
+      "summary": "anomalyco/bloodshot 是一个用 Blood 编写的代码优先电影制片厂。该工作室的用途是制作电影。",
+      "topics": []
+    },
+    {
+      "ai": true,
+      "aliases": [
+        "rysana-os/ftlc"
+      ],
+      "created": "2026-12-25T16:00:50Z",
+      "description": "FTLC is a C and C++ compiler",
+      "digest": "91e072bb296b887900ec46613ccfa978cfb07f21bdb37ff5860820ca43268c18",
+      "events": 5,
+      "forks": 108,
+      "id": "1511554330",
+      "language": "C++",
+      "license": "NOASSERTION",
+      "model": "Qwen3-4B",
+      "name": "rysana-os/ftlc",
+      "new_search": true,
+      "score": 40.85,
+      "snapshot": "2026-12-28T09:57:17+00:00",
+      "stars": 1784,
+      "summary": "rysana-os/ftlc 是一个 C 和 C++ 编译器。FTLC 是一个 C 和 C++ 编译器。",
+      "topics": []
+    }
+  ],
+  "watch": [
+    {
+      "events": 24,
+      "id": "1510691550",
+      "name": "fursonek/smooth",
+      "new_search": true,
+      "stars": 9726
+    },
+    {
+      "events": 19,
+      "id": "1504236714",
+      "name": "superdesk-one/superdesk",
+      "new_search": true,
+      "stars": 2051
+    },
+    {
+      "events": 16,
+      "id": "1508749659",
+      "name": "jualatikah/rob",
+      "new_search": true,
+      "stars": 2719
+    },
+    {
+      "events": 15,
+      "id": "1512882431",
+      "name": "User-fpj/-NSFW-AI-Image-Video-Generator",
+      "new_search": true,
+      "stars": 2615
+    },
+    {
+      "events": 12,
+      "id": "1511877451",
+      "name": "context-dot-dev/blood-browser",
+      "new_search": true,
+      "stars": 3703
+    },
+    {
+      "events": 11,
+      "id": "1512301627",
+      "name": "ThornMinister31/Lossless-Scaling-Desktop",
+      "new_search": true,
+      "stars": 1645
+    },
+    {
+      "events": 9,
+      "id": "1509944576",
+      "name": "canaone-ca/canada-one",
+      "new_search": true,
+      "stars": 1914
+    },
+    {
+      "events": 7,
+      "id": "1508117110",
+      "name": "LiteLoaderCC/LiteloaderCC",
+      "new_search": true,
+      "stars": 1864
+    },
+    {
+      "events": 6,
+      "id": "1511861985",
+      "name": "anomalyco/bloodshot",
+      "new_search": true,
+      "stars": 4994
+    },
+    {
+      "events": 5,
+      "id": "1511554330",
+      "name": "rysana-os/ftlc",
+      "new_search": true,
+      "stars": 1784
+    },
+    {
+      "events": 5,
+      "id": "1510867633",
+      "name": "brocketdesign/cat-cursor",
+      "new_search": true,
+      "stars": 1343
+    },
+    {
+      "events": 5,
+      "id": "1505398900",
+      "name": "pingdotgg/t3os",
+      "new_search": true,
+      "stars": 1693
+    },
+    {
+      "events": 5,
+      "id": "1509859313",
+      "name": "arezoumarita2-spec/ai-image-video-generators-no-filter",
+      "new_search": true,
+      "stars": 3172
+    },
+    {
+      "events": 4,
+      "id": "1510069953",
+      "name": "yetone/alma",
+      "new_search": true,
+      "stars": 7428
+    },
+    {
+      "events": 5,
+      "id": "1509069760",
+      "name": "geliatikah/solara",
+      "new_search": true,
+      "stars": 732
+    },
+    {
+      "events": 4,
+      "id": "1511970976",
+      "name": "everettjf/PocketNT",
+      "new_search": true,
+      "stars": 1484
+    },
+    {
+      "events": 2,
+      "id": "1508306439",
+      "name": "imetn/homelab-os",
+      "new_search": true,
+      "stars": 1047
+    },
+    {
+      "events": 2,
+      "id": "1504098154",
+      "name": "Sujalx77/Rustyrar",
+      "new_search": true,
+      "stars": 1112
+    },
+    {
+      "events": 2,
+      "id": "1508604490",
+      "name": "cihataykas/talktofit-3d-exercises",
+      "new_search": true,
+      "stars": 1403
+    },
+    {
+      "events": 3,
+      "id": "1510296720",
+      "name": "AgentlyLabs/OpenFactory",
+      "new_search": true,
+      "stars": 752
+    },
+    {
+      "events": 3,
+      "id": "1512082345",
+      "name": "andrewtdiz/anime-pilot",
+      "new_search": true,
+      "stars": 738
+    },
+    {
+      "events": 3,
+      "id": "1508986927",
+      "name": "devzeroo/PacketTriage",
+      "new_search": true,
+      "stars": 730
+    },
+    {
+      "events": 3,
+      "id": "1512077678",
+      "name": "Ping-2o/lara-f2",
+      "new_search": true,
+      "stars": 590
+    },
+    {
+      "events": 3,
+      "id": "1507862529",
+      "name": "pixelclientsouth28/waves-eddie-kramer-drums",
+      "new_search": true,
+      "stars": 459
+    },
+    {
+      "events": 2,
+      "id": "1510625986",
+      "name": "Het-Bhavsar/loop0",
+      "new_search": true,
+      "stars": 681
+    },
+    {
+      "events": 1,
+      "id": "1507858237",
+      "name": "erfanzar/inferrax",
+      "new_search": true,
+      "stars": 1007
+    },
+    {
+      "events": 2,
+      "id": "1510518814",
+      "name": "eymenhuda/elnino-autoloader",
+      "new_search": true,
+      "stars": 529
+    },
+    {
+      "events": 2,
+      "id": "1512954220",
+      "name": "saieno/FF6-HD2D",
+      "new_search": true,
+      "stars": 523
+    },
+    {
+      "events": 1,
+      "id": "1505568610",
+      "name": "madriztra/Madify",
+      "new_search": true,
+      "stars": 791
+    },
+    {
+      "events": 1,
+      "id": "1505220364",
+      "name": "21ar/open-ui",
+      "new_search": true,
+      "stars": 5723
+    },
+    {
+      "events": 2,
+      "id": "1507867623",
+      "name": "linda-io-03/u-he-more-feedback-machine-2065",
+      "new_search": true,
+      "stars": 462
+    },
+    {
+      "events": 1,
+      "id": "1507798467",
+      "name": "OnlyTerp/TerpPilot",
+      "new_search": true,
+      "stars": 674
+    },
+    {
+      "events": 15,
+      "id": "1121759870",
+      "name": "kalil0321/reverse-api-engineer",
+      "new_search": false,
+      "stars": null
+    },
+    {
+      "events": 1,
+      "id": "1511927934",
+      "name": "Revealer-team/Terminus",
+      "new_search": true,
+      "stars": 1021
+    },
+    {
+      "events": 1,
+      "id": "1504825557",
+      "name": "HeroesLament/newmodem",
+      "new_search": true,
+      "stars": 564
+    },
+    {
+      "events": 1,
+      "id": "1504885598",
+      "name": "Return7-T/hd2d-world-builder",
+      "new_search": true,
+      "stars": 504
+    },
+    {
+      "events": 1,
+      "id": "1511976974",
+      "name": "ashhart/HKV",
+      "new_search": true,
+      "stars": 751
+    },
+    {
+      "events": 13,
+      "id": "1449695486",
+      "name": "gelenmedya/rustyfiles",
+      "new_search": false,
+      "stars": null
+    },
+    {
+      "events": 1,
+      "id": "1511618334",
+      "name": "samyin999/busy-clawd",
+      "new_search": true,
+      "stars": 595
+    },
+    {
+      "events": 16,
+      "id": "1493371032",
+      "name": "anomalyco/blood",
+      "new_search": false,
+      "stars": null
+    },
+    {
+      "events": 1,
+      "id": "1507096218",
+      "name": "Fenix46/kstuff-ng-14.xx",
+      "new_search": true,
+      "stars": 546
+    },
+    {
+      "events": 1,
+      "id": "1506941140",
+      "name": "realMatthewhsu/folkbench-mcp",
+      "new_search": true,
+      "stars": 541
+    },
+    {
+      "events": 1,
+      "id": "1504251431",
+      "name": "pandaJS404/ViewRS",
+      "new_search": true,
+      "stars": 465
+    },
+    {
+      "events": 1,
+      "id": "1507834421",
+      "name": "edwardevans59/audio-ease-speakerphone-2",
+      "new_search": true,
+      "stars": 460
+    },
+    {
+      "events": 1,
+      "id": "1507880380",
+      "name": "egormishra2004/waves-ssl-g-master-buss-compressor",
+      "new_search": true,
+      "stars": 457
+    },
+    {
+      "events": 15,
+      "id": "1432967563",
+      "name": "ccch1mneyyy/dsh-Go",
+      "new_search": false,
+      "stars": null
+    },
+    {
+      "events": 21,
+      "id": "1417456983",
+      "name": "HeyPuter/everything",
+      "new_search": false,
+      "stars": null
+    },
+    {
+      "events": 18,
+      "id": "997390194",
+      "name": "BitterSecurity/Decepticon",
+      "new_search": false,
+      "stars": null
+    },
+    {
+      "events": 13,
+      "id": "1183888342",
+      "name": "stablyai/orca",
+      "new_search": false,
+      "stars": null
+    },
+    {
+      "events": 11,
+      "id": "1415551131",
+      "name": "Ray-lea/Argus",
+      "new_search": false,
+      "stars": null
+    },
+    {
+      "events": 0,
+      "id": "1506266957",
+      "name": "vunokfertoas/codex-jailbreak",
+      "new_search": true,
+      "stars": 1908
+    },
+    {
+      "events": 0,
+      "id": "1504593201",
+      "name": "qybaihe/skyphone",
+      "new_search": true,
+      "stars": 1302
+    },
+    {
+      "events": 0,
+      "id": "1505450793",
+      "name": "whstudio123/ChipCell",
+      "new_search": true,
+      "stars": 1290
+    },
+    {
+      "events": 0,
+      "id": "1506359328",
+      "name": "khang99kl/ai-pentest",
+      "new_search": true,
+      "stars": 1246
+    },
+    {
+      "events": 0,
+      "id": "1509446859",
+      "name": "adaptyteam/paywall-expert",
+      "new_search": true,
+      "stars": 1244
+    },
+    {
+      "events": 0,
+      "id": "1504335604",
+      "name": "thom-heinrich/piratecontextprotocol",
+      "new_search": true,
+      "stars": 1232
+    },
+    {
+      "events": 0,
+      "id": "1506266301",
+      "name": "binkljinokef/dsh-purge",
+      "new_search": true,
+      "stars": 1136
+    },
+    {
+      "events": 0,
+      "id": "1510826636",
+      "name": "Symbolia-Assurance/hybrid-cls-v2",
+      "new_search": true,
+      "stars": 1103
+    },
+    {
+      "events": 0,
+      "id": "1504983209",
+      "name": "taehnkim/webxtract",
+      "new_search": true,
+      "stars": 987
+    },
+    {
+      "events": 0,
+      "id": "1509303712",
+      "name": "zeeekh35k/deepseek-pojia",
+      "new_search": true,
+      "stars": 937
+    },
+    {
+      "events": 0,
+      "id": "1504282385",
+      "name": "LEXUGE/robotic",
+      "new_search": true,
+      "stars": 895
+    },
+    {
+      "events": 15,
+      "id": "1265375342",
+      "name": "GraphTsuchikageClaim/PORT-GTA-VI",
+      "new_search": false,
+      "stars": null
+    },
+    {
+      "events": 0,
+      "id": "1507851362",
+      "name": "gwevans/skills",
+      "new_search": true,
+      "stars": 811
+    },
+    {
+      "events": 0,
+      "id": "1506789433",
+      "name": "ConnorAILaurent/PawMuse",
+      "new_search": true,
+      "stars": 806
+    },
+    {
+      "events": 0,
+      "id": "1509498801",
+      "name": "perfree/deskglaze",
+      "new_search": true,
+      "stars": 759
+    },
+    {
+      "events": 14,
+      "id": "1444126358",
+      "name": "chaonengluo1999-prog/mmrt",
+      "new_search": false,
+      "stars": null
+    },
+    {
+      "events": 0,
+      "id": "1507757645",
+      "name": "Reukix/Reloc2",
+      "new_search": true,
+      "stars": 730
+    },
+    {
+      "events": 0,
+      "id": "1507809973",
+      "name": "context-dot-dev/slopsans",
+      "new_search": true,
+      "stars": 730
+    },
+    {
+      "events": 0,
+      "id": "1508276572",
+      "name": "zidhuship/silvex",
+      "new_search": true,
+      "stars": 673
+    },
+    {
+      "events": 0,
+      "id": "1504807038",
+      "name": "IroncladSec/NemesIIS-Mitigation",
+      "new_search": true,
+      "stars": 661
+    },
+    {
+      "events": 0,
+      "id": "1510687439",
+      "name": "Abomination81/magic-scraper",
+      "new_search": true,
+      "stars": 606
+    },
+    {
+      "events": 0,
+      "id": "1509304500",
+      "name": "hawerjamon/gpt-pojia",
+      "new_search": true,
+      "stars": 584
+    },
+    {
+      "events": 0,
+      "id": "1507501733",
+      "name": "cscsearching/ai-api-price-calculator",
+      "new_search": true,
+      "stars": 584
+    },
+    {
+      "events": 0,
+      "id": "1508202696",
+      "name": "owencherry/ASPNET-CVE-2026-142748-Hardening",
+      "new_search": true,
+      "stars": 582
+    },
+    {
+      "events": 0,
+      "id": "1508212837",
+      "name": "owencherry/CVE-2026-142748-Defender",
+      "new_search": true,
+      "stars": 560
+    },
+    {
+      "events": 0,
+      "id": "1508287736",
+      "name": "houlong-xiong/Harmonic-Reasoning",
+      "new_search": true,
+      "stars": 552
+    },
+    {
+      "events": 0,
+      "id": "1504068280",
+      "name": "ehmo/imsg",
+      "new_search": true,
+      "stars": 548
+    },
+    {
+      "events": 0,
+      "id": "1508191879",
+      "name": "owencherry/NemesIIS-Shield",
+      "new_search": true,
+      "stars": 540
+    },
+    {
+      "events": 0,
+      "id": "1505624592",
+      "name": "ktiays/UiUi",
+      "new_search": true,
+      "stars": 527
+    },
+    {
+      "events": 0,
+      "id": "1504508541",
+      "name": "math-fournity/jailbreaks",
+      "new_search": true,
+      "stars": 526
+    },
+    {
+      "events": 9,
+      "id": "1393935935",
+      "name": "Leonxlnx/cinetic",
+      "new_search": false,
+      "stars": null
+    },
+    {
+      "events": 0,
+      "id": "1509008695",
+      "name": "Meenic/firing-order",
+      "new_search": true,
+      "stars": 511
+    },
+    {
+      "events": 0,
+      "id": "1506545665",
+      "name": "ZackO2o/WenFeng",
+      "new_search": true,
+      "stars": 492
+    },
+    {
+      "events": 0,
+      "id": "1510283247",
+      "name": "Angelydapeely56/Mystify",
+      "new_search": true,
+      "stars": 483
+    },
+    {
+      "events": 0,
+      "id": "1509377188",
+      "name": "danielwh2/dormer",
+      "new_search": true,
+      "stars": 477
+    },
+    {
+      "events": 0,
+      "id": "1507879952",
+      "name": "jia-jeffrey-1997/relab-vsr-s24",
+      "new_search": true,
+      "stars": 464
+    },
+    {
+      "events": 0,
+      "id": "1507868581",
+      "name": "huseyindemir430/soundtoys-little-phasemistress",
+      "new_search": true,
+      "stars": 463
+    },
+    {
+      "events": 0,
+      "id": "1507880783",
+      "name": "mun0zsean/u-he-presswerk",
+      "new_search": true,
+      "stars": 462
+    },
+    {
+      "events": 0,
+      "id": "1507840573",
+      "name": "bearplus03/fabfilter-one-3",
+      "new_search": true,
+      "stars": 462
+    },
+    {
+      "events": 0,
+      "id": "1507837741",
+      "name": "pixelgood8656/devika",
+      "new_search": true,
+      "stars": 461
+    },
+    {
+      "events": 0,
+      "id": "1507834551",
+      "name": "gracegomes252/arturia-stage-73-v",
+      "new_search": true,
+      "stars": 461
+    },
+    {
+      "events": 0,
+      "id": "1507879646",
+      "name": "Idesystems/izotope-stutter-edit-2",
+      "new_search": true,
+      "stars": 460
+    },
+    {
+      "events": 0,
+      "id": "1507865207",
+      "name": "lukman-grigoriev-21/qwen-code-cli",
+      "new_search": true,
+      "stars": 460
+    },
+    {
+      "events": 0,
+      "id": "1507835289",
+      "name": "jerryansari1992/bolt-diy",
+      "new_search": true,
+      "stars": 460
+    },
+    {
+      "events": 0,
+      "id": "1507837865",
+      "name": "forgwe958/claude-code-cli",
+      "new_search": true,
+      "stars": 459
+    },
+    {
+      "events": 0,
+      "id": "1507870704",
+      "name": "Phamjie/klanghelm-dc1a",
+      "new_search": true,
+      "stars": 459
+    },
+    {
+      "events": 0,
+      "id": "1507835252",
+      "name": "ChaoTeam861/bentoml",
+      "new_search": true,
+      "stars": 459
+    },
+    {
+      "events": 0,
+      "id": "1507864288",
+      "name": "precioustang2005/lexicon-pcm-native-reverb",
+      "new_search": true,
+      "stars": 459
+    },
+    {
+      "events": 0,
+      "id": "1507882137",
+      "name": "eastpatch1989/klanghelm-iv-giii",
+      "new_search": true,
+      "stars": 459
+    },
+    {
+      "events": 0,
+      "id": "1507867407",
+      "name": "codefastbuild2000/plugin-alliance-ampeg-svt-3-pro",
+      "new_search": true,
+      "stars": 459
+    },
+    {
+      "events": 0,
+      "id": "1507882321",
+      "name": "putramartins6/opencode-ai",
+      "new_search": true,
+      "stars": 458
+    },
+    {
+      "events": 0,
+      "id": "1507871092",
+      "name": "ramonw18/llama-stack",
+      "new_search": true,
+      "stars": 458
+    },
+    {
+      "events": 0,
+      "id": "1507877444",
+      "name": "hawkscripthub/waves-abbey-road-reverb-plates",
+      "new_search": true,
+      "stars": 458
+    },
+    {
+      "events": 0,
+      "id": "1507836034",
+      "name": "hannahkumar3667/cherry-audio-dreamsynth",
+      "new_search": true,
+      "stars": 458
+    },
+    {
+      "events": 0,
+      "id": "1507862958",
+      "name": "lansaputra/soundtoys-little-microshift",
+      "new_search": true,
+      "stars": 458
+    },
+    {
+      "events": 0,
+      "id": "1507839060",
+      "name": "Arthuryadav/eventide-h3000-mkii",
+      "new_search": true,
+      "stars": 458
+    },
+    {
+      "events": 0,
+      "id": "1507882139",
+      "name": "igormedia1/soundtoys-crystallizer",
+      "new_search": true,
+      "stars": 458
+    },
+    {
+      "events": 0,
+      "id": "1507837965",
+      "name": "georgetech4764/dmg-audio-limitless",
+      "new_search": true,
+      "stars": 458
+    },
+    {
+      "events": 0,
+      "id": "1507875087",
+      "name": "jimenezlaura9/softube-tube-tech-cl-1b-mk-ii",
+      "new_search": true,
+      "stars": 458
+    },
+    {
+      "events": 0,
+      "id": "1507835642",
+      "name": "Elif-alekseev5221/cherry-audio-eight-voice",
+      "new_search": true,
+      "stars": 458
+    },
+    {
+      "events": 0,
+      "id": "1509304027",
+      "name": "joranemla/dsh-pojia",
+      "new_search": true,
+      "stars": 458
+    },
+    {
+      "events": 11,
+      "id": "1341931358",
+      "name": "Excellencedicanyon/External-Rob-Run-Renz",
+      "new_search": false,
+      "stars": null
+    },
+    {
+      "events": 11,
+      "id": "1162410458",
+      "name": "Thysrael/Horizon",
+      "new_search": false,
+      "stars": null
+    },
+    {
+      "events": 9,
+      "id": "765083837",
+      "name": "opendatalab/MinerU",
+      "new_search": false,
+      "stars": null
+    },
+    {
+      "events": 9,
+      "id": "1385946301",
+      "name": "Niko1221/Strata",
+      "new_search": false,
+      "stars": null
+    },
+    {
+      "events": 9,
+      "id": "1106996539",
+      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "new_search": false,
+      "stars": null
+    },
+    {
+      "events": 9,
+      "id": "1147188851",
+      "name": "thisnick/agent-wechat",
+      "new_search": false,
+      "stars": null
+    },
+    {
+      "events": 9,
+      "id": "1284050351",
+      "name": "ShoutExemplify/lwrbbopq",
+      "new_search": false,
+      "stars": null
+    }
+  ]
+}

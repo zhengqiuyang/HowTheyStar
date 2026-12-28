@@ -14,24 +14,24 @@
 
 [![2025 千星星图](preview/atlas-zh.jpg)](https://zhengqiuyang.github.io/HowTheyStar/index.html?year=2025&sky=stars&lang=zh)
 
-**790 个项目档案 · 743 个千星案例 · 567 条传播文案**
+**795 个项目档案 · 743 个千星案例 · 567 条传播文案**
 
-## 最新日报 · 2026-12-26 UTC
+## 最新日报 · 2026-12-27 UTC
 
-已读取 GH Archive 的 24/24 个小时文件。 [在线阅读](https://zhengqiuyang.github.io/HowTheyStar/2026-12-26.html?lang=zh#today) · [完整日报](reports/2026-12-26.md) · [原始数据](data/2026-12-26.json)
+已读取 GH Archive 的 24/24 个小时文件。 [在线阅读](https://zhengqiuyang.github.io/HowTheyStar/2026-12-27.html?lang=zh#today) · [完整日报](reports/2026-12-27.md) · [原始数据](data/2026-12-27.json)
 
 | 项目 | 评分 | 观察获星 | 总星快照 | 简介 |
 |---|---:|---:|---:|---|
-| [fursonek/smooth](https://github.com/fursonek/smooth) | 53.12 | 23 | 7,072 | 用 Rust 编写的 Windows 11 工具栏、主面板、开始菜单及窗口切换器。 |
-| [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | 51.05 | 18 | 3,493 | 用 Blood 编写、通过代码制作影片的工具。 |
-| [yetone/alma](https://github.com/yetone/alma) | 47.69 | 12 | 6,380 | 面向桌面与移动端的 AI 智能体运行环境和 herdr 图形客户端。 |
-| [arezoumarita2-spec/ai-image-video-generators-no-filter](https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter) | 47.69 | 12 | 2,419 | 从生成质量、一致性和单次成本比较 AI 图片与视频工具。 |
-| [pingdotgg/t3os](https://github.com/pingdotgg/t3os) | 45.37 | 9 | 1,477 | 处于早期测试阶段的智能体操作系统。 |
-| [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | 45.37 | 9 | 2,495 | 用 Blood 实现的单文件无头浏览器，支持截图及多种自动化接口。 |
-| [User-fpj/-NSFW-AI-Image-Video-Generator](https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator) | 45.37 | 9 | 1,860 | 从价格、功能与隐私设置比较 AI 伴侣和多媒体生成平台。 |
-| [everettjf/PocketNT](https://github.com/everettjf/PocketNT) | 43.77 | 8 | 831 | 在 Android 用户空间运行 Windows ARM64 应用的 NT 内核实现。 |
-| [rysana-os/ftlc](https://github.com/rysana-os/ftlc) | 42.22 | 6 | 1,180 | 用于编译 C 和 C++ 程序的编译器。 |
-| [brocketdesign/cat-cursor](https://github.com/brocketdesign/cat-cursor) | 42.04 | 6 | 952 | 把 Mac 指针换成可自定义的猫、狐狸或兔子动画。 |
+| [fursonek/smooth](https://github.com/fursonek/smooth) | 53.48 | 24 | 9,726 | 用 Rust 编写的 Windows 11 工具栏、主面板、开始菜单及窗口切换器。 |
+| [superdesk-one/superdesk](https://github.com/superdesk-one/superdesk) | 51.50 | 19 | 2,051 | superdesk-one/superdesk 是用于 tokenized stocks, RWA, IPOs 和 crypto 的 AI 分析台 + 混合终端。MCP 服务器用于 AI 代理 + Telegram 提醒。 |
+| [jualatikah/rob](https://github.com/jualatikah/rob) | 50.07 | 16 | 2,719 | jualatikah/rob 是一个用于处理文本的工具，主要功能是进行文本的清洗和预处理。它支持多种语言的文本处理，包括但不限于英语、西班牙语、法语等。 |
+| [User-fpj/-NSFW-AI-Image-Video-Generator](https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator) | 49.53 | 15 | 2,615 | 从价格、功能与隐私设置比较 AI 伴侣和多媒体生成平台。 |
+| [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | 47.69 | 12 | 3,703 | 用 Blood 实现的单文件无头浏览器，支持截图及多种自动化接口。 |
+| [ThornMinister31/Lossless-Scaling-Desktop](https://github.com/ThornMinister31/Lossless-Scaling-Desktop) | 46.98 | 11 | 1,645 | ThornMinister31/Lossless-Scaling-Desktop 是一个用于调整图片和视频大小的多功能应用程序，可在不同平台上确保在任何分辨率下保持清晰度。该工具支持多种格式和算法，可在不损失质量的情况下进行缩放。 |
+| [canaone-ca/canada-one](https://github.com/canaone-ca/canada-one) | 45.37 | 9 | 1,914 | canaone-ca/canada-one：探索九个迷你应用，了解加拿大生活，包含英文和俄文指南，涉及交通、天气和本地服务。 |
+| [LiteLoaderCC/LiteloaderCC](https://github.com/LiteLoaderCC/LiteloaderCC) | 43.40 | 7 | 1,864 | LiteLoaderCC/LiteloaderCC 是轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯ |
+| [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | 42.22 | 6 | 4,994 | 用 Blood 编写、通过代码制作影片的工具。 |
+| [rysana-os/ftlc](https://github.com/rysana-os/ftlc) | 40.85 | 5 | 1,784 | 用于编译 C 和 C++ 程序的编译器。 |
 
 ## 如何读这些数据
 
@@ -41,7 +41,7 @@
 
 ## [公开增长实验](https://zhengqiuyang.github.io/HowTheyStar/experiment.html?lang=zh)
 
-我们也追踪 HowTheyStar 自身。2026-12-27 的首次观测为 0 Star。截至 2026-12-27T17:09:20Z，共有 0 Star 和 0 Fork。
+我们也追踪 HowTheyStar 自身。2026-12-27 的首次观测为 0 Star。截至 2026-12-28T09:58:12Z，共有 0 Star 和 0 Fork。
 
 [实验方法](EXPERIMENT.md) · [快照与发布记录](data/experiment.json)
 

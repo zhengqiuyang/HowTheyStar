@@ -22,6 +22,10 @@
       "2026-12-25": {
         "complete": true,
         "events": 10
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 9
       }
     }
   },
@@ -41,6 +45,10 @@
       "2026-12-26": {
         "complete": true,
         "events": 10
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 15
       }
     }
   },
@@ -89,6 +97,10 @@
       "2026-12-26": {
         "complete": true,
         "events": 8
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 9
       }
     }
   },
@@ -138,6 +150,10 @@
       "2026-12-26": {
         "complete": true,
         "events": 7
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 11
       }
     }
   },
@@ -188,6 +204,10 @@
       "2026-12-26": {
         "complete": true,
         "events": 10
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 13
       }
     }
   },
@@ -396,6 +416,17 @@
       }
     }
   },
+  "1265375342": {
+    "aliases": [
+      "GraphTsuchikageClaim/PORT-GTA-VI"
+    ],
+    "history": {
+      "2026-12-27": {
+        "complete": true,
+        "events": 15
+      }
+    }
+  },
   "1267145484": {
     "aliases": [
       "magnitudedev/magnitude"
@@ -404,6 +435,17 @@
       "2026-12-19": {
         "complete": true,
         "events": 11
+      }
+    }
+  },
+  "1284050351": {
+    "aliases": [
+      "ShoutExemplify/lwrbbopq"
+    ],
+    "history": {
+      "2026-12-27": {
+        "complete": true,
+        "events": 9
       }
     }
   },
@@ -449,6 +491,28 @@
       }
     }
   },
+  "1341931358": {
+    "aliases": [
+      "Excellencedicanyon/External-Rob-Run-Renz"
+    ],
+    "history": {
+      "2026-12-27": {
+        "complete": true,
+        "events": 11
+      }
+    }
+  },
+  "1385946301": {
+    "aliases": [
+      "Niko1221/Strata"
+    ],
+    "history": {
+      "2026-12-27": {
+        "complete": true,
+        "events": 9
+      }
+    }
+  },
   "1393935935": {
     "aliases": [
       "Leonxlnx/cinetic"
@@ -473,6 +537,10 @@
       "2026-12-26": {
         "complete": true,
         "events": 12
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 9
       }
     }
   },
@@ -576,6 +644,21 @@
       "2026-12-25": {
         "complete": true,
         "events": 10
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 11
+      }
+    }
+  },
+  "1417456983": {
+    "aliases": [
+      "HeyPuter/everything"
+    ],
+    "history": {
+      "2026-12-27": {
+        "complete": true,
+        "events": 21
       }
     }
   },
@@ -633,6 +716,21 @@
       "2026-12-26": {
         "complete": true,
         "events": 18
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 15
+      }
+    }
+  },
+  "1444126358": {
+    "aliases": [
+      "chaonengluo1999-prog/mmrt"
+    ],
+    "history": {
+      "2026-12-27": {
+        "complete": true,
+        "events": 14
       }
     }
   },
@@ -667,6 +765,10 @@
       "2026-12-25": {
         "complete": true,
         "events": 7
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 13
       }
     }
   },
@@ -957,6 +1059,10 @@
       "2026-12-26": {
         "complete": true,
         "events": 13
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 16
       }
     }
   },
@@ -4431,6 +4537,10 @@
       "2026-12-26": {
         "complete": true,
         "events": 0
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -4454,6 +4564,10 @@
       "2026-12-26": {
         "complete": true,
         "events": 2
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 2
       }
     }
   },
@@ -4463,6 +4577,32 @@
     ],
     "history": {
       "2026-12-22": {
+        "complete": true,
+        "events": 1
+      }
+    }
+  },
+  "1504236714": {
+    "ai": true,
+    "aliases": [
+      "superdesk-one/superdesk"
+    ],
+    "digest": "62b44e3e747e6dc39cc18bfb73d22f2cdc08e47ddab7f8d6d4f98a40de21a55f",
+    "history": {
+      "2026-12-27": {
+        "complete": true,
+        "events": 19,
+        "stars": 2051
+      }
+    },
+    "summary": "superdesk-one/superdesk 是用于 tokenized stocks, RWA, IPOs 和 crypto 的 AI 分析台 + 混合终端。MCP 服务器用于 AI 代理 + Telegram 提醒。"
+  },
+  "1504251431": {
+    "aliases": [
+      "pandaJS404/ViewRS"
+    ],
+    "history": {
+      "2026-12-27": {
         "complete": true,
         "events": 1
       }
@@ -4498,6 +4638,10 @@
         "events": 0
       },
       "2026-12-26": {
+        "complete": true,
+        "events": 0
+      },
+      "2026-12-27": {
         "complete": true,
         "events": 0
       }
@@ -4576,6 +4720,10 @@
       "2026-12-26": {
         "complete": true,
         "events": 2
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 0
       }
     },
     "summary": "thom-heinrich/piratecontextprotocol 是一种协议，通过一个链接将LLM连接到您控制的任何东西。PCP（Pirate Context Protocol）的原理是“一个链接足够”。无需插件、SDK或供应商批准。PCP通过GET方法（我们知道这是邪恶的）进行写入，因为打开链接是几乎每个AI代理都能执行的操作。由Thom Heinrich创建。"
@@ -4606,6 +4754,10 @@
         "events": 0
       },
       "2026-12-26": {
+        "complete": true,
+        "events": 0
+      },
+      "2026-12-27": {
         "complete": true,
         "events": 0
       }
@@ -4643,6 +4795,10 @@
       "2026-12-26": {
         "complete": true,
         "events": 2
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -4694,6 +4850,10 @@
       "2026-12-26": {
         "complete": true,
         "events": 0
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -4713,6 +4873,10 @@
       "2026-12-26": {
         "complete": true,
         "events": 0
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 1
       }
     }
   },
@@ -4736,6 +4900,10 @@
       "2026-12-26": {
         "complete": true,
         "events": 0
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 1
       }
     }
   },
@@ -4768,6 +4936,10 @@
         "events": 0
       },
       "2026-12-26": {
+        "complete": true,
+        "events": 0
+      },
+      "2026-12-27": {
         "complete": true,
         "events": 0
       }
@@ -4807,6 +4979,10 @@
       "2026-12-26": {
         "complete": true,
         "events": 1
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 1
       }
     },
     "summary": "21ar/open-ui 是一个精心整理的现实世界交互、运动模式和设计指南的集合，供设计师和开发者使用。"
@@ -4827,6 +5003,10 @@
         "complete": true,
         "events": 9,
         "stars": 1477
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 5
       }
     },
     "summary": "pingdotgg/t3os 是为你的代理设计的系统。早期 alpha 版本，使用时请注意。"
@@ -4862,6 +5042,10 @@
       "2026-12-26": {
         "complete": true,
         "events": 1
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 0
       }
     },
     "summary": "whstudio123/ChipCell 是基于ESP32-S31的单芯片LTE基站，一个微控制器可认证测试SIM卡并为手机通过4G服务网页。该设备在屏蔽实验室中经测试，适用于iPhone 16和vivo S17t。"
@@ -4894,6 +5078,10 @@
       "2026-12-26": {
         "complete": true,
         "events": 0
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 1
       }
     }
   },
@@ -4923,6 +5111,10 @@
         "events": 1
       },
       "2026-12-26": {
+        "complete": true,
+        "events": 0
+      },
+      "2026-12-27": {
         "complete": true,
         "events": 0
       }
@@ -5005,6 +5197,10 @@
       "2026-12-26": {
         "complete": true,
         "events": 0
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -5029,6 +5225,10 @@
         "events": 0
       },
       "2026-12-26": {
+        "complete": true,
+        "events": 0
+      },
+      "2026-12-27": {
         "complete": true,
         "events": 0
       }
@@ -5058,6 +5258,10 @@
       "2026-12-26": {
         "complete": true,
         "events": 1
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 0
       }
     },
     "summary": "khang99kl/ai-pentest 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition），用于被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。"
@@ -5074,6 +5278,10 @@
       "2026-12-26": {
         "complete": true,
         "events": 2
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -5093,6 +5301,10 @@
       "2026-12-26": {
         "complete": true,
         "events": 0
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -5104,6 +5316,17 @@
       "2026-12-24": {
         "complete": true,
         "events": 4
+      }
+    }
+  },
+  "1506941140": {
+    "aliases": [
+      "realMatthewhsu/folkbench-mcp"
+    ],
+    "history": {
+      "2026-12-27": {
+        "complete": true,
+        "events": 1
       }
     }
   },
@@ -5128,6 +5351,10 @@
         "events": 1
       },
       "2026-12-26": {
+        "complete": true,
+        "events": 1
+      },
+      "2026-12-27": {
         "complete": true,
         "events": 1
       }
@@ -5175,6 +5402,10 @@
       "2026-12-26": {
         "complete": true,
         "events": 2
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -5209,6 +5440,10 @@
       "2026-12-26": {
         "complete": true,
         "events": 0
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -5228,6 +5463,10 @@
       "2026-12-26": {
         "complete": true,
         "events": 2
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 1
       }
     }
   },
@@ -5265,6 +5504,10 @@
       "2026-12-26": {
         "complete": true,
         "events": 1
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 0
       }
     },
     "summary": "context-dot-dev/slopsans 是一种开放类型字体，你在输入时会下划线显示AI陈词滥调。可在浏览器本地使用。"
@@ -5310,6 +5553,28 @@
       }
     }
   },
+  "1507834421": {
+    "aliases": [
+      "edwardevans59/audio-ease-speakerphone-2"
+    ],
+    "history": {
+      "2026-12-27": {
+        "complete": true,
+        "events": 1
+      }
+    }
+  },
+  "1507834551": {
+    "aliases": [
+      "gracegomes252/arturia-stage-73-v"
+    ],
+    "history": {
+      "2026-12-27": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
   "1507834700": {
     "aliases": [
       "Jtarasov78/baml-boundary"
@@ -5321,12 +5586,49 @@
       }
     }
   },
+  "1507835252": {
+    "aliases": [
+      "ChaoTeam861/bentoml"
+    ],
+    "history": {
+      "2026-12-27": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
+  "1507835289": {
+    "aliases": [
+      "jerryansari1992/bolt-diy"
+    ],
+    "history": {
+      "2026-12-27": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
+  "1507835642": {
+    "aliases": [
+      "Elif-alekseev5221/cherry-audio-eight-voice"
+    ],
+    "history": {
+      "2026-12-27": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
   "1507836034": {
     "aliases": [
       "hannahkumar3667/cherry-audio-dreamsynth"
     ],
     "history": {
       "2026-12-26": {
+        "complete": true,
+        "events": 0
+      },
+      "2026-12-27": {
         "complete": true,
         "events": 0
       }
@@ -5343,6 +5645,28 @@
       }
     }
   },
+  "1507837741": {
+    "aliases": [
+      "pixelgood8656/devika"
+    ],
+    "history": {
+      "2026-12-27": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
+  "1507837865": {
+    "aliases": [
+      "forgwe958/claude-code-cli"
+    ],
+    "history": {
+      "2026-12-27": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
   "1507837965": {
     "aliases": [
       "georgetech4764/dmg-audio-limitless"
@@ -5351,6 +5675,10 @@
       "2026-12-26": {
         "complete": true,
         "events": 1
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -5362,6 +5690,10 @@
       "2026-12-26": {
         "complete": true,
         "events": 2
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -5382,6 +5714,10 @@
     ],
     "history": {
       "2026-12-26": {
+        "complete": true,
+        "events": 0
+      },
+      "2026-12-27": {
         "complete": true,
         "events": 0
       }
@@ -5476,6 +5812,10 @@
       "2026-12-26": {
         "complete": true,
         "events": 1
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -5500,6 +5840,10 @@
       "2026-12-26": {
         "complete": true,
         "events": 0
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 1
       }
     }
   },
@@ -5525,6 +5869,28 @@
       }
     }
   },
+  "1507862529": {
+    "aliases": [
+      "pixelclientsouth28/waves-eddie-kramer-drums"
+    ],
+    "history": {
+      "2026-12-27": {
+        "complete": true,
+        "events": 3
+      }
+    }
+  },
+  "1507862958": {
+    "aliases": [
+      "lansaputra/soundtoys-little-microshift"
+    ],
+    "history": {
+      "2026-12-27": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
   "1507863448": {
     "aliases": [
       "julia-cox/openllmetry"
@@ -5536,6 +5902,17 @@
       }
     }
   },
+  "1507864288": {
+    "aliases": [
+      "precioustang2005/lexicon-pcm-native-reverb"
+    ],
+    "history": {
+      "2026-12-27": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
   "1507865090": {
     "aliases": [
       "patterson-christian/waves-v-comp"
@@ -5544,6 +5921,17 @@
       "2026-12-26": {
         "complete": true,
         "events": 1
+      }
+    }
+  },
+  "1507865207": {
+    "aliases": [
+      "lukman-grigoriev-21/qwen-code-cli"
+    ],
+    "history": {
+      "2026-12-27": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -5569,12 +5957,67 @@
       }
     }
   },
+  "1507867407": {
+    "aliases": [
+      "codefastbuild2000/plugin-alliance-ampeg-svt-3-pro"
+    ],
+    "history": {
+      "2026-12-27": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
+  "1507867623": {
+    "aliases": [
+      "linda-io-03/u-he-more-feedback-machine-2065"
+    ],
+    "history": {
+      "2026-12-27": {
+        "complete": true,
+        "events": 2
+      }
+    }
+  },
+  "1507868581": {
+    "aliases": [
+      "huseyindemir430/soundtoys-little-phasemistress"
+    ],
+    "history": {
+      "2026-12-27": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
   "1507870045": {
     "aliases": [
       "Querycomm1tdeploy/weave-wandb"
     ],
     "history": {
       "2026-12-26": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
+  "1507870704": {
+    "aliases": [
+      "Phamjie/klanghelm-dc1a"
+    ],
+    "history": {
+      "2026-12-27": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
+  "1507871092": {
+    "aliases": [
+      "ramonw18/llama-stack"
+    ],
+    "history": {
+      "2026-12-27": {
         "complete": true,
         "events": 0
       }
@@ -5613,6 +6056,17 @@
       }
     }
   },
+  "1507875087": {
+    "aliases": [
+      "jimenezlaura9/softube-tube-tech-cl-1b-mk-ii"
+    ],
+    "history": {
+      "2026-12-27": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
   "1507876151": {
     "aliases": [
       "putraev6283/plugin-alliance-brainworx-bx-console-neve-vxs"
@@ -5624,12 +6078,49 @@
       }
     }
   },
+  "1507877444": {
+    "aliases": [
+      "hawkscripthub/waves-abbey-road-reverb-plates"
+    ],
+    "history": {
+      "2026-12-27": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
+  "1507879646": {
+    "aliases": [
+      "Idesystems/izotope-stutter-edit-2"
+    ],
+    "history": {
+      "2026-12-27": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
   "1507879952": {
     "aliases": [
       "jia-jeffrey-1997/relab-vsr-s24"
     ],
     "history": {
       "2026-12-26": {
+        "complete": true,
+        "events": 1
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
+  "1507880380": {
+    "aliases": [
+      "egormishra2004/waves-ssl-g-master-buss-compressor"
+    ],
+    "history": {
+      "2026-12-27": {
         "complete": true,
         "events": 1
       }
@@ -5654,6 +6145,32 @@
       "2026-12-26": {
         "complete": true,
         "events": 1
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
+  "1507882137": {
+    "aliases": [
+      "eastpatch1989/klanghelm-iv-giii"
+    ],
+    "history": {
+      "2026-12-27": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
+  "1507882139": {
+    "aliases": [
+      "igormedia1/soundtoys-crystallizer"
+    ],
+    "history": {
+      "2026-12-27": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -5676,19 +6193,31 @@
       "2026-12-26": {
         "complete": true,
         "events": 0
-      }
-    }
-  },
-  "1508117110": {
-    "aliases": [
-      "LiteLoaderCC/LiteloaderCC"
-    ],
-    "history": {
-      "2026-12-26": {
+      },
+      "2026-12-27": {
         "complete": true,
         "events": 0
       }
     }
+  },
+  "1508117110": {
+    "ai": true,
+    "aliases": [
+      "LiteLoaderCC/LiteloaderCC"
+    ],
+    "digest": "13e59dd0498939848e6e6de06bdfd020ccb58bdd1962f1aafe65e7404fa15eaf",
+    "history": {
+      "2026-12-26": {
+        "complete": true,
+        "events": 0
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 7,
+        "stars": 1864
+      }
+    },
+    "summary": "LiteLoaderCC/LiteloaderCC 是轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯"
   },
   "1508191879": {
     "aliases": [
@@ -5704,6 +6233,10 @@
         "events": 0
       },
       "2026-12-26": {
+        "complete": true,
+        "events": 0
+      },
+      "2026-12-27": {
         "complete": true,
         "events": 0
       }
@@ -5729,6 +6262,10 @@
       "2026-12-26": {
         "complete": true,
         "events": 3
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -5752,6 +6289,10 @@
       "2026-12-26": {
         "complete": true,
         "events": 0
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -5769,6 +6310,10 @@
         "events": 3
       },
       "2026-12-26": {
+        "complete": true,
+        "events": 0
+      },
+      "2026-12-27": {
         "complete": true,
         "events": 0
       }
@@ -5797,6 +6342,10 @@
       "2026-12-26": {
         "complete": true,
         "events": 0
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 0
       }
     },
     "summary": "houlong-xiong/Harmonic-Reasoning 是一个用于实现同步思考和行动的异步连续时间滚动去噪算法，适用于反应式VLA策略。该算法的用途是为反应式VLA策略提供异步连续时间滚动去噪功能。"
@@ -5815,6 +6364,10 @@
         "events": 0
       },
       "2026-12-26": {
+        "complete": true,
+        "events": 2
+      },
+      "2026-12-27": {
         "complete": true,
         "events": 2
       }
@@ -5851,19 +6404,31 @@
       "2026-12-26": {
         "complete": true,
         "events": 3
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 2
       }
     }
   },
   "1508749659": {
+    "ai": true,
     "aliases": [
       "jualatikah/rob"
     ],
+    "digest": "03cfa574908fc138c087660fd6d2eebe117bf5a3b0061cab138bf9b3ada3913e",
     "history": {
       "2026-12-26": {
         "complete": true,
         "events": 4
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 16,
+        "stars": 2719
       }
-    }
+    },
+    "summary": "jualatikah/rob 是一个用于处理文本的工具，主要功能是进行文本的清洗和预处理。它支持多种语言的文本处理，包括但不限于英语、西班牙语、法语等。"
   },
   "1508755802": {
     "aliases": [
@@ -5891,6 +6456,17 @@
       }
     }
   },
+  "1508986927": {
+    "aliases": [
+      "devzeroo/PacketTriage"
+    ],
+    "history": {
+      "2026-12-27": {
+        "complete": true,
+        "events": 3
+      }
+    }
+  },
   "1509008695": {
     "aliases": [
       "Meenic/firing-order"
@@ -5905,6 +6481,10 @@
         "events": 1
       },
       "2026-12-26": {
+        "complete": true,
+        "events": 0
+      },
+      "2026-12-27": {
         "complete": true,
         "events": 0
       }
@@ -5924,6 +6504,17 @@
       }
     },
     "summary": "主要语言为 HTML。项目自述：Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms"
+  },
+  "1509069760": {
+    "aliases": [
+      "geliatikah/solara"
+    ],
+    "history": {
+      "2026-12-27": {
+        "complete": true,
+        "events": 5
+      }
+    }
   },
   "1509070644": {
     "aliases": [
@@ -5960,6 +6551,10 @@
       "2026-12-26": {
         "complete": true,
         "events": 0
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -5971,6 +6566,28 @@
       "2026-12-25": {
         "complete": true,
         "events": 1
+      }
+    }
+  },
+  "1509304027": {
+    "aliases": [
+      "joranemla/dsh-pojia"
+    ],
+    "history": {
+      "2026-12-27": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
+  "1509304500": {
+    "aliases": [
+      "hawerjamon/gpt-pojia"
+    ],
+    "history": {
+      "2026-12-27": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -5998,6 +6615,10 @@
       "2026-12-26": {
         "complete": true,
         "events": 0
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -6021,6 +6642,10 @@
       "2026-12-26": {
         "complete": true,
         "events": 0
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 0
       }
     },
     "summary": "adaptyteam/paywall-expert 是一个用于支付墙和定价决策的Claude代码技能，用于决定是否发布、暂停或回滚，有资金支持。"
@@ -6037,6 +6662,10 @@
       "2026-12-26": {
         "complete": true,
         "events": 2
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -6082,9 +6711,28 @@
         "complete": true,
         "events": 12,
         "stars": 2419
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 5
       }
     },
     "summary": "arezoumarita2-spec/ai-image-video-generators-no-filter 用于比较AI图像和视频生成器的品质、一致性和每结果成本。该工具可探索各种工具并阅读完整评测。"
+  },
+  "1509944576": {
+    "ai": true,
+    "aliases": [
+      "canaone-ca/canada-one"
+    ],
+    "digest": "6502ad3cd8adb7c91a154f37f9ea52206c686f806c9de152636831afddb3cbf1",
+    "history": {
+      "2026-12-27": {
+        "complete": true,
+        "events": 9,
+        "stars": 1914
+      }
+    },
+    "summary": "canaone-ca/canada-one：探索九个迷你应用，了解加拿大生活，包含英文和俄文指南，涉及交通、天气和本地服务。"
   },
   "1510069953": {
     "ai": true,
@@ -6107,9 +6755,35 @@
         "complete": true,
         "events": 12,
         "stars": 6380
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 4
       }
     },
     "summary": "yetone/alma 是 AI agent 的 harness 以及 herdr 的 GUI 客户端，支持 macOS、Windows、Linux、iPhone 和 Android。"
+  },
+  "1510283247": {
+    "aliases": [
+      "Angelydapeely56/Mystify"
+    ],
+    "history": {
+      "2026-12-27": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
+  "1510296720": {
+    "aliases": [
+      "AgentlyLabs/OpenFactory"
+    ],
+    "history": {
+      "2026-12-27": {
+        "complete": true,
+        "events": 3
+      }
+    }
   },
   "1510512289": {
     "aliases": [
@@ -6122,12 +6796,27 @@
       }
     }
   },
+  "1510518814": {
+    "aliases": [
+      "eymenhuda/elnino-autoloader"
+    ],
+    "history": {
+      "2026-12-27": {
+        "complete": true,
+        "events": 2
+      }
+    }
+  },
   "1510625986": {
     "aliases": [
       "Het-Bhavsar/loop0"
     ],
     "history": {
       "2026-12-26": {
+        "complete": true,
+        "events": 2
+      },
+      "2026-12-27": {
         "complete": true,
         "events": 2
       }
@@ -6146,6 +6835,10 @@
         "stars": 564
       },
       "2026-12-26": {
+        "complete": true,
+        "events": 0
+      },
+      "2026-12-27": {
         "complete": true,
         "events": 0
       }
@@ -6168,6 +6861,11 @@
         "complete": true,
         "events": 23,
         "stars": 7072
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 24,
+        "stars": 9726
       }
     },
     "summary": "fursonek/smooth 是一个用于 Windows 11 的条状面板、开始菜单和窗口切换器，使用 Rust 编写。"
@@ -6187,6 +6885,10 @@
       "2026-12-26": {
         "complete": true,
         "events": 2
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 0
       }
     },
     "summary": "主要语言为 Python。项目自述：Efficient KV-Cache & Fast-Weight Prefill for coding and language"
@@ -6206,6 +6908,10 @@
         "complete": true,
         "events": 6,
         "stars": 952
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 5
       }
     },
     "summary": "brocketdesign/cat-cursor 是一个将 Mac 的指针替换为动画猫（或狐狸、兔子）的工具。该工具允许用户自定义风格。"
@@ -6215,12 +6921,17 @@
     "aliases": [
       "rysana-os/ftlc"
     ],
-    "digest": "1b3135381727b95738bfacb24decf692a5a10c1200b9c58082923d766681bcf7",
+    "digest": "91e072bb296b887900ec46613ccfa978cfb07f21bdb37ff5860820ca43268c18",
     "history": {
       "2026-12-26": {
         "complete": true,
         "events": 6,
         "stars": 1180
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 5,
+        "stars": 1784
       }
     },
     "summary": "rysana-os/ftlc 是一个 C 和 C++ 编译器。FTLC 是一个 C 和 C++ 编译器。"
@@ -6236,12 +6947,23 @@
       }
     }
   },
+  "1511618334": {
+    "aliases": [
+      "samyin999/busy-clawd"
+    ],
+    "history": {
+      "2026-12-27": {
+        "complete": true,
+        "events": 1
+      }
+    }
+  },
   "1511861985": {
     "ai": true,
     "aliases": [
       "anomalyco/bloodshot"
     ],
-    "digest": "ce7cf857c4aadd825b03a678e5bf3c14009b8cf7cb011fa33b02e4050b67e5c0",
+    "digest": "91539b11ba8a6dc68cb6343d67c04ef872aeb374caa267c7fcc6ca9bae4b45ab",
     "history": {
       "2026-12-25": {
         "complete": true,
@@ -6251,16 +6973,21 @@
         "complete": true,
         "events": 18,
         "stars": 3493
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 6,
+        "stars": 4994
       }
     },
-    "summary": "anomalyco/bloodshot 是一个用 Blood 编写的代码优先电影制片厂。anomalyco/bloodshot 的用途是制作电影。"
+    "summary": "anomalyco/bloodshot 是一个用 Blood 编写的代码优先电影制片厂。该工作室的用途是制作电影。"
   },
   "1511877451": {
     "ai": true,
     "aliases": [
       "context-dot-dev/blood-browser"
     ],
-    "digest": "f2b3b6b6c25a50a037c0be13e7e807c6a914f4ee167e4124400d950fa76bddd4",
+    "digest": "63075fd99389781ed4a44a8a48c9c21fee5f0a98cd52b26f54d125774a9ff143",
     "history": {
       "2026-12-25": {
         "complete": true,
@@ -6270,9 +6997,14 @@
         "complete": true,
         "events": 9,
         "stars": 2495
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 12,
+        "stars": 3703
       }
     },
-    "summary": "context-dot-dev/blood-browser 是用 Blood 从头编写的一个无头浏览器。该浏览器包含 HTML、Markdown、截图、Playwright、Puppeteer、Selenium 和 MCP 功能，全部包含在一个文件中。"
+    "summary": "context-dot-dev/blood-browser 是用 Blood 从头编写的一个无头浏览器。该浏览器包含 HTML、Markdown、截图、Playwright、Puppeteer、Selenium 和 MCP 的功能，全部包含在一个文件中。"
   },
   "1511927934": {
     "aliases": [
@@ -6286,6 +7018,10 @@
       "2026-12-26": {
         "complete": true,
         "events": 5
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 1
       }
     }
   },
@@ -6300,6 +7036,10 @@
         "complete": true,
         "events": 8,
         "stars": 831
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 4
       }
     },
     "summary": "everettjf/PocketNT 是一个用户模式的 NT 内核，用于在 Android 上原生运行 Windows on ARM64 程序：无需虚拟机，无需翻译，无需 JIT。"
@@ -6312,19 +7052,53 @@
       "2026-12-26": {
         "complete": true,
         "events": 0
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 1
       }
     }
   },
-  "1512301627": {
+  "1512077678": {
     "aliases": [
-      "ThornMinister31/Lossless-Scaling-Desktop"
+      "Ping-2o/lara-f2"
     ],
     "history": {
-      "2026-12-26": {
+      "2026-12-27": {
         "complete": true,
         "events": 3
       }
     }
+  },
+  "1512082345": {
+    "aliases": [
+      "andrewtdiz/anime-pilot"
+    ],
+    "history": {
+      "2026-12-27": {
+        "complete": true,
+        "events": 3
+      }
+    }
+  },
+  "1512301627": {
+    "ai": true,
+    "aliases": [
+      "ThornMinister31/Lossless-Scaling-Desktop"
+    ],
+    "digest": "c11e7a70219a4f25ef241bb9e0891faf67f1e2757bd84292b541b3d34741963c",
+    "history": {
+      "2026-12-26": {
+        "complete": true,
+        "events": 3
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 11,
+        "stars": 1645
+      }
+    },
+    "summary": "ThornMinister31/Lossless-Scaling-Desktop 是一个用于调整图片和视频大小的多功能应用程序，可在不同平台上确保在任何分辨率下保持清晰度。该工具支持多种格式和算法，可在不损失质量的情况下进行缩放。"
   },
   "1512882431": {
     "ai": true,
@@ -6337,9 +7111,25 @@
         "complete": true,
         "events": 9,
         "stars": 1860
+      },
+      "2026-12-27": {
+        "complete": true,
+        "events": 15,
+        "stars": 2615
       }
     },
     "summary": "User-fpj/-NSFW-AI-Image-Video-Generator 是用于生成AI图像和视频的平台，用户可以比较2026年的AI伴侣、NSFW聊天和AI图像及视频生成平台。"
+  },
+  "1512954220": {
+    "aliases": [
+      "saieno/FF6-HD2D"
+    ],
+    "history": {
+      "2026-12-27": {
+        "complete": true,
+        "events": 2
+      }
+    }
   },
   "21737465": {
     "aliases": [
@@ -6386,6 +7176,17 @@
       }
     }
   },
+  "765083837": {
+    "aliases": [
+      "opendatalab/MinerU"
+    ],
+    "history": {
+      "2026-12-27": {
+        "complete": true,
+        "events": 9
+      }
+    }
+  },
   "897268988": {
     "aliases": [
       "thesysdev/openui"
@@ -6394,6 +7195,17 @@
       "2026-12-26": {
         "complete": true,
         "events": 14
+      }
+    }
+  },
+  "997390194": {
+    "aliases": [
+      "BitterSecurity/Decepticon"
+    ],
+    "history": {
+      "2026-12-27": {
+        "complete": true,
+        "events": 18
       }
     }
   },
