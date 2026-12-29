@@ -14,24 +14,24 @@ Drag to orbit, then scroll or pinch to zoom. Select a star to follow its path to
 
 [![2025 star atlas](preview/atlas-en.jpg)](https://zhengqiuyang.github.io/HowTheyStar/index.html?year=2025&sky=stars&lang=en)
 
-**795 project profiles · 743 first-1,000 cases · 567 launch posts**
+**798 project profiles · 746 first-1,000 cases · 568 launch posts**
 
-## Latest digest · 2026-12-27 UTC
+## Latest digest · 2026-12-28 UTC
 
-Read 24/24 hourly files from GH Archive. [Web edition](https://zhengqiuyang.github.io/HowTheyStar/2026-12-27.html?lang=en#today) · [Full report in Chinese](reports/2026-12-27.md) · [Data](data/2026-12-27.json)
+Read 24/24 hourly files from GH Archive. [Web edition](https://zhengqiuyang.github.io/HowTheyStar/2026-12-28.html?lang=en#today) · [Full report in Chinese](reports/2026-12-28.md) · [Data](data/2026-12-28.json)
 
 | Project | Score | Stars observed | Total at snapshot | Overview |
 |---|---:|---:|---:|---|
-| [fursonek/smooth](https://github.com/fursonek/smooth) | 53.48 | 24 | 9,726 | A Windows 11 bar, home panel, Start menu and window switcher built in Rust. |
-| [superdesk-one/superdesk](https://github.com/superdesk-one/superdesk) | 51.50 | 19 | 2,051 | AI analytic desk + Hybrid terminal for tokenized stocks, RWA, IPOs and crypto. MCP server for AI agents + Telegram alerts |
-| [jualatikah/rob](https://github.com/jualatikah/rob) | 50.07 | 16 | 2,719 | jualatikah/rob is a tool for processing text, primarily focused on text cleaning and preprocessing, and supports text processing for multiple languages, including but not limited to English, Spanish, and French. |
-| [User-fpj/-NSFW-AI-Image-Video-Generator](https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator) | 49.53 | 15 | 2,615 | A comparison of AI companion and media generation services by price, features and privacy settings. |
-| [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | 47.69 | 12 | 3,703 | A single-file headless browser built in Blood with screenshots and automation interfaces. |
-| [ThornMinister31/Lossless-Scaling-Desktop](https://github.com/ThornMinister31/Lossless-Scaling-Desktop) | 46.98 | 11 | 1,645 | Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms |
-| [canaone-ca/canada-one](https://github.com/canaone-ca/canada-one) | 45.37 | 9 | 1,914 | Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services. |
-| [LiteLoaderCC/LiteloaderCC](https://github.com/LiteLoaderCC/LiteloaderCC) | 43.40 | 7 | 1,864 | 轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯ |
-| [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | 42.22 | 6 | 4,994 | A code-driven filmmaking tool written in Blood. |
-| [rysana-os/ftlc](https://github.com/rysana-os/ftlc) | 40.85 | 5 | 1,784 | A compiler for C and C++. |
+| [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | 57.02 | 13 | 6,352 | A code-driven filmmaking tool written in Blood. |
+| [21ar/open-ui](https://github.com/21ar/open-ui) | 47.52 | 5 | 6,215 | A collection of real-world UI interactions, motion patterns and design guides for designers and developers. |
+| [LiteLoaderCC/LiteloaderCC](https://github.com/LiteLoaderCC/LiteloaderCC) | 46.21 | 10 | 2,823 | 轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯ |
+| [zhinea/tinydroid](https://github.com/zhinea/tinydroid) | 43.40 | 7 | 1,142 | An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser. |
+| [fursonek/smooth](https://github.com/fursonek/smooth) | 43.26 | 6 | 11,284 | A Windows 11 bar, home panel, Start menu and window switcher built in Rust. |
+| [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | 43.07 | 5 | 4,540 | A single-file headless browser built in Blood with screenshots and automation interfaces. |
+| [AgentlyLabs/OpenFactory](https://github.com/AgentlyLabs/OpenFactory) | 40.84 | 5 | 997 | The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions. |
+| [yetone/alma](https://github.com/yetone/alma) | 40.76 | 4 | 7,908 | An AI agent runtime and graphical client for herdr on desktop and mobile. |
+| [sherwinvishesh/bungee](https://github.com/sherwinvishesh/bungee) | 39.55 | 5 | 698 | The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back. |
+| [canaone-ca/canada-one](https://github.com/canaone-ca/canada-one) | 39.24 | 4 | 1,958 | Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services. |
 
 ## Reading the numbers
 
@@ -41,7 +41,7 @@ Daily counts use public WatchEvents in UTC. Repository star totals are snapshots
 
 ## [Open growth experiment](https://zhengqiuyang.github.io/HowTheyStar/experiment.html?lang=en)
 
-We track HowTheyStar itself. The first observation on 2026-12-27 recorded 0 stars. At 2026-12-28T09:58:12Z the repository had 0 stars and 0 forks.
+We track HowTheyStar itself. The first observation on 2026-12-27 recorded 0 stars. At 2026-12-29T09:45:45Z the repository had 0 stars and 0 forks.
 
 [Protocol](EXPERIMENT.md) · [Snapshots and builds](data/experiment.json)
 

@@ -987,6 +987,10 @@
     "en": "An OpenType font that underlines common AI clichés as you type.",
     "zh": "在打字时给常见 AI 套话加下划线的 OpenType 字体。"
   },
+  "1508093190": {
+    "en": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
+    "zh": "sherwinvishesh/bungee 是一个开源的桌面代理，你可以回退。说出任务，看着它在你的应用程序中完成，然后将其回退。"
+  },
   "1508287736": {
     "en": "A rolling denoising method that lets vision-language-action models reason and act concurrently.",
     "zh": "用异步连续时间滚动去噪让视觉语言动作模型同时进行推理与执行。"
@@ -1014,6 +1018,10 @@
   "1510069953": {
     "en": "An AI agent runtime and graphical client for herdr on desktop and mobile.",
     "zh": "面向桌面与移动端的 AI 智能体运行环境和 herdr 图形客户端。"
+  },
+  "1510296720": {
+    "en": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
+    "zh": "AgentlyLabs/OpenFactory 是一个开放标准的 AI 工厂，运行在您已支付的 AI 计划上。可以在一个终端中连接 Claude Code、Codex、Grok 等，一个 AI 负责构建，另一个 AI 负责审查，您做出决策。"
   },
   "1510687439": {
     "en": "A local Python scraper for websites, APIs and documents with data export and resumable jobs.",
@@ -1054,6 +1062,10 @@
   "1512882431": {
     "en": "A comparison of AI companion and media generation services by price, features and privacy settings.",
     "zh": "从价格、功能与隐私设置比较 AI 伴侣和多媒体生成平台。"
+  },
+  "1514605974": {
+    "en": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+    "zh": "zhinea/tinydroid 是一个占用50 MB RAM的完整Android模拟器。可以在Windows、Linux和浏览器中运行Android 11应用，且无需虚拟机。"
   },
   "154747577": {
     "en": "A bidirectional language model pretrained for natural language understanding.",

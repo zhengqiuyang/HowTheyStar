@@ -14,24 +14,24 @@
 
 [![2025 千星星图](preview/atlas-zh.jpg)](https://zhengqiuyang.github.io/HowTheyStar/index.html?year=2025&sky=stars&lang=zh)
 
-**795 个项目档案 · 743 个千星案例 · 567 条传播文案**
+**798 个项目档案 · 746 个千星案例 · 568 条传播文案**
 
-## 最新日报 · 2026-12-27 UTC
+## 最新日报 · 2026-12-28 UTC
 
-已读取 GH Archive 的 24/24 个小时文件。 [在线阅读](https://zhengqiuyang.github.io/HowTheyStar/2026-12-27.html?lang=zh#today) · [完整日报](reports/2026-12-27.md) · [原始数据](data/2026-12-27.json)
+已读取 GH Archive 的 24/24 个小时文件。 [在线阅读](https://zhengqiuyang.github.io/HowTheyStar/2026-12-28.html?lang=zh#today) · [完整日报](reports/2026-12-28.md) · [原始数据](data/2026-12-28.json)
 
 | 项目 | 评分 | 观察获星 | 总星快照 | 简介 |
 |---|---:|---:|---:|---|
-| [fursonek/smooth](https://github.com/fursonek/smooth) | 53.48 | 24 | 9,726 | 用 Rust 编写的 Windows 11 工具栏、主面板、开始菜单及窗口切换器。 |
-| [superdesk-one/superdesk](https://github.com/superdesk-one/superdesk) | 51.50 | 19 | 2,051 | superdesk-one/superdesk 是用于 tokenized stocks, RWA, IPOs 和 crypto 的 AI 分析台 + 混合终端。MCP 服务器用于 AI 代理 + Telegram 提醒。 |
-| [jualatikah/rob](https://github.com/jualatikah/rob) | 50.07 | 16 | 2,719 | jualatikah/rob 是一个用于处理文本的工具，主要功能是进行文本的清洗和预处理。它支持多种语言的文本处理，包括但不限于英语、西班牙语、法语等。 |
-| [User-fpj/-NSFW-AI-Image-Video-Generator](https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator) | 49.53 | 15 | 2,615 | 从价格、功能与隐私设置比较 AI 伴侣和多媒体生成平台。 |
-| [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | 47.69 | 12 | 3,703 | 用 Blood 实现的单文件无头浏览器，支持截图及多种自动化接口。 |
-| [ThornMinister31/Lossless-Scaling-Desktop](https://github.com/ThornMinister31/Lossless-Scaling-Desktop) | 46.98 | 11 | 1,645 | ThornMinister31/Lossless-Scaling-Desktop 是一个用于调整图片和视频大小的多功能应用程序，可在不同平台上确保在任何分辨率下保持清晰度。该工具支持多种格式和算法，可在不损失质量的情况下进行缩放。 |
-| [canaone-ca/canada-one](https://github.com/canaone-ca/canada-one) | 45.37 | 9 | 1,914 | canaone-ca/canada-one：探索九个迷你应用，了解加拿大生活，包含英文和俄文指南，涉及交通、天气和本地服务。 |
-| [LiteLoaderCC/LiteloaderCC](https://github.com/LiteLoaderCC/LiteloaderCC) | 43.40 | 7 | 1,864 | LiteLoaderCC/LiteloaderCC 是轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯ |
-| [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | 42.22 | 6 | 4,994 | 用 Blood 编写、通过代码制作影片的工具。 |
-| [rysana-os/ftlc](https://github.com/rysana-os/ftlc) | 40.85 | 5 | 1,784 | 用于编译 C 和 C++ 程序的编译器。 |
+| [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | 57.02 | 13 | 6,352 | 用 Blood 编写、通过代码制作影片的工具。 |
+| [21ar/open-ui](https://github.com/21ar/open-ui) | 47.52 | 5 | 6,215 | 面向设计师和开发者的界面交互、动效与设计指南案例集。 |
+| [LiteLoaderCC/LiteloaderCC](https://github.com/LiteLoaderCC/LiteloaderCC) | 46.21 | 10 | 2,823 | LiteLoaderCC/LiteloaderCC 是轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯ |
+| [zhinea/tinydroid](https://github.com/zhinea/tinydroid) | 43.40 | 7 | 1,142 | zhinea/tinydroid 是一个占用50 MB RAM的完整Android模拟器。可以在Windows、Linux和浏览器中运行Android 11应用，且无需虚拟机。 |
+| [fursonek/smooth](https://github.com/fursonek/smooth) | 43.26 | 6 | 11,284 | 用 Rust 编写的 Windows 11 工具栏、主面板、开始菜单及窗口切换器。 |
+| [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | 43.07 | 5 | 4,540 | 用 Blood 实现的单文件无头浏览器，支持截图及多种自动化接口。 |
+| [AgentlyLabs/OpenFactory](https://github.com/AgentlyLabs/OpenFactory) | 40.84 | 5 | 997 | AgentlyLabs/OpenFactory 是一个开放标准的 AI 工厂，运行在您已支付的 AI 计划上。可以在一个终端中连接 Claude Code、Codex、Grok 等，一个 AI 负责构建，另一个 AI 负责审查，您做出决策。 |
+| [yetone/alma](https://github.com/yetone/alma) | 40.76 | 4 | 7,908 | 面向桌面与移动端的 AI 智能体运行环境和 herdr 图形客户端。 |
+| [sherwinvishesh/bungee](https://github.com/sherwinvishesh/bungee) | 39.55 | 5 | 698 | sherwinvishesh/bungee 是一个开源的桌面代理，你可以回退。说出任务，看着它在你的应用程序中完成，然后将其回退。 |
+| [canaone-ca/canada-one](https://github.com/canaone-ca/canada-one) | 39.24 | 4 | 1,958 | canaone-ca/canada-one：探索九个迷你应用，了解加拿大生活，包含英文和俄文指南，涉及交通、天气和本地服务。 |
 
 ## 如何读这些数据
 
@@ -41,7 +41,7 @@
 
 ## [公开增长实验](https://zhengqiuyang.github.io/HowTheyStar/experiment.html?lang=zh)
 
-我们也追踪 HowTheyStar 自身。2026-12-27 的首次观测为 0 Star。截至 2026-12-28T09:58:12Z，共有 0 Star 和 0 Fork。
+我们也追踪 HowTheyStar 自身。2026-12-27 的首次观测为 0 Star。截至 2026-12-29T09:45:45Z，共有 0 Star 和 0 Fork。
 
 [实验方法](EXPERIMENT.md) · [快照与发布记录](data/experiment.json)
 
