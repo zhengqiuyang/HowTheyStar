@@ -14,24 +14,24 @@ Drag to orbit, then scroll or pinch to zoom. Select a star to follow its path to
 
 [![2025 star atlas](preview/atlas-en.jpg)](https://zhengqiuyang.github.io/HowTheyStar/index.html?year=2025&sky=stars&lang=en)
 
-**798 project profiles · 746 first-1,000 cases · 568 launch posts**
+**805 project profiles · 749 first-1,000 cases · 575 launch posts**
 
-## Latest digest · 2026-12-28 UTC
+## Latest digest · 2026-12-29 UTC
 
-Read 24/24 hourly files from GH Archive. [Web edition](https://zhengqiuyang.github.io/HowTheyStar/2026-12-28.html?lang=en#today) · [Full report in Chinese](reports/2026-12-28.md) · [Data](data/2026-12-28.json)
+Read 24/24 hourly files from GH Archive. [Web edition](https://zhengqiuyang.github.io/HowTheyStar/2026-12-29.html?lang=en#today) · [Full report in Chinese](reports/2026-12-29.md) · [Data](data/2026-12-29.json)
 
 | Project | Score | Stars observed | Total at snapshot | Overview |
 |---|---:|---:|---:|---|
-| [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | 57.02 | 13 | 6,352 | A code-driven filmmaking tool written in Blood. |
-| [21ar/open-ui](https://github.com/21ar/open-ui) | 47.52 | 5 | 6,215 | A collection of real-world UI interactions, motion patterns and design guides for designers and developers. |
-| [LiteLoaderCC/LiteloaderCC](https://github.com/LiteLoaderCC/LiteloaderCC) | 46.21 | 10 | 2,823 | 轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯ |
-| [zhinea/tinydroid](https://github.com/zhinea/tinydroid) | 43.40 | 7 | 1,142 | An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser. |
-| [fursonek/smooth](https://github.com/fursonek/smooth) | 43.26 | 6 | 11,284 | A Windows 11 bar, home panel, Start menu and window switcher built in Rust. |
-| [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | 43.07 | 5 | 4,540 | A single-file headless browser built in Blood with screenshots and automation interfaces. |
-| [AgentlyLabs/OpenFactory](https://github.com/AgentlyLabs/OpenFactory) | 40.84 | 5 | 997 | The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions. |
-| [yetone/alma](https://github.com/yetone/alma) | 40.76 | 4 | 7,908 | An AI agent runtime and graphical client for herdr on desktop and mobile. |
-| [sherwinvishesh/bungee](https://github.com/sherwinvishesh/bungee) | 39.55 | 5 | 698 | The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back. |
-| [canaone-ca/canada-one](https://github.com/canaone-ca/canada-one) | 39.24 | 4 | 1,958 | Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services. |
+| [fursonek/smooth](https://github.com/fursonek/smooth) | 52.35 | 14 | 12,588 | A Windows 11 bar, home panel, Start menu and window switcher built in Rust. |
+| [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | 50.43 | 10 | 7,209 | A code-driven filmmaking tool written in Blood. |
+| [constantterm/gln](https://github.com/constantterm/gln) | 47.69 | 12 | 1,895 | — |
+| [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | 47.40 | 7 | 5,163 | A single-file headless browser built in Blood with screenshots and automation interfaces. |
+| [WindySha/WinDroid](https://github.com/WindySha/WinDroid) | 46.79 | 12 | 778 | Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine. |
+| [zhinea/tinydroid](https://github.com/zhinea/tinydroid) | 46.21 | 10 | 2,933 | An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser. |
+| [andrew-babo/gflow4ai](https://github.com/andrew-babo/gflow4ai) | 46.21 | 10 | 2,118 | GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts. |
+| [Hyori14/Test](https://github.com/Hyori14/Test) | 45.04 | 10 | 722 | Hyori14/Test is a test case used to verify system functionality. |
+| [kklemon/gpucc](https://github.com/kklemon/gpucc) | 44.60 | 9 | 807 | An experimental fully GPU-based C compiler |
+| [facebookresearch/stem-fission](https://github.com/facebookresearch/stem-fission) | 40.49 | 6 | 620 | Stem Fission is a state of the art audio source separation model. It takes a song as input, and splits it into vocals, bass, drums, and other instruments. |
 
 ## Reading the numbers
 
@@ -41,7 +41,7 @@ Daily counts use public WatchEvents in UTC. Repository star totals are snapshots
 
 ## [Open growth experiment](https://zhengqiuyang.github.io/HowTheyStar/experiment.html?lang=en)
 
-We track HowTheyStar itself. The first observation on 2026-12-27 recorded 0 stars. At 2026-12-29T09:45:45Z the repository had 0 stars and 0 forks.
+We track HowTheyStar itself. The first observation on 2026-12-27 recorded 0 stars. At 2026-12-30T09:32:53Z the repository had 0 stars and 0 forks.
 
 [Protocol](EXPERIMENT.md) · [Snapshots and builds](data/experiment.json)
 

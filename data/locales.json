@@ -999,6 +999,10 @@
     "en": "jualatikah/rob is a tool for processing text, primarily focused on text cleaning and preprocessing, and supports text processing for multiple languages, including but not limited to English, Spanish, and French.",
     "zh": "jualatikah/rob 是一个用于处理文本的工具，主要功能是进行文本的清洗和预处理。它支持多种语言的文本处理，包括但不限于英语、西班牙语、法语等。"
   },
+  "1509178319": {
+    "en": "Stem Fission is a state of the art audio source separation model. It takes a song as input, and splits it into vocals, bass, drums, and other instruments.",
+    "zh": "Stem Fission 是一个最先进的音频源分离模型。它以一首歌作为输入，将其分成人声、贝斯、鼓和其他乐器。"
+  },
   "1509446859": {
     "en": "A Claude Code skill that uses revenue data to inform paywall and pricing rollout decisions.",
     "zh": "结合营收数据辅助判断付费墙和定价方案是否上线或回滚的 Claude Code 技能。"
@@ -1047,6 +1051,10 @@
     "en": "A code-driven filmmaking tool written in Blood.",
     "zh": "用 Blood 编写、通过代码制作影片的工具。"
   },
+  "1511863282": {
+    "en": "An experimental fully GPU-based C compiler",
+    "zh": "kklemon/gpucc 是一个实验性的全GPU编译器。其用途是作为C编译器使用。"
+  },
   "1511877451": {
     "en": "A single-file headless browser built in Blood with screenshots and automation interfaces.",
     "zh": "用 Blood 实现的单文件无头浏览器，支持截图及多种自动化接口。"
@@ -1066,6 +1074,18 @@
   "1514605974": {
     "en": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
     "zh": "zhinea/tinydroid 是一个占用50 MB RAM的完整Android模拟器。可以在Windows、Linux和浏览器中运行Android 11应用，且无需虚拟机。"
+  },
+  "1514856878": {
+    "en": "Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine.",
+    "zh": "WindySha/WinDroid 可以在 Android 设备上原生运行未修改的 Windows 10 Mobile（ARM64）。该应用可以在普通应用内运行，无需 root 权限，也不需要虚拟机。"
+  },
+  "1516370892": {
+    "en": "Hyori14/Test is a test case used to verify system functionality.",
+    "zh": "Hyori14/Test 是一个测试用例。该测试用例用于验证系统功能。"
+  },
+  "1516403733": {
+    "en": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+    "zh": "andrew-babo/gflow4ai 是一个免费的开源Windows工作室，允许Claude、ChatGPT、Cursor或任何MCP/REST代理使用自己的Google Flow账户创建图像和视频。"
   },
   "154747577": {
     "en": "A bidirectional language model pretrained for natural language understanding.",
@@ -1414,6 +1434,10 @@
   "362806180": {
     "en": "Self-hosted session replay, co-browsing and product analytics.",
     "zh": "可自托管的会话回放、协同浏览与产品分析平台。"
+  },
+  "364474335": {
+    "en": "A tool for writing better scripts",
+    "zh": "一个用于编写更好脚本的工具。"
   },
   "365517762": {
     "en": "PyTorch implementations of attention mechanisms and neural network components.",

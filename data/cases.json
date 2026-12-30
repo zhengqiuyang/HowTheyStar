@@ -53307,5 +53307,119 @@
         "2025-10-21"
       ]
     }
+  },
+  {
+    "aliases": [
+      "google/zx"
+    ],
+    "analysis": "当前路径下从首条到千次获星用时 45.2 小时。样本内 2021-05-07 的记录最多，共 919 次。首尾两日可能不完整。",
+    "basis": "ClickHouse · google/zx",
+    "created": "2021-05-05T05:50:01Z",
+    "id": "364474335",
+    "name": "google/zx",
+    "posts": [
+      {
+        "author": "medv",
+        "linked_url": "https://github.com/google/zx",
+        "match_basis": "github_repo",
+        "metrics": {
+          "6": 138,
+          "before": 1,
+          "before_6": 0
+        },
+        "source": "HN",
+        "time": 1620331083,
+        "title": "A package for writing scripts on JavaScript instead of Bash",
+        "url": "https://news.ycombinator.com/item?id=27068377"
+      },
+      {
+        "author": "gigel82",
+        "linked_url": "https://github.com/google/zx",
+        "match_basis": "github_repo",
+        "metrics": {
+          "before": 366,
+          "before_6": 301
+        },
+        "source": "HN",
+        "time": 1620365281,
+        "title": "JavaScript for Shell Scripting",
+        "url": "https://news.ycombinator.com/item?id=27072515"
+      },
+      {
+        "author": "antonmedv",
+        "metrics": {},
+        "source": "Release",
+        "time": 1621407709,
+        "title": "1.7.0",
+        "url": "https://github.com/google/zx/releases/tag/1.7.0"
+      },
+      {
+        "author": "antonmedv",
+        "metrics": {},
+        "source": "Release",
+        "time": 1621407794,
+        "title": "1.7.1",
+        "url": "https://github.com/google/zx/releases/tag/1.7.1"
+      },
+      {
+        "author": "antonmedv",
+        "metrics": {},
+        "source": "Release",
+        "time": 1621407960,
+        "title": "1.7.2",
+        "url": "https://github.com/google/zx/releases/tag/1.7.2"
+      },
+      {
+        "author": "atulanand94",
+        "linked_url": "https://github.com/google/zx/pull/63",
+        "match_basis": "github_subpath",
+        "metrics": {},
+        "source": "HN",
+        "time": 1621503323,
+        "title": "Google/Zx vs. God",
+        "url": "https://news.ycombinator.com/item?id=27219168"
+      },
+      {
+        "author": "medv",
+        "linked_url": "https://github.com/google/zx/releases/tag/3.0.0",
+        "match_basis": "github_subpath",
+        "metrics": {},
+        "source": "HN",
+        "time": 1629096711,
+        "title": "Zx 3.0",
+        "url": "https://news.ycombinator.com/item?id=28195580"
+      },
+      {
+        "author": "medv",
+        "linked_url": "https://github.com/google/zx/releases/tag/5.0.0",
+        "match_basis": "github_subpath",
+        "metrics": {},
+        "source": "HN",
+        "time": 1644439437,
+        "title": "Zx 5.0.0",
+        "url": "https://news.ycombinator.com/item?id=30278225"
+      }
+    ],
+    "summary": "A tool for writing better scripts",
+    "timeline": {
+      "daily": {
+        "2021-05-05": 1,
+        "2021-05-06": 80,
+        "2021-05-07": 919
+      },
+      "milestones": {
+        "1": "2021-05-05 12:15:10",
+        "10": "2021-05-06 21:11:57",
+        "100": "2021-05-07 00:35:53",
+        "1000": "2021-05-07 09:26:54",
+        "50": "2021-05-06 22:54:24",
+        "500": "2021-05-07 06:46:04"
+      },
+      "records": 1000,
+      "spikes": [
+        "2021-05-06",
+        "2021-05-07"
+      ]
+    }
   }
 ]
