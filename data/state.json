@@ -101,6 +101,10 @@
       "2026-12-29": {
         "complete": true,
         "events": 16
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 20
       }
     }
   },
@@ -158,6 +162,10 @@
       "2026-12-29": {
         "complete": true,
         "events": 11
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 8
       }
     }
   },
@@ -179,6 +187,17 @@
         "events": 11
       },
       "2026-12-28": {
+        "complete": true,
+        "events": 9
+      }
+    }
+  },
+  "1163725218": {
+    "aliases": [
+      "poteto/noodle"
+    ],
+    "history": {
+      "2026-12-30": {
         "complete": true,
         "events": 9
       }
@@ -247,6 +266,10 @@
       "2026-12-29": {
         "complete": true,
         "events": 36
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 13
       }
     }
   },
@@ -353,6 +376,10 @@
       "2026-12-29": {
         "complete": true,
         "events": 19
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 10
       }
     }
   },
@@ -394,6 +421,10 @@
       "2026-12-29": {
         "complete": true,
         "events": 29
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 15
       }
     }
   },
@@ -544,6 +575,17 @@
       }
     }
   },
+  "1275867855": {
+    "aliases": [
+      "ThingBoot/thingboot-device-esp-arduino-sdk"
+    ],
+    "history": {
+      "2026-12-30": {
+        "complete": true,
+        "events": 11
+      }
+    }
+  },
   "1277455570": {
     "aliases": [
       "Noblenacabin/creamapi"
@@ -647,6 +689,17 @@
     ],
     "history": {
       "2026-12-27": {
+        "complete": true,
+        "events": 9
+      }
+    }
+  },
+  "1389889218": {
+    "aliases": [
+      "modulegumshoeyell/Rob-Run-Cheats"
+    ],
+    "history": {
+      "2026-12-30": {
         "complete": true,
         "events": 9
       }
@@ -778,6 +831,10 @@
       "2026-12-29": {
         "complete": true,
         "events": 20
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 9
       }
     }
   },
@@ -836,6 +893,10 @@
       "2026-12-28": {
         "complete": true,
         "events": 14
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 10
       }
     }
   },
@@ -855,6 +916,10 @@
       "2026-12-29": {
         "complete": true,
         "events": 14
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 8
       }
     }
   },
@@ -866,6 +931,10 @@
       "2026-12-29": {
         "complete": true,
         "events": 12
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 10
       }
     }
   },
@@ -939,6 +1008,21 @@
       "2026-12-29": {
         "complete": true,
         "events": 13
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 11
+      }
+    }
+  },
+  "1434694809": {
+    "aliases": [
+      "zuhairhalawa/AdvisoryGuard"
+    ],
+    "history": {
+      "2026-12-30": {
+        "complete": true,
+        "events": 9
       }
     }
   },
@@ -961,6 +1045,17 @@
       "2026-12-19": {
         "complete": true,
         "events": 12
+      }
+    }
+  },
+  "1448300498": {
+    "aliases": [
+      "zuhairhalawa/idorbite"
+    ],
+    "history": {
+      "2026-12-30": {
+        "complete": true,
+        "events": 10
       }
     }
   },
@@ -1023,6 +1118,21 @@
       "2026-12-29": {
         "complete": true,
         "events": 12
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 12
+      }
+    }
+  },
+  "1451242298": {
+    "aliases": [
+      "yungSNAT/reformed-agent"
+    ],
+    "history": {
+      "2026-12-30": {
+        "complete": true,
+        "events": 9
       }
     }
   },
@@ -1038,6 +1148,10 @@
       "2026-12-29": {
         "complete": true,
         "events": 31
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 32
       }
     }
   },
@@ -1185,6 +1299,10 @@
       "2026-12-26": {
         "complete": true,
         "events": 9
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 10
       }
     }
   },
@@ -1226,6 +1344,17 @@
       "2026-12-20": {
         "complete": true,
         "events": 18
+      }
+    }
+  },
+  "1489890511": {
+    "aliases": [
+      "tiann/iDroid"
+    ],
+    "history": {
+      "2026-12-30": {
+        "complete": true,
+        "events": 9
       }
     }
   },
@@ -1293,9 +1422,11 @@
     }
   },
   "1493371032": {
+    "ai": true,
     "aliases": [
       "anomalyco/blood"
     ],
+    "digest": "efebe4ccb63144d4b765076ec10c24418451e01ee98c59bdbb9295649d28ee5b",
     "history": {
       "2026-12-19": {
         "complete": true,
@@ -1328,8 +1459,14 @@
       "2026-12-29": {
         "complete": true,
         "events": 19
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 41,
+        "stars": 30257
       }
-    }
+    },
+    "summary": "anomalyco/blood 是一个用于构建任何事物的快速语言。该语言的用途是构建任何事物。"
   },
   "1493413738": {
     "aliases": [
@@ -7316,6 +7453,17 @@
       }
     }
   },
+  "1507967295": {
+    "aliases": [
+      "CheshireMew/character-3d"
+    ],
+    "history": {
+      "2026-12-30": {
+        "complete": true,
+        "events": 1
+      }
+    }
+  },
   "1508093190": {
     "ai": true,
     "aliases": [
@@ -7331,6 +7479,10 @@
       "2026-12-29": {
         "complete": true,
         "events": 0
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 2
       }
     },
     "summary": "sherwinvishesh/bungee 是一个开源的桌面代理，你可以回退。说出任务，看着它在你的应用程序中完成，然后将其回退。"
@@ -7359,6 +7511,10 @@
       "2026-12-29": {
         "complete": true,
         "events": 2
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 0
       }
     },
     "summary": "LiteLoaderCC/LiteloaderCC 是轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯"
@@ -7452,6 +7608,17 @@
       }
     }
   },
+  "1508240560": {
+    "aliases": [
+      "SZK01010101010101/tesla-rootssh"
+    ],
+    "history": {
+      "2026-12-30": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
   "1508276572": {
     "aliases": [
       "zidhuship/silvex"
@@ -7480,6 +7647,10 @@
       "2026-12-29": {
         "complete": true,
         "events": 0
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 1
       }
     }
   },
@@ -7518,6 +7689,10 @@
       "2026-12-29": {
         "complete": true,
         "events": 0
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 0
       }
     },
     "summary": "houlong-xiong/Harmonic-Reasoning 是一个用于实现同步思考和行动的异步连续时间滚动去噪算法，适用于反应式VLA策略。该算法的用途是为反应式VLA策略提供异步连续时间滚动去噪功能。"
@@ -7550,6 +7725,21 @@
       "2026-12-29": {
         "complete": true,
         "events": 1
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
+  "1508375396": {
+    "aliases": [
+      "Albert-Weasker/awesome-geo-benchmarks"
+    ],
+    "history": {
+      "2026-12-30": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -7594,6 +7784,21 @@
         "events": 2
       },
       "2026-12-29": {
+        "complete": true,
+        "events": 0
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 1
+      }
+    }
+  },
+  "1508630983": {
+    "aliases": [
+      "atharvamhaske/viral-hook-launch"
+    ],
+    "history": {
+      "2026-12-30": {
         "complete": true,
         "events": 0
       }
@@ -7641,6 +7846,10 @@
       "2026-12-25": {
         "complete": true,
         "events": 0
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -7660,6 +7869,10 @@
       "2026-12-29": {
         "complete": true,
         "events": 2
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -7673,6 +7886,10 @@
         "events": 1
       },
       "2026-12-29": {
+        "complete": true,
+        "events": 0
+      },
+      "2026-12-30": {
         "complete": true,
         "events": 0
       }
@@ -7706,6 +7923,10 @@
       "2026-12-29": {
         "complete": true,
         "events": 1
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -7766,9 +7987,24 @@
         "complete": true,
         "events": 6,
         "stars": 620
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 3
       }
     },
     "summary": "Stem Fission 是一个最先进的音频源分离模型。它以一首歌作为输入，将其分成人声、贝斯、鼓和其他乐器。"
+  },
+  "1509274896": {
+    "aliases": [
+      "Scrakk-Team/bamboui"
+    ],
+    "history": {
+      "2026-12-30": {
+        "complete": true,
+        "events": 2
+      }
+    }
   },
   "1509303712": {
     "aliases": [
@@ -7802,6 +8038,10 @@
       "2026-12-29": {
         "complete": true,
         "events": 0
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -7824,6 +8064,10 @@
       "2026-12-27": {
         "complete": true,
         "events": 0
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -7843,6 +8087,10 @@
       "2026-12-29": {
         "complete": true,
         "events": 0
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -7852,6 +8100,10 @@
     ],
     "history": {
       "2026-12-25": {
+        "complete": true,
+        "events": 0
+      },
+      "2026-12-30": {
         "complete": true,
         "events": 0
       }
@@ -7874,6 +8126,10 @@
       "2026-12-27": {
         "complete": true,
         "events": 0
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -7887,6 +8143,10 @@
         "events": 1
       },
       "2026-12-29": {
+        "complete": true,
+        "events": 0
+      },
+      "2026-12-30": {
         "complete": true,
         "events": 0
       }
@@ -7924,6 +8184,10 @@
       "2026-12-29": {
         "complete": true,
         "events": 0
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 0
       }
     },
     "summary": "adaptyteam/paywall-expert 是一个用于支付墙和定价决策的Claude代码技能，用于决定是否发布、暂停或回滚，有资金支持。"
@@ -7952,6 +8216,21 @@
       "2026-12-29": {
         "complete": true,
         "events": 0
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 1
+      }
+    }
+  },
+  "1509545434": {
+    "aliases": [
+      "lukaizj/prompt-gallery"
+    ],
+    "history": {
+      "2026-12-30": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -7963,6 +8242,43 @@
       "2026-12-25": {
         "complete": true,
         "events": 1
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
+  "1509694456": {
+    "aliases": [
+      "aimrdy/dotta-experiments"
+    ],
+    "history": {
+      "2026-12-30": {
+        "complete": true,
+        "events": 1
+      }
+    }
+  },
+  "1509707832": {
+    "aliases": [
+      "Kaiser-DMr/Tesla-USB-Root"
+    ],
+    "history": {
+      "2026-12-30": {
+        "complete": true,
+        "events": 3
+      }
+    }
+  },
+  "1509772451": {
+    "aliases": [
+      "lmdk1/AI-Ranklist"
+    ],
+    "history": {
+      "2026-12-30": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -8025,6 +8341,10 @@
       "2026-12-29": {
         "complete": true,
         "events": 0
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 0
       }
     },
     "summary": "canaone-ca/canada-one 是一个探索加拿大生活九个迷你应用的资源，提供英文和俄文的交通、天气和本地服务指南。"
@@ -8063,9 +8383,24 @@
       "2026-12-29": {
         "complete": true,
         "events": 2
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 1
       }
     },
     "summary": "yetone/alma 是 AI agent 的 harness 以及 herdr 的 GUI 客户端，支持 macOS、Windows、Linux、iPhone 和 Android。"
+  },
+  "1510086073": {
+    "aliases": [
+      "Ajian-Motion/ajian-motion"
+    ],
+    "history": {
+      "2026-12-30": {
+        "complete": true,
+        "events": 0
+      }
+    }
   },
   "1510283247": {
     "aliases": [
@@ -8081,6 +8416,10 @@
         "events": 0
       },
       "2026-12-29": {
+        "complete": true,
+        "events": 2
+      },
+      "2026-12-30": {
         "complete": true,
         "events": 2
       }
@@ -8105,6 +8444,10 @@
       "2026-12-29": {
         "complete": true,
         "events": 0
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 1
       }
     },
     "summary": "AgentlyLabs/OpenFactory 是一个开放标准的 AI 工厂，运行在您已支付的 AI 计划上。可以在一个终端中连接 Claude Code、Codex、Grok 等，一个 AI 负责构建，另一个 AI 负责审查，您做出决策。"
@@ -8136,6 +8479,10 @@
       "2026-12-29": {
         "complete": true,
         "events": 1
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -8159,6 +8506,21 @@
       "2026-12-29": {
         "complete": true,
         "events": 1
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
+  "1510680442": {
+    "aliases": [
+      "hmason/pretraining-handbook"
+    ],
+    "history": {
+      "2026-12-30": {
+        "complete": true,
+        "events": 4
       }
     }
   },
@@ -8187,6 +8549,10 @@
         "events": 0
       },
       "2026-12-29": {
+        "complete": true,
+        "events": 0
+      },
+      "2026-12-30": {
         "complete": true,
         "events": 0
       }
@@ -8224,6 +8590,11 @@
         "complete": true,
         "events": 14,
         "stars": 12588
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 8,
+        "stars": 13722
       }
     },
     "summary": "fursonek/smooth 是一个用于 Windows 11 的条状面板、开始菜单和窗口切换器，使用 Rust 编写。"
@@ -8253,6 +8624,10 @@
         "events": 1
       },
       "2026-12-29": {
+        "complete": true,
+        "events": 0
+      },
+      "2026-12-30": {
         "complete": true,
         "events": 0
       }
@@ -8286,9 +8661,24 @@
       "2026-12-29": {
         "complete": true,
         "events": 1
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 1
       }
     },
     "summary": "brocketdesign/cat-cursor 是一个将 Mac 的指针替换为动画猫（或狐狸、兔子）的工具。该工具允许用户自定义风格。"
+  },
+  "1510871619": {
+    "aliases": [
+      "SenmuuuuW/dsh-Grind"
+    ],
+    "history": {
+      "2026-12-30": {
+        "complete": true,
+        "events": 2
+      }
+    }
   },
   "1510956759": {
     "aliases": [
@@ -8298,6 +8688,32 @@
       "2026-12-29": {
         "complete": true,
         "events": 1
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 1
+      }
+    }
+  },
+  "1511170199": {
+    "aliases": [
+      "wellmade-play/deepseek-jailbreak-proxy"
+    ],
+    "history": {
+      "2026-12-30": {
+        "complete": true,
+        "events": 2
+      }
+    }
+  },
+  "1511175893": {
+    "aliases": [
+      "parthkhxndelwal/whats-rs"
+    ],
+    "history": {
+      "2026-12-30": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -8313,6 +8729,10 @@
       "2026-12-29": {
         "complete": true,
         "events": 2
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 1
       }
     }
   },
@@ -8340,9 +8760,24 @@
       "2026-12-29": {
         "complete": true,
         "events": 1
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 0
       }
     },
     "summary": "rysana-os/ftlc 是一个 C 和 C++ 编译器。FTLC 是一个 C 和 C++ 编译器。"
+  },
+  "1511572878": {
+    "aliases": [
+      "Lenfaa/SayHand"
+    ],
+    "history": {
+      "2026-12-30": {
+        "complete": true,
+        "events": 0
+      }
+    }
   },
   "1511604580": {
     "aliases": [
@@ -8369,6 +8804,10 @@
         "events": 1
       },
       "2026-12-29": {
+        "complete": true,
+        "events": 0
+      },
+      "2026-12-30": {
         "complete": true,
         "events": 0
       }
@@ -8404,6 +8843,11 @@
         "complete": true,
         "events": 10,
         "stars": 7209
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 7,
+        "stars": 7993
       }
     },
     "summary": "anomalyco/bloodshot 是一个用 Blood 编写的代码优先电影制片厂。其用途是制作电影。"
@@ -8419,6 +8863,11 @@
         "complete": true,
         "events": 9,
         "stars": 807
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 4,
+        "stars": 1064
       }
     },
     "summary": "kklemon/gpucc 是一个实验性的全GPU编译器。其用途是作为C编译器使用。"
@@ -8453,6 +8902,10 @@
         "complete": true,
         "events": 7,
         "stars": 5163
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 2
       }
     },
     "summary": "context-dot-dev/blood-browser 是用 Blood 从头编写的一个无头浏览器。该浏览器包含 HTML、Markdown、截图、Playwright、Puppeteer、Selenium 和 MCP 功能，全部包含在一个文件中。"
@@ -8469,6 +8922,10 @@
       "2026-12-29": {
         "complete": true,
         "events": 1
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -8496,6 +8953,10 @@
       "2026-12-29": {
         "complete": true,
         "events": 0
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 1
       }
     }
   },
@@ -8504,7 +8965,7 @@
     "aliases": [
       "everettjf/PocketNT"
     ],
-    "digest": "d1f92a9a8bf874e23eb8860d1764890cdb1e1f0987208efe238d91347653ebb1",
+    "digest": "573fed000cb95e95bbb8907c1d9e30d42eb91df6e0d2179f77b90c5b972f0300",
     "history": {
       "2026-12-26": {
         "complete": true,
@@ -8522,9 +8983,14 @@
       "2026-12-29": {
         "complete": true,
         "events": 3
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 7,
+        "stars": 3732
       }
     },
-    "summary": "everettjf/PocketNT 是一个用户模式的 NT 内核，用于在 Android 上原生运行 Windows on ARM64 程序：无需虚拟机，无需翻译，无需 JIT。"
+    "summary": "everettjf/PocketNT：在Android上运行Windows程序无需虚拟机，支持ARM64原生，x64和32位x86通过Windows自身的翻译器。用户模式NT内核。"
   },
   "1511976974": {
     "aliases": [
@@ -8546,6 +9012,21 @@
       "2026-12-29": {
         "complete": true,
         "events": 0
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 1
+      }
+    }
+  },
+  "1512059343": {
+    "aliases": [
+      "kolbicz/Cyanide-terminus"
+    ],
+    "history": {
+      "2026-12-30": {
+        "complete": true,
+        "events": 2
       }
     }
   },
@@ -8565,6 +9046,10 @@
       "2026-12-29": {
         "complete": true,
         "events": 1
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 1
       }
     }
   },
@@ -8582,6 +9067,32 @@
         "events": 3
       },
       "2026-12-29": {
+        "complete": true,
+        "events": 0
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 1
+      }
+    }
+  },
+  "1512174517": {
+    "aliases": [
+      "paipiange2/easygame"
+    ],
+    "history": {
+      "2026-12-30": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
+  "1512269399": {
+    "aliases": [
+      "alesha-pro/Tundra"
+    ],
+    "history": {
+      "2026-12-30": {
         "complete": true,
         "events": 0
       }
@@ -8605,6 +9116,17 @@
       }
     },
     "summary": "ThornMinister31/Lossless-Scaling-Desktop 是一个用于调整图片和视频大小的多功能应用程序，可在不同平台上确保在任何分辨率下保持清晰度。该工具支持多种格式和算法，可在不损失质量的情况下进行缩放。"
+  },
+  "1512773436": {
+    "aliases": [
+      "jeff-strutb/chronotrigger"
+    ],
+    "history": {
+      "2026-12-30": {
+        "complete": true,
+        "events": 0
+      }
+    }
   },
   "1512882431": {
     "ai": true,
@@ -8646,6 +9168,109 @@
       "2026-12-29": {
         "complete": true,
         "events": 0
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
+  "1513006427": {
+    "aliases": [
+      "jotage0410/genealogia-brasil"
+    ],
+    "history": {
+      "2026-12-30": {
+        "complete": true,
+        "events": 1
+      }
+    }
+  },
+  "1513007709": {
+    "aliases": [
+      "traefik49/rustcht"
+    ],
+    "history": {
+      "2026-12-30": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
+  "1513119743": {
+    "aliases": [
+      "Dafenxz0/blooddesk"
+    ],
+    "history": {
+      "2026-12-30": {
+        "complete": true,
+        "events": 1
+      }
+    }
+  },
+  "1513304641": {
+    "aliases": [
+      "Itskorrah/system-lens"
+    ],
+    "history": {
+      "2026-12-30": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
+  "1513414907": {
+    "aliases": [
+      "fuzionix/muse-os"
+    ],
+    "history": {
+      "2026-12-30": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
+  "1513558830": {
+    "aliases": [
+      "SawellApp/Daily-H1B-Sponsorship-Positions-2027"
+    ],
+    "history": {
+      "2026-12-30": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
+  "1513840871": {
+    "aliases": [
+      "ashhart/Orbit"
+    ],
+    "history": {
+      "2026-12-30": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
+  "1514100127": {
+    "aliases": [
+      "awesamarth/bloodify"
+    ],
+    "history": {
+      "2026-12-30": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
+  "1514255185": {
+    "aliases": [
+      "abedelez/assemblium"
+    ],
+    "history": {
+      "2026-12-30": {
+        "complete": true,
+        "events": 0
       }
     }
   },
@@ -8661,6 +9286,10 @@
       "2026-12-29": {
         "complete": true,
         "events": 4
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 2
       }
     }
   },
@@ -8669,7 +9298,7 @@
     "aliases": [
       "zhinea/tinydroid"
     ],
-    "digest": "c6cc5c7f4740558378813770f114d603e7bf50e2c1ca8292107efe6c2ad6bffe",
+    "digest": "b96cb014bb5eccc21766f16666cc42be2bdd3ff7f2dcdcbd71487b5019c208f7",
     "history": {
       "2026-12-28": {
         "complete": true,
@@ -8680,9 +9309,25 @@
         "complete": true,
         "events": 10,
         "stars": 2933
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 6,
+        "stars": 4026
       }
     },
     "summary": "zhinea/tinydroid 是一个占用50 MB RAM的完整Android模拟器。可以在Windows、Linux和浏览器中运行Android 11应用，且无需虚拟机。"
+  },
+  "1514621812": {
+    "aliases": [
+      "thumanggors/cancut"
+    ],
+    "history": {
+      "2026-12-30": {
+        "complete": true,
+        "events": 3
+      }
+    }
   },
   "1514758103": {
     "aliases": [
@@ -8696,13 +9341,30 @@
       "2026-12-29": {
         "complete": true,
         "events": 0
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
+  "1514781827": {
+    "aliases": [
+      "kevinzhow/mili-tts"
+    ],
+    "history": {
+      "2026-12-30": {
+        "complete": true,
+        "events": 2
       }
     }
   },
   "1514814516": {
+    "ai": true,
     "aliases": [
       "NarYuki/Droidmony"
     ],
+    "digest": "6c8e48feae1134505189b4c2d17956f424282671ee0834be25ee69410f517a80",
     "history": {
       "2026-12-28": {
         "complete": true,
@@ -8711,8 +9373,14 @@
       "2026-12-29": {
         "complete": true,
         "events": 3
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 11,
+        "stars": 2979
       }
-    }
+    },
+    "summary": "NarYuki/Droidmony 是一个在 arm64 Android 手机上以普通应用形式运行的 HarmonyOS。无需虚拟机，无需 root。"
   },
   "1514856878": {
     "ai": true,
@@ -8725,6 +9393,10 @@
         "complete": true,
         "events": 12,
         "stars": 778
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 3
       }
     },
     "summary": "WindySha/WinDroid 可以在 Android 设备上原生运行未修改的 Windows 10 Mobile（ARM64）。该应用可以在普通应用内运行，无需 root 权限，也不需要虚拟机。"
@@ -8741,6 +9413,32 @@
       "2026-12-29": {
         "complete": true,
         "events": 4
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 1
+      }
+    }
+  },
+  "1515456201": {
+    "aliases": [
+      "elsyegvirre/Clipboard-crypto-guard"
+    ],
+    "history": {
+      "2026-12-30": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
+  "1515465395": {
+    "aliases": [
+      "elsyegvirre/Priv-esc-auditor"
+    ],
+    "history": {
+      "2026-12-30": {
+        "complete": true,
+        "events": 2
       }
     }
   },
@@ -8750,6 +9448,32 @@
     ],
     "history": {
       "2026-12-29": {
+        "complete": true,
+        "events": 4
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 0
+      }
+    }
+  },
+  "1515658454": {
+    "aliases": [
+      "LayoutXML/Umber-Finch-check"
+    ],
+    "history": {
+      "2026-12-30": {
+        "complete": true,
+        "events": 1
+      }
+    }
+  },
+  "1515697284": {
+    "aliases": [
+      "colombo-77/Trapman"
+    ],
+    "history": {
+      "2026-12-30": {
         "complete": true,
         "events": 4
       }
@@ -8763,6 +9487,10 @@
       "2026-12-29": {
         "complete": true,
         "events": 3
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 2
       }
     }
   },
@@ -8777,9 +9505,36 @@
         "complete": true,
         "events": 12,
         "stars": 1895
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 5,
+        "stars": 2692
       }
     },
     "summary": "主要语言为 Lean。项目自述：Langlands reciprocity, Ramanujan, Selberg, etc. for $\\mathrm{GL}_n$ over number fields, algebraicity of $\\lambda = 1/4$ Maass forms, grand Riemann, Riemann and automorphy for motives, Fontaine–Mazur for abelian varieties"
+  },
+  "1516241454": {
+    "aliases": [
+      "mino-minomushi/NatuPy"
+    ],
+    "history": {
+      "2026-12-30": {
+        "complete": true,
+        "events": 1
+      }
+    }
+  },
+  "1516276481": {
+    "aliases": [
+      "stlin256/paper-broadside"
+    ],
+    "history": {
+      "2026-12-30": {
+        "complete": true,
+        "events": 4
+      }
+    }
   },
   "1516357065": {
     "aliases": [
@@ -8803,6 +9558,10 @@
         "complete": true,
         "events": 10,
         "stars": 722
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 0
       }
     },
     "summary": "Hyori14/Test 是一个测试用例。该测试用例用于验证系统功能。"
@@ -8818,9 +9577,131 @@
         "complete": true,
         "events": 10,
         "stars": 2118
+      },
+      "2026-12-30": {
+        "complete": true,
+        "events": 0
       }
     },
     "summary": "andrew-babo/gflow4ai 是一个免费的开源Windows工作室，允许Claude、ChatGPT、Cursor或任何MCP/REST代理使用自己的Google Flow账户创建图像和视频。"
+  },
+  "1516434041": {
+    "aliases": [
+      "s-kris/transfuse"
+    ],
+    "history": {
+      "2026-12-30": {
+        "complete": true,
+        "events": 3
+      }
+    }
+  },
+  "1516759185": {
+    "aliases": [
+      "anomalyco/bleed"
+    ],
+    "history": {
+      "2026-12-30": {
+        "complete": true,
+        "events": 1
+      }
+    }
+  },
+  "1517420558": {
+    "aliases": [
+      "luisMDev/game-mechanics-skill"
+    ],
+    "history": {
+      "2026-12-30": {
+        "complete": true,
+        "events": 3
+      }
+    }
+  },
+  "1517932807": {
+    "aliases": [
+      "AffPapa/Kaban"
+    ],
+    "history": {
+      "2026-12-30": {
+        "complete": true,
+        "events": 2
+      }
+    }
+  },
+  "1517951512": {
+    "aliases": [
+      "shibten/SOLBE"
+    ],
+    "history": {
+      "2026-12-30": {
+        "complete": true,
+        "events": 3
+      }
+    }
+  },
+  "1517964209": {
+    "aliases": [
+      "Shadowolattract/Lossless-Scaling-Desktop"
+    ],
+    "history": {
+      "2026-12-30": {
+        "complete": true,
+        "events": 10
+      }
+    }
+  },
+  "1518196844": {
+    "aliases": [
+      "34306/jinsb"
+    ],
+    "history": {
+      "2026-12-30": {
+        "complete": true,
+        "events": 1
+      }
+    }
+  },
+  "1518299922": {
+    "aliases": [
+      "xraymemory/shrooms.md"
+    ],
+    "history": {
+      "2026-12-30": {
+        "complete": true,
+        "events": 3
+      }
+    }
+  },
+  "1518415022": {
+    "ai": true,
+    "aliases": [
+      "DeadInternetStudios/wet-pixels"
+    ],
+    "digest": "e3e036abe9901cd307726ebd90fc82f844427e1d3fa89244c811ea0623023020",
+    "history": {
+      "2026-12-30": {
+        "complete": true,
+        "events": 12,
+        "stars": 3018
+      }
+    },
+    "summary": "DeadInternetStudios/wet-pixels 是一个用于生成像素艺术的工具，支持动态照明。它是一个AI代理技能和Python工具包，适用于任何游戏引擎，在Godot中提供实时3D照明和天气效果。"
+  },
+  "1518505458": {
+    "ai": true,
+    "aliases": [
+      "Spynovastaple/Lossless-Scaling-Desktop"
+    ],
+    "digest": "ee5d4251bb1ffe94bbaeaa8f54eb26285688d4a9c2f5e266dffaf867ded551e5",
+    "history": {
+      "2026-12-30": {
+        "complete": true,
+        "events": 7,
+        "stars": 1154
+      }
+    },
+    "summary": "Spynovastaple/Lossless-Scaling-Desktop 是一款用于在不损失质量的情况下调整图片和视频大小的多功能应用程序，支持多种格式和算法，确保在任何分辨率下都能保持清晰度。该软件在多个平台上都能保证清晰度。"
   },
   "21737465": {
     "aliases": [
@@ -8911,6 +9792,10 @@
         "events": 9
       },
       "2026-12-29": {
+        "complete": true,
+        "events": 12
+      },
+      "2026-12-30": {
         "complete": true,
         "events": 12
       }

@@ -14,24 +14,24 @@
 
 [![2025 千星星图](preview/atlas-zh.jpg)](https://zhengqiuyang.github.io/HowTheyStar/index.html?year=2025&sky=stars&lang=zh)
 
-**805 个项目档案 · 749 个千星案例 · 575 条传播文案**
+**809 个项目档案 · 752 个千星案例 · 576 条传播文案**
 
-## 最新日报 · 2026-12-29 UTC
+## 最新日报 · 2026-12-30 UTC
 
-已读取 GH Archive 的 24/24 个小时文件。 [在线阅读](https://zhengqiuyang.github.io/HowTheyStar/2026-12-29.html?lang=zh#today) · [完整日报](reports/2026-12-29.md) · [原始数据](data/2026-12-29.json)
+已读取 GH Archive 的 24/24 个小时文件。 [在线阅读](https://zhengqiuyang.github.io/HowTheyStar/2026-12-30.html?lang=zh#today) · [完整日报](reports/2026-12-30.md) · [原始数据](data/2026-12-30.json)
 
 | 项目 | 评分 | 观察获星 | 总星快照 | 简介 |
 |---|---:|---:|---:|---|
-| [fursonek/smooth](https://github.com/fursonek/smooth) | 52.35 | 14 | 12,588 | 用 Rust 编写的 Windows 11 工具栏、主面板、开始菜单及窗口切换器。 |
-| [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | 50.43 | 10 | 7,209 | 用 Blood 编写、通过代码制作影片的工具。 |
-| [constantterm/gln](https://github.com/constantterm/gln) | 47.69 | 12 | 1,895 | 主要语言为 Lean。项目自述：Langlands reciprocity, Ramanujan, Selberg, etc. for $\\mathrm{GL}\_n$ over number fields, algebraicity of $\\lambda = 1/4$ Maass forms, grand Riemann, Riemann and automorphy for motives, Fontaine–Mazur for abelian varieties |
-| [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | 47.40 | 7 | 5,163 | 用 Blood 实现的单文件无头浏览器，支持截图及多种自动化接口。 |
-| [WindySha/WinDroid](https://github.com/WindySha/WinDroid) | 46.79 | 12 | 778 | WindySha/WinDroid 可以在 Android 设备上原生运行未修改的 Windows 10 Mobile（ARM64）。该应用可以在普通应用内运行，无需 root 权限，也不需要虚拟机。 |
-| [zhinea/tinydroid](https://github.com/zhinea/tinydroid) | 46.21 | 10 | 2,933 | zhinea/tinydroid 是一个占用50 MB RAM的完整Android模拟器。可以在Windows、Linux和浏览器中运行Android 11应用，且无需虚拟机。 |
-| [andrew-babo/gflow4ai](https://github.com/andrew-babo/gflow4ai) | 46.21 | 10 | 2,118 | andrew-babo/gflow4ai 是一个免费的开源Windows工作室，允许Claude、ChatGPT、Cursor或任何MCP/REST代理使用自己的Google Flow账户创建图像和视频。 |
-| [Hyori14/Test](https://github.com/Hyori14/Test) | 45.04 | 10 | 722 | Hyori14/Test 是一个测试用例。该测试用例用于验证系统功能。 |
-| [kklemon/gpucc](https://github.com/kklemon/gpucc) | 44.60 | 9 | 807 | kklemon/gpucc 是一个实验性的全GPU编译器。其用途是作为C编译器使用。 |
-| [facebookresearch/stem-fission](https://github.com/facebookresearch/stem-fission) | 40.49 | 6 | 620 | Stem Fission 是一个最先进的音频源分离模型。它以一首歌作为输入，将其分成人声、贝斯、鼓和其他乐器。 |
+| [everettjf/PocketNT](https://github.com/everettjf/PocketNT) | 51.40 | 7 | 3,732 | 在 Android 用户空间运行 Windows ARM64 应用的 NT 内核实现。 |
+| [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) | 47.69 | 12 | 3,018 | DeadInternetStudios/wet-pixels 是一个用于生成像素艺术的工具，支持动态照明。它是一个AI代理技能和Python工具包，适用于任何游戏引擎，在Godot中提供实时3D照明和天气效果。 |
+| [NarYuki/Droidmony](https://github.com/NarYuki/Droidmony) | 46.98 | 11 | 2,979 | NarYuki/Droidmony 是一个在 arm64 Android 手机上以普通应用形式运行的 HarmonyOS。无需虚拟机，无需 root。 |
+| [fursonek/smooth](https://github.com/fursonek/smooth) | 46.73 | 8 | 13,722 | 用 Rust 编写的 Windows 11 工具栏、主面板、开始菜单及窗口切换器。 |
+| [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | 46.20 | 7 | 7,993 | 用 Blood 编写、通过代码制作影片的工具。 |
+| [Spynovastaple/Lossless-Scaling-Desktop](https://github.com/Spynovastaple/Lossless-Scaling-Desktop) | 43.40 | 7 | 1,154 | Spynovastaple/Lossless-Scaling-Desktop 是一款用于在不损失质量的情况下调整图片和视频大小的多功能应用程序，支持多种格式和算法，确保在任何分辨率下都能保持清晰度。该软件在多个平台上都能保证清晰度。 |
+| [anomalyco/blood](https://github.com/anomalyco/blood) | 42.72 | 41 | 30,257 | anomalyco/blood 是一个用于构建任何事物的快速语言。该语言的用途是构建任何事物。 |
+| [zhinea/tinydroid](https://github.com/zhinea/tinydroid) | 42.22 | 6 | 4,026 | zhinea/tinydroid 是一个占用50 MB RAM的完整Android模拟器。可以在Windows、Linux和浏览器中运行Android 11应用，且无需虚拟机。 |
+| [constantterm/gln](https://github.com/constantterm/gln) | 40.85 | 5 | 2,692 | 主要语言为 Lean。项目自述：Langlands reciprocity, Ramanujan, Selberg, etc. for $\\mathrm{GL}\_n$ over number fields, algebraicity of $\\lambda = 1/4$ Maass forms, grand Riemann, Riemann and automorphy for motives, Fontaine–Mazur for abelian varieties |
+| [kklemon/gpucc](https://github.com/kklemon/gpucc) | 39.24 | 4 | 1,064 | kklemon/gpucc 是一个实验性的全GPU编译器。其用途是作为C编译器使用。 |
 
 ## 如何读这些数据
 
@@ -41,7 +41,7 @@
 
 ## [公开增长实验](https://zhengqiuyang.github.io/HowTheyStar/experiment.html?lang=zh)
 
-我们也追踪 HowTheyStar 自身。2026-12-27 的首次观测为 0 Star。截至 2026-12-30T09:32:53Z，共有 0 Star 和 0 Fork。
+我们也追踪 HowTheyStar 自身。2026-12-27 的首次观测为 0 Star。截至 2026-12-31T09:37:15Z，共有 0 Star 和 0 Fork。
 
 [实验方法](EXPERIMENT.md) · [快照与发布记录](data/experiment.json)
 

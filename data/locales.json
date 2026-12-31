@@ -851,6 +851,10 @@
     "en": "An inference engine that distributes mixture-of-experts models across storage tiers.",
     "zh": "在多级存储间调度混合专家模型推理的引擎。"
   },
+  "1493371032": {
+    "en": "A stupidly fast language for building anything.",
+    "zh": "anomalyco/blood 是一个用于构建任何事物的快速语言。该语言的用途是构建任何事物。"
+  },
   "1496974666": {
     "en": "Control your desktop by voice or text, with an offline option using Ollama and Whisper.",
     "zh": "用语音或文字控制桌面，支持通过 Ollama 与 Whisper 离线运行。"
@@ -1075,9 +1079,17 @@
     "en": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
     "zh": "zhinea/tinydroid 是一个占用50 MB RAM的完整Android模拟器。可以在Windows、Linux和浏览器中运行Android 11应用，且无需虚拟机。"
   },
+  "1514814516": {
+    "en": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+    "zh": "NarYuki/Droidmony 是一个在 arm64 Android 手机上以普通应用形式运行的 HarmonyOS。无需虚拟机，无需 root。"
+  },
   "1514856878": {
     "en": "Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine.",
     "zh": "WindySha/WinDroid 可以在 Android 设备上原生运行未修改的 Windows 10 Mobile（ARM64）。该应用可以在普通应用内运行，无需 root 权限，也不需要虚拟机。"
+  },
+  "1516168762": {
+    "en": "The repository is focused on number theory topics involving GL_n over number fields, Maass forms, Riemann hypothesis, automorphy of motives, and Fontaine-Mazur conjecture for abelian varieties, primarily using Lean as the main language.",
+    "zh": "主要语言为 Lean。项目自述：Langlands reciprocity, Ramanujan, Selberg, etc. for $\\mathrm{GL}_n$ over number fields, algebraicity of $\\lambda = 1/4$ Maass forms, grand Riemann, Riemann and automorphy for motives, Fontaine–Mazur for abelian varieties"
   },
   "1516370892": {
     "en": "Hyori14/Test is a test case used to verify system functionality.",
@@ -1086,6 +1098,14 @@
   "1516403733": {
     "en": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
     "zh": "andrew-babo/gflow4ai 是一个免费的开源Windows工作室，允许Claude、ChatGPT、Cursor或任何MCP/REST代理使用自己的Google Flow账户创建图像和视频。"
+  },
+  "1518415022": {
+    "en": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+    "zh": "DeadInternetStudios/wet-pixels 是一个用于生成像素艺术的工具，支持动态照明。它是一个AI代理技能和Python工具包，适用于任何游戏引擎，在Godot中提供实时3D照明和天气效果。"
+  },
+  "1518505458": {
+    "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+    "zh": "Spynovastaple/Lossless-Scaling-Desktop 是一款用于在不损失质量的情况下调整图片和视频大小的多功能应用程序，支持多种格式和算法，确保在任何分辨率下都能保持清晰度。该软件在多个平台上都能保证清晰度。"
   },
   "154747577": {
     "en": "A bidirectional language model pretrained for natural language understanding.",
