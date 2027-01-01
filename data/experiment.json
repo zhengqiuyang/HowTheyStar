@@ -96,6 +96,13 @@
       "observed_at": "2026-12-31T09:37:15Z",
       "open_issues": 0,
       "stars": 0
+    },
+    {
+      "date": "2027-01-01",
+      "forks": 0,
+      "observed_at": "2027-01-01T09:56:40Z",
+      "open_issues": 0,
+      "stars": 0
     }
   ],
   "source": "https://api.github.com/repos/zhengqiuyang/HowTheyStar",

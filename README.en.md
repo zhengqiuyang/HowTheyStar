@@ -14,24 +14,24 @@ Drag to orbit, then scroll or pinch to zoom. Select a star to follow its path to
 
 [![2025 star atlas](preview/atlas-en.jpg)](https://zhengqiuyang.github.io/HowTheyStar/index.html?year=2025&sky=stars&lang=en)
 
-**809 project profiles · 752 first-1,000 cases · 576 launch posts**
+**814 project profiles · 753 first-1,000 cases · 576 launch posts**
 
-## Latest digest · 2026-12-30 UTC
+## Latest digest · 2026-12-31 UTC
 
-Read 24/24 hourly files from GH Archive. [Web edition](https://zhengqiuyang.github.io/HowTheyStar/2026-12-30.html?lang=en#today) · [Full report in Chinese](reports/2026-12-30.md) · [Data](data/2026-12-30.json)
+Read 24/24 hourly files from GH Archive. [Web edition](https://zhengqiuyang.github.io/HowTheyStar/2026-12-31.html?lang=en#today) · [Full report in Chinese](reports/2026-12-31.md) · [Data](data/2026-12-31.json)
 
 | Project | Score | Stars observed | Total at snapshot | Overview |
 |---|---:|---:|---:|---|
-| [everettjf/PocketNT](https://github.com/everettjf/PocketNT) | 51.40 | 7 | 3,732 | A user-mode NT kernel for running Windows ARM64 applications on Android. |
-| [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) | 47.69 | 12 | 3,018 | Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot. |
-| [NarYuki/Droidmony](https://github.com/NarYuki/Droidmony) | 46.98 | 11 | 2,979 | HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root |
-| [fursonek/smooth](https://github.com/fursonek/smooth) | 46.73 | 8 | 13,722 | A Windows 11 bar, home panel, Start menu and window switcher built in Rust. |
-| [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | 46.20 | 7 | 7,993 | A code-driven filmmaking tool written in Blood. |
-| [Spynovastaple/Lossless-Scaling-Desktop](https://github.com/Spynovastaple/Lossless-Scaling-Desktop) | 43.40 | 7 | 1,154 | Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms |
-| [anomalyco/blood](https://github.com/anomalyco/blood) | 42.72 | 41 | 30,257 | A stupidly fast language for building anything. |
-| [zhinea/tinydroid](https://github.com/zhinea/tinydroid) | 42.22 | 6 | 4,026 | An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser. |
-| [constantterm/gln](https://github.com/constantterm/gln) | 40.85 | 5 | 2,692 | The repository is focused on number theory topics involving GL\_n over number fields, Maass forms, Riemann hypothesis, automorphy of motives, and Fontaine-Mazur conjecture for abelian varieties, primarily using Lean as the main language. |
-| [kklemon/gpucc](https://github.com/kklemon/gpucc) | 39.24 | 4 | 1,064 | An experimental fully GPU-based C compiler |
+| [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) | 52.35 | 21 | 4,448 | Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot. |
+| [fursonek/smooth](https://github.com/fursonek/smooth) | 51.69 | 12 | 14,472 | A Windows 11 bar, home panel, Start menu and window switcher built in Rust. |
+| [farrashaykar/not-just-x](https://github.com/farrashaykar/not-just-x) | 50.85 | 5 | 1,185 | Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No frontier model required. |
+| [everettjf/PocketNT](https://github.com/everettjf/PocketNT) | 50.40 | 7 | 4,728 | A user-mode NT kernel for running Windows ARM64 applications on Android. |
+| [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | 49.61 | 9 | 8,655 | A code-driven filmmaking tool written in Blood. |
+| [indahcajames65/wan-video-cost-comparison](https://github.com/indahcajames65/wan-video-cost-comparison) | 47.82 | 13 | 863 | Explore AI video tools and reviews at https://aicompanionexplorer.com . Compare Wan 2.2 text-to-video and image-to-video runs by cost per usable second. |
+| [zhinea/tinydroid](https://github.com/zhinea/tinydroid) | 47.40 | 7 | 4,731 | An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser. |
+| [colombo-77/Trapman](https://github.com/colombo-77/Trapman) | 46.98 | 11 | 1,613 | Endless honeypot maze for AI attack agents |
+| [mino-minomushi/NatuPy](https://github.com/mino-minomushi/NatuPy) | 43.40 | 7 | 1,949 | Study natural breast motion with physics in Python. |
+| [Angelydapeely56/Mystify](https://github.com/Angelydapeely56/Mystify) | 42.79 | 3 | 876 | Mystify is an independent Spotify desktop client for Windows, built in Rust. Customize the sidebar, create themes, follow synced lyrics, and manage your queue with undo. |
 
 ## Reading the numbers
 
@@ -41,7 +41,7 @@ Daily counts use public WatchEvents in UTC. Repository star totals are snapshots
 
 ## [Open growth experiment](https://zhengqiuyang.github.io/HowTheyStar/experiment.html?lang=en)
 
-We track HowTheyStar itself. The first observation on 2026-12-27 recorded 0 stars. At 2026-12-31T09:37:15Z the repository had 0 stars and 0 forks.
+We track HowTheyStar itself. The first observation on 2026-12-27 recorded 0 stars. At 2027-01-01T09:56:40Z the repository had 0 stars and 0 forks.
 
 [Protocol](EXPERIMENT.md) · [Snapshots and builds](data/experiment.json)
 

@@ -1027,6 +1027,10 @@
     "en": "An AI agent runtime and graphical client for herdr on desktop and mobile.",
     "zh": "面向桌面与移动端的 AI 智能体运行环境和 herdr 图形客户端。"
   },
+  "1510283247": {
+    "en": "Mystify is an independent Spotify desktop client for Windows, built in Rust. Customize the sidebar, create themes, follow synced lyrics, and manage your queue with undo.",
+    "zh": "Angelydapeely56/Mystify 是一个独立的 Spotify 桌面客户端，适用于 Windows，使用 Rust 编写。可以自定义侧边栏，创建主题，跟随同步歌词，并使用撤销功能管理队列。"
+  },
   "1510296720": {
     "en": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
     "zh": "AgentlyLabs/OpenFactory 是一个开放标准的 AI 工厂，运行在您已支付的 AI 计划上。可以在一个终端中连接 Claude Code、Codex、Grok 等，一个 AI 负责构建，另一个 AI 负责审查，您做出决策。"
@@ -1079,6 +1083,10 @@
     "en": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
     "zh": "zhinea/tinydroid 是一个占用50 MB RAM的完整Android模拟器。可以在Windows、Linux和浏览器中运行Android 11应用，且无需虚拟机。"
   },
+  "1514758103": {
+    "en": "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No frontier model required.",
+    "zh": "farrashaykar/not-just-x 是用于对抗滑坡和提升人类化技能的工具，支持英语和印尼语，包含beta版的中文、日语、韩语和法语。该工具能检测机器生成的习惯，保留事实和语气，无需前沿模型。"
+  },
   "1514814516": {
     "en": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
     "zh": "NarYuki/Droidmony 是一个在 arm64 Android 手机上以普通应用形式运行的 HarmonyOS。无需虚拟机，无需 root。"
@@ -1087,9 +1095,17 @@
     "en": "Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine.",
     "zh": "WindySha/WinDroid 可以在 Android 设备上原生运行未修改的 Windows 10 Mobile（ARM64）。该应用可以在普通应用内运行，无需 root 权限，也不需要虚拟机。"
   },
+  "1515697284": {
+    "en": "Endless honeypot maze for AI attack agents",
+    "zh": "colombo-77/Trapman 是一个用于对抗AI攻击代理的无限蜜罐迷宫。该工具的用途是为AI攻击代理设计复杂的陷阱网络，以检测和防御潜在的威胁。"
+  },
   "1516168762": {
     "en": "The repository is focused on number theory topics involving GL_n over number fields, Maass forms, Riemann hypothesis, automorphy of motives, and Fontaine-Mazur conjecture for abelian varieties, primarily using Lean as the main language.",
     "zh": "主要语言为 Lean。项目自述：Langlands reciprocity, Ramanujan, Selberg, etc. for $\\mathrm{GL}_n$ over number fields, algebraicity of $\\lambda = 1/4$ Maass forms, grand Riemann, Riemann and automorphy for motives, Fontaine–Mazur for abelian varieties"
+  },
+  "1516241454": {
+    "en": "Study natural breast motion with physics in Python.",
+    "zh": "mino-minomushi/NatuPy 是一个使用 Python 实现的自然乳摇物理模拟项目。该项目旨在通过科学方法模拟自然的乳摇运动。"
   },
   "1516370892": {
     "en": "Hyori14/Test is a test case used to verify system functionality.",
