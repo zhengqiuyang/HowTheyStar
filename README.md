@@ -14,24 +14,24 @@
 
 [![2025 千星星图](preview/atlas-zh.jpg)](https://zhengqiuyang.github.io/HowTheyStar/index.html?year=2025&sky=stars&lang=zh)
 
-**814 个项目档案 · 753 个千星案例 · 576 条传播文案**
+**818 个项目档案 · 754 个千星案例 · 577 条传播文案**
 
-## 最新日报 · 2026-12-31 UTC
+## 最新日报 · 2027-01-01 UTC
 
-已读取 GH Archive 的 24/24 个小时文件。 [在线阅读](https://zhengqiuyang.github.io/HowTheyStar/2026-12-31.html?lang=zh#today) · [完整日报](reports/2026-12-31.md) · [原始数据](data/2026-12-31.json)
+已读取 GH Archive 的 24/24 个小时文件。 [在线阅读](https://zhengqiuyang.github.io/HowTheyStar/2027-01-01.html?lang=zh#today) · [完整日报](reports/2027-01-01.md) · [原始数据](data/2027-01-01.json)
 
 | 项目 | 评分 | 观察获星 | 总星快照 | 简介 |
 |---|---:|---:|---:|---|
-| [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) | 52.35 | 21 | 4,448 | DeadInternetStudios/wet-pixels 是一个用于生成像素艺术的工具，支持动态照明。它是一个AI代理技能和Python工具包，适用于任何游戏引擎，在Godot中提供实时3D照明和天气效果。 |
-| [fursonek/smooth](https://github.com/fursonek/smooth) | 51.69 | 12 | 14,472 | 用 Rust 编写的 Windows 11 工具栏、主面板、开始菜单及窗口切换器。 |
-| [farrashaykar/not-just-x](https://github.com/farrashaykar/not-just-x) | 50.85 | 5 | 1,185 | farrashaykar/not-just-x 是用于对抗滑坡和提升人类化技能的工具，支持英语和印尼语，包含beta版的中文、日语、韩语和法语。该工具能检测机器生成的习惯，保留事实和语气，无需前沿模型。 |
-| [everettjf/PocketNT](https://github.com/everettjf/PocketNT) | 50.40 | 7 | 4,728 | 在 Android 用户空间运行 Windows ARM64 应用的 NT 内核实现。 |
-| [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | 49.61 | 9 | 8,655 | 用 Blood 编写、通过代码制作影片的工具。 |
-| [indahcajames65/wan-video-cost-comparison](https://github.com/indahcajames65/wan-video-cost-comparison) | 47.82 | 13 | 863 | 主要语言为 HTML。项目自述：Explore AI video tools and reviews at https://aicompanionexplorer.com . Compare Wan 2.2 text-to-video and image-to-video runs by cost per usable second. |
-| [zhinea/tinydroid](https://github.com/zhinea/tinydroid) | 47.40 | 7 | 4,731 | zhinea/tinydroid 是一个占用50 MB RAM的完整Android模拟器。可以在Windows、Linux和浏览器中运行Android 11应用，且无需虚拟机。 |
-| [colombo-77/Trapman](https://github.com/colombo-77/Trapman) | 46.98 | 11 | 1,613 | colombo-77/Trapman 是一个用于对抗AI攻击代理的无限蜜罐迷宫。该工具的用途是为AI攻击代理设计复杂的陷阱网络，以检测和防御潜在的威胁。 |
-| [mino-minomushi/NatuPy](https://github.com/mino-minomushi/NatuPy) | 43.40 | 7 | 1,949 | mino-minomushi/NatuPy 是一个使用 Python 实现的自然乳摇物理模拟项目。该项目旨在通过科学方法模拟自然的乳摇运动。 |
-| [Angelydapeely56/Mystify](https://github.com/Angelydapeely56/Mystify) | 42.79 | 3 | 876 | Angelydapeely56/Mystify 是一个独立的 Spotify 桌面客户端，适用于 Windows，使用 Rust 编写。可以自定义侧边栏，创建主题，跟随同步歌词，并使用撤销功能管理队列。 |
+| [everettjf/PocketNT](https://github.com/everettjf/PocketNT) | 59.14 | 14 | 5,578 | 在 Android 用户空间运行 Windows ARM64 应用的 NT 内核实现。 |
+| [NarYuki/Droidmony](https://github.com/NarYuki/Droidmony) | 52.73 | 7 | 3,735 | NarYuki/Droidmony 是一个在 arm64 Android 手机上以普通应用形式运行的 HarmonyOS。无需虚拟机，无需 root。 |
+| [iagoesteevezz/toysRust](https://github.com/iagoesteevezz/toysRust) | 50.07 | 16 | 1,401 | iagoesteevezz/toysRust 是一个用 Rust 编写的轻量级替代品，用于替代 Microsoft PowerToys：一个包含42个Windows实用工具的单个小进程。 |
+| [anomalyco/bleed](https://github.com/anomalyco/bleed) | 50.07 | 16 | 2,335 | anomalyco/bleed 是一个浏览器中的设计工具。可在同一画布上进行布局、照片编辑、实时着色器和代码操作，适用于人和代理。免费，无需账户。 |
+| [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) | 49.53 | 15 | 5,664 | DeadInternetStudios/wet-pixels 是一个用于生成像素艺术的工具，支持动态照明。它是一个AI代理技能和Python工具包，适用于任何游戏引擎，在Godot中提供实时3D照明和天气效果。 |
+| [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | 49.37 | 9 | 9,335 | 用 Blood 编写、通过代码制作影片的工具。 |
+| [mino-minomushi/NatuPy](https://github.com/mino-minomushi/NatuPy) | 47.69 | 12 | 2,796 | mino-minomushi/NatuPy 是一个使用 Python 实现的自然乳摇物理模拟项目。该项目旨在通过科学方法模拟自然的乳摇运动。 |
+| [achimala/superdream](https://github.com/achimala/superdream) | 46.21 | 10 | 1,028 | achimala/superdream 是一个iOS模拟器，提供经典游戏的现代图形。 |
+| [destacalestari56/wan-motion-review](https://github.com/destacalestari56/wan-motion-review) | 46.14 | 10 | 979 | destacalestari56/wan-motion-review 是一个用于生成图像和真实视频的免费AI工具。Best Free AI Image And Realistic Video Generation Tools 是一个提供相关工具的网站。 |
+| [colombo-77/Trapman](https://github.com/colombo-77/Trapman) | 45.37 | 9 | 2,758 | colombo-77/Trapman 是一个用于对抗AI攻击代理的无限蜜罐迷宫。该工具的用途是为AI攻击代理设计复杂的陷阱网络，以检测和防御潜在的威胁。 |
 
 ## 如何读这些数据
 
@@ -41,7 +41,7 @@
 
 ## [公开增长实验](https://zhengqiuyang.github.io/HowTheyStar/experiment.html?lang=zh)
 
-我们也追踪 HowTheyStar 自身。2026-12-27 的首次观测为 0 Star。截至 2027-01-01T09:56:40Z，共有 0 Star 和 0 Fork。
+我们也追踪 HowTheyStar 自身。2026-12-27 的首次观测为 0 Star。截至 2027-01-02T09:20:55Z，共有 0 Star 和 0 Fork。
 
 [实验方法](EXPERIMENT.md) · [快照与发布记录](data/experiment.json)
 

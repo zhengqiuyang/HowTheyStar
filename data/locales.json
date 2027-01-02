@@ -1079,6 +1079,10 @@
     "en": "A comparison of AI companion and media generation services by price, features and privacy settings.",
     "zh": "从价格、功能与隐私设置比较 AI 伴侣和多媒体生成平台。"
   },
+  "1513759930": {
+    "en": "A lightweight, drop-in replacement for Microsoft PowerToys, written in Rust: 42 Windows utilities in one tiny process.",
+    "zh": "iagoesteevezz/toysRust 是一个用 Rust 编写的轻量级替代品，用于替代 Microsoft PowerToys：一个包含42个Windows实用工具的单个小进程。"
+  },
   "1514605974": {
     "en": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
     "zh": "zhinea/tinydroid 是一个占用50 MB RAM的完整Android模拟器。可以在Windows、Linux和浏览器中运行Android 11应用，且无需虚拟机。"
@@ -1115,6 +1119,10 @@
     "en": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
     "zh": "andrew-babo/gflow4ai 是一个免费的开源Windows工作室，允许Claude、ChatGPT、Cursor或任何MCP/REST代理使用自己的Google Flow账户创建图像和视频。"
   },
+  "1516759185": {
+    "en": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+    "zh": "anomalyco/bleed 是一个浏览器中的设计工具。可在同一画布上进行布局、照片编辑、实时着色器和代码操作，适用于人和代理。免费，无需账户。"
+  },
   "1518415022": {
     "en": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
     "zh": "DeadInternetStudios/wet-pixels 是一个用于生成像素艺术的工具，支持动态照明。它是一个AI代理技能和Python工具包，适用于任何游戏引擎，在Godot中提供实时3D照明和天气效果。"
@@ -1122,6 +1130,14 @@
   "1518505458": {
     "en": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
     "zh": "Spynovastaple/Lossless-Scaling-Desktop 是一款用于在不损失质量的情况下调整图片和视频大小的多功能应用程序，支持多种格式和算法，确保在任何分辨率下都能保持清晰度。该软件在多个平台上都能保证清晰度。"
+  },
+  "1519922232": {
+    "en": "Best Free AI Image And Realistic Video Generation Tools: https://pornsamurai.com/",
+    "zh": "destacalestari56/wan-motion-review 是一个用于生成图像和真实视频的免费AI工具。Best Free AI Image And Realistic Video Generation Tools 是一个提供相关工具的网站。"
+  },
+  "1520190928": {
+    "en": "An iOS emulator that gives classic games modern graphics.",
+    "zh": "achimala/superdream 是一个iOS模拟器，提供经典游戏的现代图形。"
   },
   "154747577": {
     "en": "A bidirectional language model pretrained for natural language understanding.",

@@ -1,0 +1,1414 @@
+{
+  "alerts": [
+    {
+      "base": null,
+      "date": "2027-01-01",
+      "events": 10,
+      "id": "1519922232",
+      "name": "destacalestari56/wan-motion-review",
+      "samples": 1,
+      "stars": 979,
+      "tags": [
+        "千星前新秀"
+      ]
+    },
+    {
+      "base": null,
+      "date": "2027-01-01",
+      "events": 6,
+      "id": "1519419666",
+      "name": "anton-shuravin/anticancer-molecules-72",
+      "samples": 0,
+      "stars": 526,
+      "tags": [
+        "千星前新秀"
+      ]
+    },
+    {
+      "base": null,
+      "date": "2027-01-01",
+      "events": 5,
+      "id": "1519095028",
+      "name": "harshabuddala/bloodytube",
+      "samples": 0,
+      "stars": 751,
+      "tags": [
+        "千星前新秀"
+      ]
+    },
+    {
+      "base": null,
+      "date": "2027-01-01",
+      "events": 5,
+      "id": "1512637949",
+      "name": "lusor-ai/blood-phone",
+      "samples": 1,
+      "stars": 589,
+      "tags": [
+        "千星前新秀"
+      ]
+    },
+    {
+      "base": null,
+      "date": "2027-01-01",
+      "events": 5,
+      "id": "1519797895",
+      "name": "pstpn/bloody",
+      "samples": 0,
+      "stars": 459,
+      "tags": [
+        "千星前新秀"
+      ]
+    }
+  ],
+  "date": "2027-01-01",
+  "missing": [],
+  "projects": [
+    {
+      "ai": true,
+      "ai_reason": "可能在Android设备上运行Windows程序的用户可以省去安装虚拟机的步骤。使用PocketNT可以直接在Android上运行Windows程序，无需额外的虚拟化环境。",
+      "aliases": [
+        "everettjf/PocketNT"
+      ],
+      "analysis": "2026-12-26 记录到 571 次获星，达到异常阈值。 此前 72 小时至当日结束有相关记录，可能促成曝光：[Release](https://github.com/everettjf/PocketNT/releases/tag/v0.1.0)、[Release](https://github.com/everettjf/PocketNT/releases/tag/v0.1.1)、[Release](https://github.com/everettjf/PocketNT/releases/tag/v0.1.2) 模型推测：可能在Android设备上运行Windows程序的用户可以省去安装虚拟机的步骤。使用PocketNT可以直接在Android上运行Windows程序，无需额外的虚拟化环境。",
+      "basis": "ClickHouse 公开获星事件",
+      "channels": {
+        "Bluesky": "请求失败",
+        "GitHub": "完成",
+        "Reddit": "公开引用",
+        "X": "公开引用"
+      },
+      "created": "2026-12-26T01:02:34Z",
+      "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+      "digest": "ad833490caa9b44bde4631726f4c2b5dee6aeb65299035ce5abd39b63b404bc8",
+      "events": 14,
+      "forks": 422,
+      "id": "1511970976",
+      "language": "C++",
+      "leads": [],
+      "license": "GPL-3.0",
+      "model": "Qwen3-4B",
+      "name": "everettjf/PocketNT",
+      "new_search": true,
+      "posts": [
+        {
+          "author": "everettjf",
+          "metrics": {
+            "24": 592,
+            "6": 115,
+            "before": 0
+          },
+          "source": "Release",
+          "time": 1798246965,
+          "title": "PocketNT 0.1.0",
+          "url": "https://github.com/everettjf/PocketNT/releases/tag/v0.1.0"
+        },
+        {
+          "author": "everettjf",
+          "metrics": {
+            "24": 621,
+            "6": 142,
+            "before": 49
+          },
+          "source": "Release",
+          "time": 1798258821,
+          "title": "PocketNT 0.1.1",
+          "url": "https://github.com/everettjf/PocketNT/releases/tag/v0.1.1"
+        },
+        {
+          "author": "everettjf",
+          "metrics": {
+            "24": 617,
+            "6": 138,
+            "before": 75
+          },
+          "source": "Release",
+          "time": 1798261492,
+          "title": "PocketNT 0.1.2",
+          "url": "https://github.com/everettjf/PocketNT/releases/tag/v0.1.2"
+        },
+        {
+          "author": "thunderbong",
+          "linked_url": "https://github.com/everettjf/PocketNT",
+          "match_basis": "github_repo",
+          "metrics": {
+            "6": 208,
+            "before": 645,
+            "before_6": 133
+          },
+          "source": "HN",
+          "time": 1798341443,
+          "title": "PocketNT: Run Windows on ARM64 programs natively on Android",
+          "url": "https://news.ycombinator.com/item?id=51069843"
+        }
+      ],
+      "score": 59.14,
+      "snapshot": "2027-01-02T09:19:38+00:00",
+      "stars": 5578,
+      "summary": "everettjf/PocketNT：在Android上运行Windows程序无需虚拟机，支持ARM64原生，x64和32位x86通过Windows自身的翻译器。用户模式NT内核。",
+      "timeline": {
+        "daily": {
+          "2026-12-26": 571,
+          "2026-12-27": 429
+        },
+        "milestones": {
+          "1": "2026-12-26 02:45:47",
+          "10": "2026-12-26 03:02:19",
+          "100": "2026-12-26 06:02:40",
+          "1000": "2026-12-27 12:59:38",
+          "50": "2026-12-26 04:22:40",
+          "500": "2026-12-26 20:58:38"
+        },
+        "records": 1000,
+        "spikes": [
+          "2026-12-26",
+          "2026-12-27"
+        ]
+      },
+      "topics": [
+        "android",
+        "arm64",
+        "compatibility-layer",
+        "direct3d",
+        "emulation",
+        "kernel",
+        "nt-kernel",
+        "vulkan"
+      ],
+      "unavailable": []
+    },
+    {
+      "ai": true,
+      "ai_reason": "可能普通用户在使用 arm64 Android 手机时，可以省去安装虚拟机或获取 root 权限的步骤。",
+      "aliases": [
+        "NarYuki/Droidmony"
+      ],
+      "analysis": "2026-12-28 记录到 326 次获星，达到异常阈值。 此前 72 小时至当日结束有相关记录，可能促成曝光：[Release](https://github.com/NarYuki/Droidmony/releases/tag/v0.1.0) 模型推测：可能普通用户在使用 arm64 Android 手机时，可以省去安装虚拟机或获取 root 权限的步骤。",
+      "basis": "ClickHouse 公开获星事件",
+      "channels": {
+        "Bluesky": "请求失败",
+        "GitHub": "完成",
+        "Reddit": "公开引用",
+        "X": "公开引用"
+      },
+      "created": "2026-12-28T08:05:24Z",
+      "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+      "digest": "5e40319d05a97703334ed2e33e45e841b0762f2e32fb7bcb4a4cda9615b8dbd9",
+      "events": 7,
+      "forks": 348,
+      "id": "1514814516",
+      "language": "Kotlin",
+      "leads": [],
+      "license": "AGPL-3.0",
+      "model": "Qwen3-4B",
+      "name": "NarYuki/Droidmony",
+      "new_search": true,
+      "posts": [
+        {
+          "author": "github-actions[bot]",
+          "metrics": {
+            "24": 936,
+            "6": 217,
+            "before": 0
+          },
+          "source": "Release",
+          "time": 1798460806,
+          "title": "Droidmony 0.1.0",
+          "url": "https://github.com/NarYuki/Droidmony/releases/tag/v0.1.0"
+        },
+        {
+          "author": "NarYuki",
+          "metrics": {
+            "before": 762,
+            "before_6": 292
+          },
+          "source": "Release",
+          "time": 1798537261,
+          "title": "Droidmony 0.2.0",
+          "url": "https://github.com/NarYuki/Droidmony/releases/tag/v0.2.0"
+        },
+        {
+          "author": "NarYuki",
+          "metrics": {},
+          "source": "Release",
+          "time": 1798720482,
+          "title": "Droidmony 0.3.0",
+          "url": "https://github.com/NarYuki/Droidmony/releases/tag/v0.3.0"
+        }
+      ],
+      "score": 52.73,
+      "snapshot": "2027-01-02T09:19:38+00:00",
+      "stars": 3735,
+      "summary": "NarYuki/Droidmony 是一个在 arm64 Android 手机上以普通应用形式运行的 HarmonyOS。该应用无需虚拟机，也不需要 root 权限。",
+      "timeline": {
+        "daily": {
+          "2026-12-28": 326,
+          "2026-12-29": 674
+        },
+        "milestones": {
+          "1": "2026-12-28 12:58:24",
+          "10": "2026-12-28 13:32:06",
+          "100": "2026-12-28 15:18:38",
+          "1000": "2026-12-29 13:19:46",
+          "50": "2026-12-28 14:12:09",
+          "500": "2026-12-29 04:23:20"
+        },
+        "records": 1000,
+        "spikes": [
+          "2026-12-28",
+          "2026-12-29"
+        ]
+      },
+      "topics": [],
+      "unavailable": []
+    },
+    {
+      "ai": true,
+      "ai_reason": "可能开发者在使用Windows系统时，可以省去手动安装和配置多个PowerToys工具的步骤，直接通过toysRust获取42个实用工具。",
+      "aliases": [
+        "iagoesteevezz/toysRust"
+      ],
+      "analysis": "2026-12-31 记录到 139 次获星，达到异常阈值。 此前 72 小时至当日结束有相关记录，可能促成曝光：[Release](https://github.com/iagoesteevezz/toysRust/releases/tag/v0.1.0)、[Release](https://github.com/iagoesteevezz/toysRust/releases/tag/v0.2.0)、[Release](https://github.com/iagoesteevezz/toysRust/releases/tag/v0.3.0) 根据仓库简介推测：与已有产品直接对比，用户容易理解迁移价值。 模型推测：可能开发者在使用Windows系统时，可以省去手动安装和配置多个PowerToys工具的步骤，直接通过toysRust获取42个实用工具。",
+      "basis": "ClickHouse 公开获星事件",
+      "channels": {
+        "Bluesky": "请求失败",
+        "GitHub": "完成",
+        "Reddit": "公开引用",
+        "X": "公开引用"
+      },
+      "created": "2026-12-27T13:01:40Z",
+      "description": "A lightweight, drop-in replacement for Microsoft PowerToys, written in Rust: 42 Windows utilities in one tiny process.",
+      "digest": "f26a9665cec88a255099609f442725256cc7195688802ea8cd11cb44a4e9ea10",
+      "events": 16,
+      "forks": 49,
+      "id": "1513759930",
+      "language": "Rust",
+      "leads": [],
+      "license": "MIT",
+      "model": "Qwen3-4B",
+      "name": "iagoesteevezz/toysRust",
+      "new_search": true,
+      "posts": [
+        {
+          "author": "iagoesteevezz",
+          "metrics": {
+            "24": 4,
+            "6": 1,
+            "72": 18,
+            "before": 1
+          },
+          "source": "Release",
+          "time": 1798459620,
+          "title": "ToysRust 0.1.0",
+          "url": "https://github.com/iagoesteevezz/toysRust/releases/tag/v0.1.0"
+        },
+        {
+          "author": "iagoesteevezz",
+          "metrics": {
+            "24": 4,
+            "6": 1,
+            "72": 18,
+            "before": 1
+          },
+          "source": "Release",
+          "time": 1798459662,
+          "title": "ToysRust 0.2.0",
+          "url": "https://github.com/iagoesteevezz/toysRust/releases/tag/v0.2.0"
+        },
+        {
+          "author": "iagoesteevezz",
+          "metrics": {
+            "24": 4,
+            "6": 1,
+            "72": 25,
+            "before": 1
+          },
+          "source": "Release",
+          "time": 1798461727,
+          "title": "ToysRust 0.3.0",
+          "url": "https://github.com/iagoesteevezz/toysRust/releases/tag/v0.3.0"
+        },
+        {
+          "author": "quyleanh",
+          "linked_url": "https://github.com/iagoesteevezz/toysRust",
+          "match_basis": "github_repo",
+          "metrics": {
+            "6": 251,
+            "before": 743,
+            "before_6": 343
+          },
+          "source": "HN",
+          "time": 1798822166,
+          "title": "A lightweight, drop-in replacement for Microsoft PowerToys, written in Rust",
+          "url": "https://news.ycombinator.com/item?id=51148691"
+        }
+      ],
+      "score": 50.07,
+      "snapshot": "2027-01-02T09:19:38+00:00",
+      "stars": 1401,
+      "summary": "iagoesteevezz/toysRust 是一个用 Rust 编写的轻量级替代品，用于替代 Microsoft PowerToys：一个包含42个Windows实用工具的单个小进程。",
+      "timeline": {
+        "daily": {
+          "2026-12-28": 4,
+          "2026-12-29": 4,
+          "2026-12-30": 7,
+          "2026-12-31": 139,
+          "2027-01-01": 846
+        },
+        "milestones": {
+          "1": "2026-12-28 11:46:30",
+          "10": "2026-12-30 09:03:40",
+          "100": "2026-12-31 18:07:41",
+          "1000": "2027-01-01 23:00:10",
+          "50": "2026-12-31 14:30:36",
+          "500": "2027-01-01 12:31:52"
+        },
+        "records": 1000,
+        "spikes": [
+          "2026-12-31",
+          "2027-01-01"
+        ]
+      },
+      "topics": [
+        "color-picker",
+        "command-palette",
+        "fancyzones",
+        "keyboard-remapping",
+        "launcher",
+        "lightweight",
+        "microsoft",
+        "ocr"
+      ],
+      "unavailable": []
+    },
+    {
+      "ai": true,
+      "aliases": [
+        "anomalyco/bleed"
+      ],
+      "created": "2026-12-29T14:47:44Z",
+      "description": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+      "digest": "325e61b3789d3a303c85f0eb405f21176a78fff53ab42cb62e1ddb7d58f565f7",
+      "events": 16,
+      "forks": 133,
+      "id": "1516759185",
+      "language": null,
+      "license": "MIT",
+      "model": "Qwen3-4B",
+      "name": "anomalyco/bleed",
+      "new_search": true,
+      "score": 50.07,
+      "snapshot": "2027-01-02T09:19:38+00:00",
+      "stars": 2335,
+      "summary": "anomalyco/bleed 是一个浏览器中的设计工具。可在同一画布上进行布局、照片编辑、实时着色器和代码操作，适用于人和代理。免费，无需账户。",
+      "topics": [
+        "blood",
+        "design-tool",
+        "graphics-editor",
+        "local-first",
+        "mcp",
+        "photo-editor",
+        "webassembly",
+        "webgpu"
+      ]
+    },
+    {
+      "ai": true,
+      "aliases": [
+        "DeadInternetStudios/wet-pixels"
+      ],
+      "created": "2026-12-30T17:21:59Z",
+      "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+      "digest": "be3660d8c2802655402830a864ebeaf8c2baa5536cfebef323c08db653beaf1b",
+      "events": 15,
+      "forks": 287,
+      "id": "1518415022",
+      "language": "Python",
+      "license": "MIT",
+      "model": "Qwen3-4B",
+      "name": "DeadInternetStudios/wet-pixels",
+      "new_search": true,
+      "score": 49.53,
+      "snapshot": "2027-01-02T09:19:38+00:00",
+      "stars": 5664,
+      "summary": "DeadInternetStudios/wet-pixels 是一个像素艺术解决方案，包含动态照明。它是一个AI代理技能和Python工具包，适用于任何游戏引擎，在Godot中实现实时3D照明和天气。",
+      "topics": [
+        "2d-graphics",
+        "agent-skills",
+        "ai-agents",
+        "aseprite",
+        "claude-code",
+        "codex",
+        "dynamic-lighting",
+        "game-art"
+      ]
+    },
+    {
+      "ai": true,
+      "aliases": [
+        "anomalyco/bloodshot"
+      ],
+      "created": "2026-12-25T22:13:37Z",
+      "description": "A code-first film studio written in Blood",
+      "digest": "c2474fb2aedeafd9356b561116560e60286db669b2eeaf6b2823981415220c0e",
+      "events": 9,
+      "forks": 621,
+      "id": "1511861985",
+      "language": "C",
+      "license": "MIT",
+      "model": "Qwen3-4B",
+      "name": "anomalyco/bloodshot",
+      "new_search": true,
+      "score": 49.37,
+      "snapshot": "2027-01-02T09:19:38+00:00",
+      "stars": 9335,
+      "summary": "anomalyco/bloodshot 是一个用 Blood 编写的代码优先电影制片厂。该工具的用途是电影制作。",
+      "topics": []
+    },
+    {
+      "ai": true,
+      "aliases": [
+        "mino-minomushi/NatuPy"
+      ],
+      "created": "2026-12-29T07:20:14Z",
+      "description": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
+      "digest": "ae785900867a4126a1e65e3bf2fa686f72183a50d3ccbd74f4fd48077d906d85",
+      "events": 12,
+      "forks": 266,
+      "id": "1516241454",
+      "language": "Python",
+      "license": "MIT",
+      "model": "Qwen3-4B",
+      "name": "mino-minomushi/NatuPy",
+      "new_search": true,
+      "score": 47.69,
+      "snapshot": "2027-01-02T09:19:38+00:00",
+      "stars": 2796,
+      "summary": "mino-minomushi/NatuPy 是一个用 Python 实现的自然乳摇模拟项目。该项目旨在通过科学方法模拟自然的乳摇运动。",
+      "topics": []
+    },
+    {
+      "ai": true,
+      "aliases": [
+        "achimala/superdream"
+      ],
+      "created": "2027-01-01T05:02:37Z",
+      "description": "An iOS emulator that gives classic games modern graphics.",
+      "digest": "976ae65d0bbe26f49a78320025ce694c77d218b2a9ffb5edbca72d83f1aaa22e",
+      "events": 10,
+      "forks": 251,
+      "id": "1520190928",
+      "language": "Swift",
+      "license": "NOASSERTION",
+      "model": "Qwen3-4B",
+      "name": "achimala/superdream",
+      "new_search": true,
+      "score": 46.21,
+      "snapshot": "2027-01-02T09:19:38+00:00",
+      "stars": 1028,
+      "summary": "achimala/superdream 是一个iOS模拟器，提供经典游戏的现代图形。",
+      "topics": []
+    },
+    {
+      "ai": true,
+      "aliases": [
+        "destacalestari56/wan-motion-review"
+      ],
+      "created": "2026-12-31T20:57:16Z",
+      "description": "Best Free AI Image And Realistic Video Generation Tools: https://pornsamurai.com/",
+      "digest": "b9d4e12e8758b603e73411fffa8e27e99793e38d9c4cd52d41b173f4a9a90993",
+      "events": 10,
+      "forks": 1,
+      "id": "1519922232",
+      "language": null,
+      "license": "未确认",
+      "model": "Qwen3-4B",
+      "name": "destacalestari56/wan-motion-review",
+      "new_search": true,
+      "score": 46.14,
+      "snapshot": "2027-01-02T09:19:38+00:00",
+      "stars": 979,
+      "summary": "destacalestari56/wan-motion-review 是一个用于生成图像和真实视频的免费AI工具。Best Free AI Image And Realistic Video Generation Tools 是一个提供相关工具的网站。",
+      "topics": [
+        "image-to-video",
+        "text-to-video-generation",
+        "video-generation",
+        "wan-nsfw",
+        "wan2-2"
+      ]
+    },
+    {
+      "ai": true,
+      "aliases": [
+        "colombo-77/Trapman"
+      ],
+      "created": "2026-12-28T20:59:58Z",
+      "description": "Endless honeypot maze for AI attack agents",
+      "digest": "7552da67b29e2349bf7725a39683408cc0e077232f49491d2507af4208384f45",
+      "events": 9,
+      "forks": 404,
+      "id": "1515697284",
+      "language": "JavaScript",
+      "license": "Apache-2.0",
+      "model": "Qwen3-4B",
+      "name": "colombo-77/Trapman",
+      "new_search": true,
+      "score": 45.37,
+      "snapshot": "2027-01-02T09:19:38+00:00",
+      "stars": 2758,
+      "summary": "colombo-77/Trapman 是一个无限陷阱迷宫，用于对抗AI攻击代理。",
+      "topics": [
+        "ai-agents",
+        "ai-security",
+        "cyber-deception",
+        "cybersecurity",
+        "deception",
+        "honeynet",
+        "honeypot",
+        "nodejs"
+      ]
+    }
+  ],
+  "watch": [
+    {
+      "events": 14,
+      "id": "1511970976",
+      "name": "everettjf/PocketNT",
+      "new_search": true,
+      "stars": 5578
+    },
+    {
+      "events": 7,
+      "id": "1514814516",
+      "name": "NarYuki/Droidmony",
+      "new_search": true,
+      "stars": 3735
+    },
+    {
+      "events": 16,
+      "id": "1513759930",
+      "name": "iagoesteevezz/toysRust",
+      "new_search": true,
+      "stars": 1401
+    },
+    {
+      "events": 16,
+      "id": "1516759185",
+      "name": "anomalyco/bleed",
+      "new_search": true,
+      "stars": 2335
+    },
+    {
+      "events": 15,
+      "id": "1518415022",
+      "name": "DeadInternetStudios/wet-pixels",
+      "new_search": true,
+      "stars": 5664
+    },
+    {
+      "events": 9,
+      "id": "1511861985",
+      "name": "anomalyco/bloodshot",
+      "new_search": true,
+      "stars": 9335
+    },
+    {
+      "events": 12,
+      "id": "1516241454",
+      "name": "mino-minomushi/NatuPy",
+      "new_search": true,
+      "stars": 2796
+    },
+    {
+      "events": 10,
+      "id": "1520190928",
+      "name": "achimala/superdream",
+      "new_search": true,
+      "stars": 1028
+    },
+    {
+      "events": 10,
+      "id": "1519922232",
+      "name": "destacalestari56/wan-motion-review",
+      "new_search": true,
+      "stars": 979
+    },
+    {
+      "events": 9,
+      "id": "1515697284",
+      "name": "colombo-77/Trapman",
+      "new_search": true,
+      "stars": 2758
+    },
+    {
+      "events": 9,
+      "id": "1520135251",
+      "name": "koalabrezo/ValEngine",
+      "new_search": true,
+      "stars": 1026
+    },
+    {
+      "events": 5,
+      "id": "1511877451",
+      "name": "context-dot-dev/blood-browser",
+      "new_search": true,
+      "stars": 6476
+    },
+    {
+      "events": 8,
+      "id": "1519128102",
+      "name": "yasirnoori/unslop-dashboard",
+      "new_search": true,
+      "stars": 1523
+    },
+    {
+      "events": 8,
+      "id": "1521075088",
+      "name": "Momentumicompact/Lossless-Scaling-Desktop",
+      "new_search": true,
+      "stars": 1150
+    },
+    {
+      "events": 7,
+      "id": "1518261808",
+      "name": "Accio-org/SkyCUA",
+      "new_search": true,
+      "stars": 1354
+    },
+    {
+      "events": 3,
+      "id": "1515741845",
+      "name": "anomalyco/switchblade",
+      "new_search": true,
+      "stars": 1483
+    },
+    {
+      "events": 6,
+      "id": "1510871619",
+      "name": "SenmuuuuW/dsh-Grind",
+      "new_search": true,
+      "stars": 1470
+    },
+    {
+      "events": 6,
+      "id": "1519419666",
+      "name": "anton-shuravin/anticancer-molecules-72",
+      "new_search": true,
+      "stars": 526
+    },
+    {
+      "events": 5,
+      "id": "1519095028",
+      "name": "harshabuddala/bloodytube",
+      "new_search": true,
+      "stars": 751
+    },
+    {
+      "events": 5,
+      "id": "1512637949",
+      "name": "lusor-ai/blood-phone",
+      "new_search": true,
+      "stars": 589
+    },
+    {
+      "events": 4,
+      "id": "1514621812",
+      "name": "thumanggors/cancut",
+      "new_search": true,
+      "stars": 886
+    },
+    {
+      "events": 5,
+      "id": "1519797895",
+      "name": "pstpn/bloody",
+      "new_search": true,
+      "stars": 459
+    },
+    {
+      "events": 4,
+      "id": "1517420558",
+      "name": "luisMDev/game-mechanics-skill",
+      "new_search": true,
+      "stars": 685
+    },
+    {
+      "events": 2,
+      "id": "1514856878",
+      "name": "WindySha/WinDroid",
+      "new_search": true,
+      "stars": 1526
+    },
+    {
+      "events": 2,
+      "id": "1516168762",
+      "name": "constantterm/gln",
+      "new_search": true,
+      "stars": 3165
+    },
+    {
+      "events": 2,
+      "id": "1514605974",
+      "name": "zhinea/tinydroid",
+      "new_search": true,
+      "stars": 5765
+    },
+    {
+      "events": 3,
+      "id": "1519139744",
+      "name": "di404/lvdou-tts",
+      "new_search": true,
+      "stars": 607
+    },
+    {
+      "events": 3,
+      "id": "1515379517",
+      "name": "marcohildebrandmh-ops/booca-all-sports",
+      "new_search": true,
+      "stars": 589
+    },
+    {
+      "events": 2,
+      "id": "1518196844",
+      "name": "34306/jinsb",
+      "new_search": true,
+      "stars": 1449
+    },
+    {
+      "events": 2,
+      "id": "1517932807",
+      "name": "AffPapa/Kaban",
+      "new_search": true,
+      "stars": 1292
+    },
+    {
+      "events": 2,
+      "id": "1517592779",
+      "name": "Zefan-Cai/LastKV",
+      "new_search": true,
+      "stars": 961
+    },
+    {
+      "events": 2,
+      "id": "1517775349",
+      "name": "toyxyz/Anime-Character-AI-Guide",
+      "new_search": true,
+      "stars": 905
+    },
+    {
+      "events": 2,
+      "id": "1514781827",
+      "name": "kevinzhow/mili-tts",
+      "new_search": true,
+      "stars": 787
+    },
+    {
+      "events": 2,
+      "id": "1511747999",
+      "name": "lusor-ai/phone-cli",
+      "new_search": true,
+      "stars": 746
+    },
+    {
+      "events": 2,
+      "id": "1513007709",
+      "name": "traefik49/rustcht",
+      "new_search": true,
+      "stars": 674
+    },
+    {
+      "events": 1,
+      "id": "1511554330",
+      "name": "rysana-os/ftlc",
+      "new_search": true,
+      "stars": 2358
+    },
+    {
+      "events": 1,
+      "id": "1510867633",
+      "name": "brocketdesign/cat-cursor",
+      "new_search": true,
+      "stars": 1937
+    },
+    {
+      "events": 1,
+      "id": "1511521243",
+      "name": "AliSharjeell/BUADive",
+      "new_search": true,
+      "stars": 1843
+    },
+    {
+      "events": 1,
+      "id": "1512082345",
+      "name": "andrewtdiz/anime-pilot",
+      "new_search": true,
+      "stars": 1438
+    },
+    {
+      "events": 1,
+      "id": "1511927934",
+      "name": "Revealer-team/Terminus",
+      "new_search": true,
+      "stars": 1240
+    },
+    {
+      "events": 2,
+      "id": "1519002046",
+      "name": "DavidBellamy/claude-sift-beacon-evidence",
+      "new_search": true,
+      "stars": 643
+    },
+    {
+      "events": 23,
+      "id": "1493371032",
+      "name": "anomalyco/blood",
+      "new_search": false,
+      "stars": null
+    },
+    {
+      "events": 2,
+      "id": "1512229509",
+      "name": "bikinmotion/bloodmotion",
+      "new_search": true,
+      "stars": 587
+    },
+    {
+      "events": 18,
+      "id": "1121759870",
+      "name": "kalil0321/reverse-api-engineer",
+      "new_search": false,
+      "stars": null
+    },
+    {
+      "events": 1,
+      "id": "1511896409",
+      "name": "Keven-Crick/esp32-space-observatory",
+      "new_search": true,
+      "stars": 842
+    },
+    {
+      "events": 2,
+      "id": "1517028804",
+      "name": "kbeckmann/esp32-multiband-sdr",
+      "new_search": true,
+      "stars": 508
+    },
+    {
+      "events": 2,
+      "id": "1512407918",
+      "name": "SSS-Sunshine/QwenDive",
+      "new_search": true,
+      "stars": 490
+    },
+    {
+      "events": 2,
+      "id": "1518993762",
+      "name": "KinGao294/voicedive",
+      "new_search": true,
+      "stars": 485
+    },
+    {
+      "events": 1,
+      "id": "1510956759",
+      "name": "Motionsites-AI/cinematic-scroll",
+      "new_search": true,
+      "stars": 735
+    },
+    {
+      "events": 2,
+      "id": "1517050653",
+      "name": "sunmodza/picgrep",
+      "new_search": true,
+      "stars": 448
+    },
+    {
+      "events": 1,
+      "id": "1516276481",
+      "name": "stlin256/paper-broadside",
+      "new_search": true,
+      "stars": 1089
+    },
+    {
+      "events": 1,
+      "id": "1519318164",
+      "name": "chayanforyou/OpenScanner",
+      "new_search": true,
+      "stars": 869
+    },
+    {
+      "events": 16,
+      "id": "997390194",
+      "name": "BitterSecurity/Decepticon",
+      "new_search": false,
+      "stars": null
+    },
+    {
+      "events": 16,
+      "id": "1432967563",
+      "name": "ccch1mneyyy/dsh-Go",
+      "new_search": false,
+      "stars": null
+    },
+    {
+      "events": 14,
+      "id": "1415551131",
+      "name": "Ray-lea/Argus",
+      "new_search": false,
+      "stars": null
+    },
+    {
+      "events": 1,
+      "id": "1511175893",
+      "name": "parthkhxndelwal/whats-rs",
+      "new_search": true,
+      "stars": 634
+    },
+    {
+      "events": 1,
+      "id": "1513006427",
+      "name": "jotage0410/genealogia-brasil",
+      "new_search": true,
+      "stars": 616
+    },
+    {
+      "events": 1,
+      "id": "1517398149",
+      "name": "alecharmon/smear",
+      "new_search": true,
+      "stars": 549
+    },
+    {
+      "events": 1,
+      "id": "1512269399",
+      "name": "alesha-pro/Tundra",
+      "new_search": true,
+      "stars": 536
+    },
+    {
+      "events": 1,
+      "id": "1513414907",
+      "name": "fuzionix/muse-os",
+      "new_search": true,
+      "stars": 510
+    },
+    {
+      "events": 1,
+      "id": "1517313547",
+      "name": "ai-forever/Kandinsky3D",
+      "new_search": true,
+      "stars": 510
+    },
+    {
+      "events": 14,
+      "id": "1510691550",
+      "name": "fursonek/smooth",
+      "new_search": false,
+      "stars": null
+    },
+    {
+      "events": 1,
+      "id": "1518844339",
+      "name": "ogentoai/bloodstat",
+      "new_search": true,
+      "stars": 463
+    },
+    {
+      "events": 1,
+      "id": "1515481861",
+      "name": "firecrawl/firecrawl-blood",
+      "new_search": true,
+      "stars": 435
+    },
+    {
+      "events": 1,
+      "id": "1510897224",
+      "name": "MengTo/fil",
+      "new_search": true,
+      "stars": 424
+    },
+    {
+      "events": 13,
+      "id": "1450525814",
+      "name": "Koimsurai/Arke",
+      "new_search": false,
+      "stars": null
+    },
+    {
+      "events": 21,
+      "id": "787076358",
+      "name": "firecrawl/firecrawl",
+      "new_search": false,
+      "stars": null
+    },
+    {
+      "events": 20,
+      "id": "1255180606",
+      "name": "odysseus-dev/odysseus",
+      "new_search": false,
+      "stars": null
+    },
+    {
+      "events": 19,
+      "id": "1427708827",
+      "name": "hindsightai/flywheel",
+      "new_search": false,
+      "stars": null
+    },
+    {
+      "events": 15,
+      "id": "1451288212",
+      "name": "dkaraush/tinyasr",
+      "new_search": false,
+      "stars": null
+    },
+    {
+      "events": 17,
+      "id": "1390145739",
+      "name": "villagegunnerremedy/Rob-Run-Renz-External",
+      "new_search": false,
+      "stars": null
+    },
+    {
+      "events": 16,
+      "id": "1329329574",
+      "name": "codeknightrivet/GTA-6-KytyPS5-GTA6-GTAVI",
+      "new_search": false,
+      "stars": null
+    },
+    {
+      "events": 0,
+      "id": "1516403733",
+      "name": "andrew-babo/gflow4ai",
+      "new_search": true,
+      "stars": 2181
+    },
+    {
+      "events": 0,
+      "id": "1514255713",
+      "name": "EddizEge/nobody",
+      "new_search": true,
+      "stars": 1315
+    },
+    {
+      "events": 0,
+      "id": "1511863282",
+      "name": "kklemon/gpucc",
+      "new_search": true,
+      "stars": 1235
+    },
+    {
+      "events": 0,
+      "id": "1514758103",
+      "name": "farrashaykar/not-just-x",
+      "new_search": true,
+      "stars": 1215
+    },
+    {
+      "events": 0,
+      "id": "1513119743",
+      "name": "Dafenxz0/blooddesk",
+      "new_search": true,
+      "stars": 1198
+    },
+    {
+      "events": 0,
+      "id": "1518299922",
+      "name": "xraymemory/shrooms.md",
+      "new_search": true,
+      "stars": 1176
+    },
+    {
+      "events": 0,
+      "id": "1510826636",
+      "name": "Symbolia-Assurance/hybrid-cls-v2",
+      "new_search": true,
+      "stars": 1153
+    },
+    {
+      "events": 0,
+      "id": "1512077678",
+      "name": "Ping-2o/lara-f2",
+      "new_search": true,
+      "stars": 966
+    },
+    {
+      "events": 11,
+      "id": "1183888342",
+      "name": "stablyai/orca",
+      "new_search": false,
+      "stars": null
+    },
+    {
+      "events": 0,
+      "id": "1511976974",
+      "name": "ashhart/HKV",
+      "new_search": true,
+      "stars": 900
+    },
+    {
+      "events": 15,
+      "id": "1086419061",
+      "name": "hindsightai/hindsight",
+      "new_search": false,
+      "stars": null
+    },
+    {
+      "events": 0,
+      "id": "1519913642",
+      "name": "indahcajames65/wan-video-cost-comparison",
+      "new_search": true,
+      "stars": 857
+    },
+    {
+      "events": 0,
+      "id": "1515219904",
+      "name": "SandAI-org/MAGI-2",
+      "new_search": true,
+      "stars": 854
+    },
+    {
+      "events": 0,
+      "id": "1516434041",
+      "name": "s-kris/transfuse",
+      "new_search": true,
+      "stars": 851
+    },
+    {
+      "events": 0,
+      "id": "1512954220",
+      "name": "saieno/FF6-HD2D",
+      "new_search": true,
+      "stars": 762
+    },
+    {
+      "events": 14,
+      "id": "1168230020",
+      "name": "poteto/brainmaxxing",
+      "new_search": false,
+      "stars": null
+    },
+    {
+      "events": 14,
+      "id": "1433985108",
+      "name": "physicsdolphin/nv-uefi-unlocker",
+      "new_search": false,
+      "stars": null
+    },
+    {
+      "events": 14,
+      "id": "1148788086",
+      "name": "mattpocock/skills",
+      "new_search": false,
+      "stars": null
+    },
+    {
+      "events": 14,
+      "id": "1069927724",
+      "name": "usemoss/moss",
+      "new_search": false,
+      "stars": null
+    },
+    {
+      "events": 14,
+      "id": "727814741",
+      "name": "zzzgydi/verge",
+      "new_search": false,
+      "stars": null
+    },
+    {
+      "events": 0,
+      "id": "1512059343",
+      "name": "kolbicz/Cyanide-terminus",
+      "new_search": true,
+      "stars": 745
+    },
+    {
+      "events": 0,
+      "id": "1511618334",
+      "name": "samyin999/busy-clawd",
+      "new_search": true,
+      "stars": 738
+    },
+    {
+      "events": 0,
+      "id": "1515525498",
+      "name": "every-app/openhawk",
+      "new_search": true,
+      "stars": 730
+    },
+    {
+      "events": 0,
+      "id": "1516370892",
+      "name": "Hyori14/Test",
+      "new_search": true,
+      "stars": 622
+    },
+    {
+      "events": 0,
+      "id": "1512156765",
+      "name": "anomalyco/blood-web",
+      "new_search": true,
+      "stars": 614
+    },
+    {
+      "events": 0,
+      "id": "1517951512",
+      "name": "shibten/SOLBE",
+      "new_search": true,
+      "stars": 611
+    },
+    {
+      "events": 0,
+      "id": "1514255185",
+      "name": "abedelez/assemblium",
+      "new_search": true,
+      "stars": 607
+    },
+    {
+      "events": 0,
+      "id": "1512174517",
+      "name": "paipiange2/easygame",
+      "new_search": true,
+      "stars": 600
+    },
+    {
+      "events": 0,
+      "id": "1515658454",
+      "name": "LayoutXML/Umber-Finch-check",
+      "new_search": true,
+      "stars": 585
+    },
+    {
+      "events": 0,
+      "id": "1515456201",
+      "name": "elsyegvirre/Clipboard-crypto-guard",
+      "new_search": true,
+      "stars": 575
+    },
+    {
+      "events": 0,
+      "id": "1515465395",
+      "name": "elsyegvirre/Priv-esc-auditor",
+      "new_search": true,
+      "stars": 563
+    },
+    {
+      "events": 0,
+      "id": "1511170199",
+      "name": "wellmade-play/deepseek-jailbreak-proxy",
+      "new_search": true,
+      "stars": 539
+    },
+    {
+      "events": 0,
+      "id": "1513558830",
+      "name": "SawellApp/Daily-H1B-Sponsorship-Positions-2027",
+      "new_search": true,
+      "stars": 530
+    },
+    {
+      "events": 0,
+      "id": "1512773436",
+      "name": "jeff-strutb/chronotrigger",
+      "new_search": true,
+      "stars": 521
+    },
+    {
+      "events": 0,
+      "id": "1513214878",
+      "name": "tuzuminami/symplect3d",
+      "new_search": true,
+      "stars": 512
+    },
+    {
+      "events": 0,
+      "id": "1511572878",
+      "name": "Lenfaa/SayHand",
+      "new_search": true,
+      "stars": 506
+    },
+    {
+      "events": 0,
+      "id": "1518153736",
+      "name": "enzoreael/freeside",
+      "new_search": true,
+      "stars": 504
+    },
+    {
+      "events": 0,
+      "id": "1513518097",
+      "name": "kantiai/kanti-tts",
+      "new_search": true,
+      "stars": 483
+    },
+    {
+      "events": 0,
+      "id": "1513840871",
+      "name": "ashhart/Orbit",
+      "new_search": true,
+      "stars": 483
+    },
+    {
+      "events": 0,
+      "id": "1514526750",
+      "name": "EstebanPdN/CitroGX",
+      "new_search": true,
+      "stars": 479
+    },
+    {
+      "events": 0,
+      "id": "1514100127",
+      "name": "awesamarth/bloodify",
+      "new_search": true,
+      "stars": 466
+    },
+    {
+      "events": 0,
+      "id": "1511098591",
+      "name": "canraenn9/solis",
+      "new_search": true,
+      "stars": 457
+    },
+    {
+      "events": 0,
+      "id": "1512918578",
+      "name": "xskysharma/1-wave",
+      "new_search": true,
+      "stars": 456
+    },
+    {
+      "events": 0,
+      "id": "1515092059",
+      "name": "deaconblue5/GunRun",
+      "new_search": true,
+      "stars": 455
+    },
+    {
+      "events": 0,
+      "id": "1513777852",
+      "name": "aigamedev916/anime-body",
+      "new_search": true,
+      "stars": 447
+    },
+    {
+      "events": 0,
+      "id": "1513304641",
+      "name": "Itskorrah/system-lens",
+      "new_search": true,
+      "stars": 444
+    },
+    {
+      "events": 0,
+      "id": "1517316953",
+      "name": "ghostayame/data-broker-opt-out-skill",
+      "new_search": true,
+      "stars": 435
+    },
+    {
+      "events": 0,
+      "id": "1518435311",
+      "name": "Sstobo/bloodlathe",
+      "new_search": true,
+      "stars": 427
+    }
+  ]
+}
